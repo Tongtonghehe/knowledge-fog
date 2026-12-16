@@ -1,0 +1,20 @@
+{
+  "ml":["Machine learning","Artificial neural networks","Neural network architectures","Deep learning","Machine learning algorithms"],
+  "nlp":["Natural language processing","Computational linguistics","Language modeling"],
+  "llm":["Large language models","Large language model"],
+  "adapt":["Language model adaptation"],
+  "rag":["Retrieval-augmented generation"],
+  "prompt":["Prompt engineering"],
+  "software":["Software design","Programming principles","Software architecture"],
+  "graphics":["Computer graphics","3D computer graphics","Computer graphics algorithms"],
+  "cad":["Computer-aided design","Computer-aided design software"],
+  "geometry":["Geometric modeling","Geometric modelling"],
+  "parametric":["Parametric design"],
+  "curve":["Parametric curve","Parametric curves"],
+  "surface":["Parametric surface","Parametric surfaces"],
+  "spline":["Splines (mathematics)","Spline function","Spline functions"],
+  "numerics":["Numerical analysis","Numerical methods","Numerical integration"],
+  "algebra":["Algebra","Linear algebra","Abstract algebra","Polynomial","Polynomials"],
+  "phys":["Physics","Classical mechanics","Mathematical physics","Equations of physics","Wave mechanics"],
+  "econ":["Economics","Mathematical economics","Microeconomics","Econometrics","Economics laws"]
+}

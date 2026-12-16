@@ -1,0 +1,1979 @@
+{
+  "fetchedAt": "2026-12-14T09:25:00.132Z",
+  "domains": [
+    {
+      "id": "1",
+      "nameEn": "Life Sciences",
+      "nameZh": "生命科学",
+      "wikidata": "Q864928"
+    },
+    {
+      "id": "2",
+      "nameEn": "Social Sciences",
+      "nameZh": "社会科学",
+      "wikidata": "Q34749"
+    },
+    {
+      "id": "3",
+      "nameEn": "Physical Sciences",
+      "nameZh": "物质科学",
+      "wikidata": "Q14632398"
+    },
+    {
+      "id": "4",
+      "nameEn": "Health Sciences",
+      "nameZh": "健康科学",
+      "wikidata": "Q11790210"
+    }
+  ],
+  "fields": [
+    {
+      "id": "11",
+      "nameEn": "Agricultural and Biological Sciences",
+      "nameZh": "农业与生物科学",
+      "wikidata": "Q173113",
+      "domainId": "1"
+    },
+    {
+      "id": "12",
+      "nameEn": "Arts and Humanities",
+      "nameZh": "艺术与人文学",
+      "wikidata": "Q80083",
+      "domainId": "2"
+    },
+    {
+      "id": "13",
+      "nameEn": "Biochemistry, Genetics and Molecular Biology",
+      "nameZh": "生物化学、遗传与分子生物学",
+      "wikidata": "Q7094",
+      "domainId": "1"
+    },
+    {
+      "id": "14",
+      "nameEn": "Business, Management and Accounting",
+      "nameZh": "商业、管理与会计",
+      "wikidata": "Q18564125",
+      "domainId": "2"
+    },
+    {
+      "id": "15",
+      "nameEn": "Chemical Engineering",
+      "nameZh": "化学工程",
+      "wikidata": "Q83588",
+      "domainId": "3"
+    },
+    {
+      "id": "16",
+      "nameEn": "Chemistry",
+      "nameZh": "化学",
+      "wikidata": "Q2329",
+      "domainId": "3"
+    },
+    {
+      "id": "17",
+      "nameEn": "Computer Science",
+      "nameZh": "计算机科学",
+      "wikidata": "Q21198",
+      "domainId": "3"
+    },
+    {
+      "id": "18",
+      "nameEn": "Decision Sciences",
+      "nameZh": "决策科学",
+      "wikidata": "Q177571",
+      "domainId": "2"
+    },
+    {
+      "id": "19",
+      "nameEn": "Earth and Planetary Sciences",
+      "nameZh": "地球与行星科学",
+      "wikidata": "Q107287417",
+      "domainId": "3"
+    },
+    {
+      "id": "20",
+      "nameEn": "Economics, Econometrics and Finance",
+      "nameZh": "经济、计量与金融",
+      "wikidata": "Q8134",
+      "domainId": "2"
+    },
+    {
+      "id": "21",
+      "nameEn": "Energy",
+      "nameZh": "能源",
+      "wikidata": "Q11379",
+      "domainId": "3"
+    },
+    {
+      "id": "22",
+      "nameEn": "Engineering",
+      "nameZh": "工程学",
+      "wikidata": "Q11023",
+      "domainId": "3"
+    },
+    {
+      "id": "23",
+      "nameEn": "Environmental Science",
+      "nameZh": "环境科学",
+      "wikidata": "Q188847",
+      "domainId": "3"
+    },
+    {
+      "id": "24",
+      "nameEn": "Immunology and Microbiology",
+      "nameZh": "免疫学与微生物学",
+      "wikidata": "Q101929",
+      "domainId": "1"
+    },
+    {
+      "id": "25",
+      "nameEn": "Materials Science",
+      "nameZh": "材料科学",
+      "wikidata": "Q228736",
+      "domainId": "3"
+    },
+    {
+      "id": "26",
+      "nameEn": "Mathematics",
+      "nameZh": "数学",
+      "wikidata": "Q395",
+      "domainId": "3"
+    },
+    {
+      "id": "27",
+      "nameEn": "Medicine",
+      "nameZh": "医学",
+      "wikidata": "Q11190",
+      "domainId": "4"
+    },
+    {
+      "id": "28",
+      "nameEn": "Neuroscience",
+      "nameZh": "神经科学",
+      "wikidata": "Q207011",
+      "domainId": "1"
+    },
+    {
+      "id": "29",
+      "nameEn": "Nursing",
+      "nameZh": "护理学",
+      "wikidata": "Q121176",
+      "domainId": "4"
+    },
+    {
+      "id": "30",
+      "nameEn": "Pharmacology, Toxicology and Pharmaceutics",
+      "nameZh": "药理、毒理与制药",
+      "wikidata": "Q128406",
+      "domainId": "1"
+    },
+    {
+      "id": "31",
+      "nameEn": "Physics and Astronomy",
+      "nameZh": "物理与天文学",
+      "wikidata": "Q413",
+      "domainId": "3"
+    },
+    {
+      "id": "32",
+      "nameEn": "Psychology",
+      "nameZh": "心理学",
+      "wikidata": "Q9418",
+      "domainId": "2"
+    },
+    {
+      "id": "33",
+      "nameEn": "Social Sciences",
+      "nameZh": "社会科学",
+      "wikidata": "Q34749",
+      "domainId": "2"
+    },
+    {
+      "id": "34",
+      "nameEn": "Veterinary",
+      "nameZh": "兽医学",
+      "wikidata": "Q170201",
+      "domainId": "4"
+    },
+    {
+      "id": "35",
+      "nameEn": "Dentistry",
+      "nameZh": "牙科学",
+      "wikidata": "Q12128",
+      "domainId": "4"
+    },
+    {
+      "id": "36",
+      "nameEn": "Health Professions",
+      "nameZh": "卫生专业",
+      "wikidata": "Q3922583",
+      "domainId": "4"
+    }
+  ],
+  "subfields": [
+    {
+      "id": "1100",
+      "nameEn": "General Agricultural and Biological Sciences",
+      "nameZh": "农业与生物科学",
+      "wikidata": "Q11451",
+      "fieldId": "11"
+    },
+    {
+      "id": "1102",
+      "nameEn": "Agronomy and Crop Science",
+      "nameZh": "农学与作物科学",
+      "wikidata": "Q173113",
+      "fieldId": "11"
+    },
+    {
+      "id": "1103",
+      "nameEn": "Animal Science and Zoology",
+      "nameZh": "动物科学与动物学",
+      "wikidata": "Q431",
+      "fieldId": "11"
+    },
+    {
+      "id": "1104",
+      "nameEn": "Aquatic Science",
+      "nameZh": "水生科学",
+      "wikidata": "Q4782809",
+      "fieldId": "11"
+    },
+    {
+      "id": "1105",
+      "nameEn": "Ecology, Evolution, Behavior and Systematics",
+      "nameZh": "生态、演化、行为与系统学",
+      "wikidata": "Q7150",
+      "fieldId": "11"
+    },
+    {
+      "id": "1106",
+      "nameEn": "Food Science",
+      "nameZh": "食品科学",
+      "wikidata": "Q1637030",
+      "fieldId": "11"
+    },
+    {
+      "id": "1107",
+      "nameEn": "Forestry",
+      "nameZh": "林学",
+      "wikidata": "Q38112",
+      "fieldId": "11"
+    },
+    {
+      "id": "1108",
+      "nameEn": "Horticulture",
+      "nameZh": "园艺学",
+      "wikidata": "Q48803",
+      "fieldId": "11"
+    },
+    {
+      "id": "1109",
+      "nameEn": "Insect Science",
+      "nameZh": "昆虫学",
+      "wikidata": "Q39286",
+      "fieldId": "11"
+    },
+    {
+      "id": "1110",
+      "nameEn": "Plant Science",
+      "nameZh": "植物科学",
+      "wikidata": "Q441",
+      "fieldId": "11"
+    },
+    {
+      "id": "1111",
+      "nameEn": "Soil Science",
+      "nameZh": "土壤学",
+      "wikidata": "Q9161265",
+      "fieldId": "11"
+    },
+    {
+      "id": "1200",
+      "nameEn": "General Arts and Humanities",
+      "nameZh": "艺术与人文通论",
+      "wikidata": "Q80083",
+      "fieldId": "12"
+    },
+    {
+      "id": "1202",
+      "nameEn": "History",
+      "nameZh": "历史学",
+      "wikidata": "Q309",
+      "fieldId": "12"
+    },
+    {
+      "id": "1203",
+      "nameEn": "Language and Linguistics",
+      "nameZh": "语言与语言学",
+      "wikidata": "Q315",
+      "fieldId": "12"
+    },
+    {
+      "id": "1204",
+      "nameEn": "Archeology (arts and humanities)",
+      "nameZh": "人文考古学",
+      "wikidata": "Q23498",
+      "fieldId": "12"
+    },
+    {
+      "id": "1205",
+      "nameEn": "Classics",
+      "nameZh": "古典学",
+      "wikidata": "Q841090",
+      "fieldId": "12"
+    },
+    {
+      "id": "1206",
+      "nameEn": "Conservation",
+      "nameZh": "文物保护",
+      "wikidata": "Q832237",
+      "fieldId": "12"
+    },
+    {
+      "id": "1207",
+      "nameEn": "History and Philosophy of Science",
+      "nameZh": "科学史与科学哲学",
+      "wikidata": "Q5774812",
+      "fieldId": "12"
+    },
+    {
+      "id": "1208",
+      "nameEn": "Literature and Literary Theory",
+      "nameZh": "文学与文论",
+      "wikidata": "Q8242",
+      "fieldId": "12"
+    },
+    {
+      "id": "1209",
+      "nameEn": "Museology",
+      "nameZh": "博物馆学",
+      "wikidata": "Q460162",
+      "fieldId": "12"
+    },
+    {
+      "id": "1210",
+      "nameEn": "Music",
+      "nameZh": "音乐",
+      "wikidata": "Q638",
+      "fieldId": "12"
+    },
+    {
+      "id": "1211",
+      "nameEn": "Philosophy",
+      "nameZh": "哲学",
+      "wikidata": "Q5891",
+      "fieldId": "12"
+    },
+    {
+      "id": "1212",
+      "nameEn": "Religious studies",
+      "nameZh": "宗教学",
+      "wikidata": "Q34187",
+      "fieldId": "12"
+    },
+    {
+      "id": "1213",
+      "nameEn": "Visual Arts and Performing Arts",
+      "nameZh": "视觉与表演艺术",
+      "wikidata": "Q36649",
+      "fieldId": "12"
+    },
+    {
+      "id": "1302",
+      "nameEn": "Aging",
+      "nameZh": "衰老研究",
+      "wikidata": "Q332154",
+      "fieldId": "13"
+    },
+    {
+      "id": "1303",
+      "nameEn": "Biochemistry",
+      "nameZh": "生物化学",
+      "wikidata": "Q7094",
+      "fieldId": "13"
+    },
+    {
+      "id": "1304",
+      "nameEn": "Biophysics",
+      "nameZh": "生物物理学",
+      "wikidata": "Q7100",
+      "fieldId": "13"
+    },
+    {
+      "id": "1305",
+      "nameEn": "Biotechnology",
+      "nameZh": "生物技术",
+      "wikidata": "Q7108",
+      "fieldId": "13"
+    },
+    {
+      "id": "1306",
+      "nameEn": "Cancer Research",
+      "nameZh": "癌症研究",
+      "wikidata": "Q3421914",
+      "fieldId": "13"
+    },
+    {
+      "id": "1307",
+      "nameEn": "Cell Biology",
+      "nameZh": "细胞生物学",
+      "wikidata": "Q7141",
+      "fieldId": "13"
+    },
+    {
+      "id": "1308",
+      "nameEn": "Clinical Biochemistry",
+      "nameZh": "临床生物化学",
+      "wikidata": "Q7094",
+      "fieldId": "13"
+    },
+    {
+      "id": "1309",
+      "nameEn": "Developmental Biology",
+      "nameZh": "发育生物学",
+      "wikidata": "Q213713",
+      "fieldId": "13"
+    },
+    {
+      "id": "1310",
+      "nameEn": "Endocrinology",
+      "nameZh": "内分泌学",
+      "wikidata": "Q162606",
+      "fieldId": "13"
+    },
+    {
+      "id": "1311",
+      "nameEn": "Genetics",
+      "nameZh": "遗传学",
+      "wikidata": "Q7162",
+      "fieldId": "13"
+    },
+    {
+      "id": "1312",
+      "nameEn": "Molecular Biology",
+      "nameZh": "分子生物学",
+      "wikidata": "Q7202",
+      "fieldId": "13"
+    },
+    {
+      "id": "1313",
+      "nameEn": "Molecular Medicine",
+      "nameZh": "分子医学",
+      "wikidata": "Q3523816",
+      "fieldId": "13"
+    },
+    {
+      "id": "1314",
+      "nameEn": "Physiology",
+      "nameZh": "生理学",
+      "wikidata": "Q521",
+      "fieldId": "13"
+    },
+    {
+      "id": "1315",
+      "nameEn": "Structural Biology",
+      "nameZh": "结构生物学",
+      "wikidata": "Q908902",
+      "fieldId": "13"
+    },
+    {
+      "id": "1402",
+      "nameEn": "Accounting",
+      "nameZh": "会计学",
+      "wikidata": "Q4116214",
+      "fieldId": "14"
+    },
+    {
+      "id": "1403",
+      "nameEn": "Business and International Management",
+      "nameZh": "商业与国际管理",
+      "wikidata": "Q2043282",
+      "fieldId": "14"
+    },
+    {
+      "id": "1404",
+      "nameEn": "Management Information Systems",
+      "nameZh": "管理信息系统",
+      "wikidata": "Q61905",
+      "fieldId": "14"
+    },
+    {
+      "id": "1405",
+      "nameEn": "Management of Technology and Innovation",
+      "nameZh": "技术与创新管理",
+      "wikidata": "Q1417293",
+      "fieldId": "14"
+    },
+    {
+      "id": "1406",
+      "nameEn": "Marketing",
+      "nameZh": "市场营销",
+      "wikidata": "Q39809",
+      "fieldId": "14"
+    },
+    {
+      "id": "1407",
+      "nameEn": "Organizational Behavior and Human Resource Management",
+      "nameZh": "组织行为与人力资源管理",
+      "wikidata": "Q19483216",
+      "fieldId": "14"
+    },
+    {
+      "id": "1408",
+      "nameEn": "Strategy and Management",
+      "nameZh": "战略与管理",
+      "wikidata": "Q185451",
+      "fieldId": "14"
+    },
+    {
+      "id": "1409",
+      "nameEn": "Tourism, Leisure and Hospitality Management",
+      "nameZh": "旅游、休闲与酒店管理",
+      "wikidata": "Q15816013",
+      "fieldId": "14"
+    },
+    {
+      "id": "1410",
+      "nameEn": "Industrial relations",
+      "nameZh": "劳资关系",
+      "wikidata": "Q932071",
+      "fieldId": "14"
+    },
+    {
+      "id": "1502",
+      "nameEn": "Bioengineering",
+      "nameZh": "生物工程",
+      "wikidata": "Q580689",
+      "fieldId": "15"
+    },
+    {
+      "id": "1503",
+      "nameEn": "Catalysis",
+      "nameZh": "催化",
+      "wikidata": "Q82264",
+      "fieldId": "15"
+    },
+    {
+      "id": "1504",
+      "nameEn": "Chemical Health and Safety",
+      "nameZh": "化学健康与安全",
+      "wikidata": "Q1069289",
+      "fieldId": "15"
+    },
+    {
+      "id": "1506",
+      "nameEn": "Filtration and Separation",
+      "nameZh": "过滤与分离",
+      "wikidata": "Q244772",
+      "fieldId": "15"
+    },
+    {
+      "id": "1507",
+      "nameEn": "Fluid Flow and Transfer Processes",
+      "nameZh": "流体流动与传递过程",
+      "wikidata": "Q12142910",
+      "fieldId": "15"
+    },
+    {
+      "id": "1508",
+      "nameEn": "Process Chemistry and Technology",
+      "nameZh": "工艺化学与技术",
+      "wikidata": "Q17076263",
+      "fieldId": "15"
+    },
+    {
+      "id": "1602",
+      "nameEn": "Analytical Chemistry",
+      "nameZh": "分析化学",
+      "wikidata": "Q2346",
+      "fieldId": "16"
+    },
+    {
+      "id": "1603",
+      "nameEn": "Electrochemistry",
+      "nameZh": "电化学",
+      "wikidata": "Q7877",
+      "fieldId": "16"
+    },
+    {
+      "id": "1604",
+      "nameEn": "Inorganic Chemistry",
+      "nameZh": "无机化学",
+      "wikidata": "Q11165",
+      "fieldId": "16"
+    },
+    {
+      "id": "1605",
+      "nameEn": "Organic Chemistry",
+      "nameZh": "有机化学",
+      "wikidata": "Q11351",
+      "fieldId": "16"
+    },
+    {
+      "id": "1606",
+      "nameEn": "Physical and Theoretical Chemistry",
+      "nameZh": "物理与理论化学",
+      "wikidata": "Q321150",
+      "fieldId": "16"
+    },
+    {
+      "id": "1607",
+      "nameEn": "Spectroscopy",
+      "nameZh": "光谱学",
+      "wikidata": "Q483666",
+      "fieldId": "16"
+    },
+    {
+      "id": "1702",
+      "nameEn": "Artificial Intelligence",
+      "nameZh": "人工智能",
+      "wikidata": "Q11660",
+      "fieldId": "17"
+    },
+    {
+      "id": "1703",
+      "nameEn": "Computational Theory and Mathematics",
+      "nameZh": "计算理论与数学",
+      "wikidata": "Q1122491",
+      "fieldId": "17"
+    },
+    {
+      "id": "1704",
+      "nameEn": "Computer Graphics and Computer-Aided Design",
+      "nameZh": "计算机图形学与辅助设计",
+      "wikidata": "Q150971",
+      "fieldId": "17"
+    },
+    {
+      "id": "1705",
+      "nameEn": "Computer Networks and Communications",
+      "nameZh": "计算机网络与通信",
+      "wikidata": "Q1301371",
+      "fieldId": "17"
+    },
+    {
+      "id": "1706",
+      "nameEn": "Computer Science Applications",
+      "nameZh": "计算机科学应用",
+      "wikidata": "Q21198",
+      "fieldId": "17"
+    },
+    {
+      "id": "1707",
+      "nameEn": "Computer Vision and Pattern Recognition",
+      "nameZh": "计算机视觉与模式识别",
+      "wikidata": "Q844240",
+      "fieldId": "17"
+    },
+    {
+      "id": "1708",
+      "nameEn": "Hardware and Architecture",
+      "nameZh": "硬件与体系结构",
+      "wikidata": "Q3966",
+      "fieldId": "17"
+    },
+    {
+      "id": "1709",
+      "nameEn": "Human-Computer Interaction",
+      "nameZh": "人机交互",
+      "wikidata": "Q207434",
+      "fieldId": "17"
+    },
+    {
+      "id": "1710",
+      "nameEn": "Information Systems",
+      "nameZh": "信息系统",
+      "wikidata": "Q64812807",
+      "fieldId": "17"
+    },
+    {
+      "id": "1711",
+      "nameEn": "Signal Processing",
+      "nameZh": "信号处理",
+      "wikidata": "Q208163",
+      "fieldId": "17"
+    },
+    {
+      "id": "1712",
+      "nameEn": "Software",
+      "nameZh": "软件",
+      "wikidata": "Q7397",
+      "fieldId": "17"
+    },
+    {
+      "id": "1800",
+      "nameEn": "General Decision Sciences",
+      "nameZh": "决策科学通论",
+      "wikidata": "Q177571",
+      "fieldId": "18"
+    },
+    {
+      "id": "1802",
+      "nameEn": "Information Systems and Management",
+      "nameZh": "信息系统与管理",
+      "wikidata": "Q579488",
+      "fieldId": "18"
+    },
+    {
+      "id": "1803",
+      "nameEn": "Management Science and Operations Research",
+      "nameZh": "管理科学与运筹学",
+      "wikidata": "Q2414942",
+      "fieldId": "18"
+    },
+    {
+      "id": "1804",
+      "nameEn": "Statistics, Probability and Uncertainty",
+      "nameZh": "统计、概率与不确定性",
+      "wikidata": "Q12483",
+      "fieldId": "18"
+    },
+    {
+      "id": "1902",
+      "nameEn": "Atmospheric Science",
+      "nameZh": "大气科学",
+      "wikidata": "Q757520",
+      "fieldId": "19"
+    },
+    {
+      "id": "1904",
+      "nameEn": "Earth-Surface Processes",
+      "nameZh": "地表过程",
+      "wikidata": "Q1349417",
+      "fieldId": "19"
+    },
+    {
+      "id": "1906",
+      "nameEn": "Geochemistry and Petrology",
+      "nameZh": "地球化学与岩石学",
+      "wikidata": "Q93786009",
+      "fieldId": "19"
+    },
+    {
+      "id": "1907",
+      "nameEn": "Geology",
+      "nameZh": "地质学",
+      "wikidata": "Q1069",
+      "fieldId": "19"
+    },
+    {
+      "id": "1908",
+      "nameEn": "Geophysics",
+      "nameZh": "地球物理学",
+      "wikidata": "Q46255",
+      "fieldId": "19"
+    },
+    {
+      "id": "1910",
+      "nameEn": "Oceanography",
+      "nameZh": "海洋学",
+      "wikidata": "Q43518",
+      "fieldId": "19"
+    },
+    {
+      "id": "1911",
+      "nameEn": "Paleontology",
+      "nameZh": "古生物学",
+      "wikidata": "Q7205",
+      "fieldId": "19"
+    },
+    {
+      "id": "1912",
+      "nameEn": "Space and Planetary Science",
+      "nameZh": "空间与行星科学",
+      "wikidata": "Q104499",
+      "fieldId": "19"
+    },
+    {
+      "id": "2000",
+      "nameEn": "General Economics, Econometrics and Finance",
+      "nameZh": "经济、计量与金融通论",
+      "wikidata": "Q8134",
+      "fieldId": "20"
+    },
+    {
+      "id": "2002",
+      "nameEn": "Economics and Econometrics",
+      "nameZh": "经济学与计量经济学",
+      "wikidata": "Q8134",
+      "fieldId": "20"
+    },
+    {
+      "id": "2003",
+      "nameEn": "Finance",
+      "nameZh": "金融学",
+      "wikidata": "Q43015",
+      "fieldId": "20"
+    },
+    {
+      "id": "2100",
+      "nameEn": "General Energy",
+      "nameZh": "能源通论",
+      "wikidata": "Q11379",
+      "fieldId": "21"
+    },
+    {
+      "id": "2102",
+      "nameEn": "Energy Engineering and Power Technology",
+      "nameZh": "能源工程与动力技术",
+      "wikidata": "Q3353193",
+      "fieldId": "21"
+    },
+    {
+      "id": "2103",
+      "nameEn": "Fuel Technology",
+      "nameZh": "燃料技术",
+      "wikidata": "Q118189054",
+      "fieldId": "21"
+    },
+    {
+      "id": "2104",
+      "nameEn": "Nuclear Energy and Engineering",
+      "nameZh": "核能与核工程",
+      "wikidata": "Q12739",
+      "fieldId": "21"
+    },
+    {
+      "id": "2105",
+      "nameEn": "Renewable Energy, Sustainability and the Environment",
+      "nameZh": "可再生能源与可持续发展",
+      "wikidata": "Q12705",
+      "fieldId": "21"
+    },
+    {
+      "id": "2200",
+      "nameEn": "General Engineering",
+      "nameZh": "工程学通论",
+      "wikidata": "Q11023",
+      "fieldId": "22"
+    },
+    {
+      "id": "2202",
+      "nameEn": "Aerospace Engineering",
+      "nameZh": "航空航天工程",
+      "wikidata": "Q3798668",
+      "fieldId": "22"
+    },
+    {
+      "id": "2203",
+      "nameEn": "Automotive Engineering",
+      "nameZh": "汽车工程",
+      "wikidata": "Q124192",
+      "fieldId": "22"
+    },
+    {
+      "id": "2204",
+      "nameEn": "Biomedical Engineering",
+      "nameZh": "生物医学工程",
+      "wikidata": "Q327092",
+      "fieldId": "22"
+    },
+    {
+      "id": "2205",
+      "nameEn": "Civil and Structural Engineering",
+      "nameZh": "土木与结构工程",
+      "wikidata": "Q77590",
+      "fieldId": "22"
+    },
+    {
+      "id": "2206",
+      "nameEn": "Computational Mechanics",
+      "nameZh": "计算力学",
+      "wikidata": "Q919765",
+      "fieldId": "22"
+    },
+    {
+      "id": "2207",
+      "nameEn": "Control and Systems Engineering",
+      "nameZh": "控制与系统工程",
+      "wikidata": "Q96703125",
+      "fieldId": "22"
+    },
+    {
+      "id": "2208",
+      "nameEn": "Electrical and Electronic Engineering",
+      "nameZh": "电气与电子工程",
+      "wikidata": "Q126095",
+      "fieldId": "22"
+    },
+    {
+      "id": "2209",
+      "nameEn": "Industrial and Manufacturing Engineering",
+      "nameZh": "工业与制造工程",
+      "wikidata": "Q11049265",
+      "fieldId": "22"
+    },
+    {
+      "id": "2210",
+      "nameEn": "Mechanical Engineering",
+      "nameZh": "机械工程",
+      "wikidata": "Q101333",
+      "fieldId": "22"
+    },
+    {
+      "id": "2211",
+      "nameEn": "Mechanics of Materials",
+      "nameZh": "材料力学",
+      "wikidata": "Q240553",
+      "fieldId": "22"
+    },
+    {
+      "id": "2212",
+      "nameEn": "Ocean Engineering",
+      "nameZh": "海洋工程",
+      "wikidata": "Q26229359",
+      "fieldId": "22"
+    },
+    {
+      "id": "2213",
+      "nameEn": "Safety, Risk, Reliability and Quality",
+      "nameZh": "安全、风险、可靠性与质量",
+      "wikidata": "Q10566551",
+      "fieldId": "22"
+    },
+    {
+      "id": "2214",
+      "nameEn": "Media Technology",
+      "nameZh": "媒体技术",
+      "wikidata": "Q1916441",
+      "fieldId": "22"
+    },
+    {
+      "id": "2215",
+      "nameEn": "Building and Construction",
+      "nameZh": "建筑与施工",
+      "wikidata": "Q385378",
+      "fieldId": "22"
+    },
+    {
+      "id": "2216",
+      "nameEn": "Architecture",
+      "nameZh": "建筑学",
+      "wikidata": "Q12271",
+      "fieldId": "22"
+    },
+    {
+      "id": "2302",
+      "nameEn": "Ecological Modeling",
+      "nameZh": "生态建模",
+      "wikidata": "Q114110264",
+      "fieldId": "23"
+    },
+    {
+      "id": "2303",
+      "nameEn": "Ecology",
+      "nameZh": "生态学",
+      "wikidata": "Q7150",
+      "fieldId": "23"
+    },
+    {
+      "id": "2304",
+      "nameEn": "Environmental Chemistry",
+      "nameZh": "环境化学",
+      "wikidata": "Q321355",
+      "fieldId": "23"
+    },
+    {
+      "id": "2305",
+      "nameEn": "Environmental Engineering",
+      "nameZh": "环境工程",
+      "wikidata": "Q146326",
+      "fieldId": "23"
+    },
+    {
+      "id": "2306",
+      "nameEn": "Global and Planetary Change",
+      "nameZh": "全球与行星变化",
+      "wikidata": "Q737514",
+      "fieldId": "23"
+    },
+    {
+      "id": "2307",
+      "nameEn": "Health, Toxicology and Mutagenesis",
+      "nameZh": "健康、毒理学与诱变",
+      "wikidata": "Q7218",
+      "fieldId": "23"
+    },
+    {
+      "id": "2308",
+      "nameEn": "Management, Monitoring, Policy and Law",
+      "nameZh": "环境管理、监测与政策法规",
+      "wikidata": "Q7748",
+      "fieldId": "23"
+    },
+    {
+      "id": "2309",
+      "nameEn": "Nature and Landscape Conservation",
+      "nameZh": "自然与景观保护",
+      "wikidata": "Q20113959",
+      "fieldId": "23"
+    },
+    {
+      "id": "2310",
+      "nameEn": "Pollution",
+      "nameZh": "污染",
+      "wikidata": "Q58734",
+      "fieldId": "23"
+    },
+    {
+      "id": "2311",
+      "nameEn": "Waste Management and Disposal",
+      "nameZh": "废弃物管理与处置",
+      "wikidata": "Q180388",
+      "fieldId": "23"
+    },
+    {
+      "id": "2312",
+      "nameEn": "Water Science and Technology",
+      "nameZh": "水科学与技术",
+      "wikidata": "Q122739993",
+      "fieldId": "23"
+    },
+    {
+      "id": "2402",
+      "nameEn": "Applied Microbiology and Biotechnology",
+      "nameZh": "应用微生物学与生物技术",
+      "wikidata": "Q7193",
+      "fieldId": "24"
+    },
+    {
+      "id": "2403",
+      "nameEn": "Immunology",
+      "nameZh": "免疫学",
+      "wikidata": "Q101929",
+      "fieldId": "24"
+    },
+    {
+      "id": "2404",
+      "nameEn": "Microbiology",
+      "nameZh": "微生物学",
+      "wikidata": "Q7193",
+      "fieldId": "24"
+    },
+    {
+      "id": "2405",
+      "nameEn": "Parasitology",
+      "nameZh": "寄生虫学",
+      "wikidata": "Q180502",
+      "fieldId": "24"
+    },
+    {
+      "id": "2406",
+      "nameEn": "Virology",
+      "nameZh": "病毒学",
+      "wikidata": "Q7215",
+      "fieldId": "24"
+    },
+    {
+      "id": "2500",
+      "nameEn": "General Materials Science",
+      "nameZh": "材料科学通论",
+      "wikidata": "Q228736",
+      "fieldId": "25"
+    },
+    {
+      "id": "2502",
+      "nameEn": "Biomaterials",
+      "nameZh": "生物材料",
+      "wikidata": "Q865663",
+      "fieldId": "25"
+    },
+    {
+      "id": "2503",
+      "nameEn": "Ceramics and Composites",
+      "nameZh": "陶瓷与复合材料",
+      "wikidata": "Q45621",
+      "fieldId": "25"
+    },
+    {
+      "id": "2504",
+      "nameEn": "Electronic, Optical and Magnetic Materials",
+      "nameZh": "电子、光学与磁性材料",
+      "wikidata": "Q214609",
+      "fieldId": "25"
+    },
+    {
+      "id": "2505",
+      "nameEn": "Materials Chemistry",
+      "nameZh": "材料化学",
+      "wikidata": "Q908684",
+      "fieldId": "25"
+    },
+    {
+      "id": "2506",
+      "nameEn": "Metals and Alloys",
+      "nameZh": "金属与合金",
+      "wikidata": "Q37756",
+      "fieldId": "25"
+    },
+    {
+      "id": "2507",
+      "nameEn": "Polymers and Plastics",
+      "nameZh": "高分子与塑料",
+      "wikidata": "Q81163",
+      "fieldId": "25"
+    },
+    {
+      "id": "2508",
+      "nameEn": "Surfaces, Coatings and Films",
+      "nameZh": "表面、涂层与薄膜",
+      "wikidata": "Q1570182",
+      "fieldId": "25"
+    },
+    {
+      "id": "2602",
+      "nameEn": "Algebra and Number Theory",
+      "nameZh": "代数与数论",
+      "wikidata": "Q3968",
+      "fieldId": "26"
+    },
+    {
+      "id": "2604",
+      "nameEn": "Applied Mathematics",
+      "nameZh": "应用数学",
+      "wikidata": "Q33521",
+      "fieldId": "26"
+    },
+    {
+      "id": "2605",
+      "nameEn": "Computational Mathematics",
+      "nameZh": "计算数学",
+      "wikidata": "Q1122491",
+      "fieldId": "26"
+    },
+    {
+      "id": "2607",
+      "nameEn": "Discrete Mathematics and Combinatorics",
+      "nameZh": "离散数学与组合数学",
+      "wikidata": "Q121416",
+      "fieldId": "26"
+    },
+    {
+      "id": "2608",
+      "nameEn": "Geometry and Topology",
+      "nameZh": "几何与拓扑",
+      "wikidata": "Q5535522",
+      "fieldId": "26"
+    },
+    {
+      "id": "2610",
+      "nameEn": "Mathematical Physics",
+      "nameZh": "数学物理",
+      "wikidata": "Q156495",
+      "fieldId": "26"
+    },
+    {
+      "id": "2611",
+      "nameEn": "Modeling and Simulation",
+      "nameZh": "建模与仿真",
+      "wikidata": "Q6888384",
+      "fieldId": "26"
+    },
+    {
+      "id": "2612",
+      "nameEn": "Numerical Analysis",
+      "nameZh": "数值分析",
+      "wikidata": "Q11216",
+      "fieldId": "26"
+    },
+    {
+      "id": "2613",
+      "nameEn": "Statistics and Probability",
+      "nameZh": "统计与概率",
+      "wikidata": "Q12483",
+      "fieldId": "26"
+    },
+    {
+      "id": "2614",
+      "nameEn": "Theoretical Computer Science",
+      "nameZh": "理论计算机科学",
+      "wikidata": "Q2878974",
+      "fieldId": "26"
+    },
+    {
+      "id": "2702",
+      "nameEn": "Anatomy",
+      "nameZh": "解剖学",
+      "wikidata": "Q514",
+      "fieldId": "27"
+    },
+    {
+      "id": "2703",
+      "nameEn": "Anesthesiology and Pain Medicine",
+      "nameZh": "麻醉与疼痛医学",
+      "wikidata": "Q615057",
+      "fieldId": "27"
+    },
+    {
+      "id": "2704",
+      "nameEn": "Biochemistry (medical)",
+      "nameZh": "医学生物化学",
+      "wikidata": "Q7094",
+      "fieldId": "27"
+    },
+    {
+      "id": "2705",
+      "nameEn": "Cardiology and Cardiovascular Medicine",
+      "nameZh": "心脏与心血管医学",
+      "wikidata": "Q10379",
+      "fieldId": "27"
+    },
+    {
+      "id": "2706",
+      "nameEn": "Critical Care and Intensive Care Medicine",
+      "nameZh": "重症医学",
+      "wikidata": "Q679690",
+      "fieldId": "27"
+    },
+    {
+      "id": "2707",
+      "nameEn": "Complementary and alternative medicine",
+      "nameZh": "补充与替代医学",
+      "wikidata": "Q188504",
+      "fieldId": "27"
+    },
+    {
+      "id": "2708",
+      "nameEn": "Dermatology",
+      "nameZh": "皮肤病学",
+      "wikidata": "Q171171",
+      "fieldId": "27"
+    },
+    {
+      "id": "2711",
+      "nameEn": "Emergency Medicine",
+      "nameZh": "急诊医学",
+      "wikidata": "Q2861470",
+      "fieldId": "27"
+    },
+    {
+      "id": "2712",
+      "nameEn": "Endocrinology, Diabetes and Metabolism",
+      "nameZh": "内分泌、糖尿病与代谢",
+      "wikidata": "Q96320251",
+      "fieldId": "27"
+    },
+    {
+      "id": "2713",
+      "nameEn": "Epidemiology",
+      "nameZh": "流行病学",
+      "wikidata": "Q133805",
+      "fieldId": "27"
+    },
+    {
+      "id": "2714",
+      "nameEn": "Family Practice",
+      "nameZh": "家庭医学",
+      "wikidata": "Q3505712",
+      "fieldId": "27"
+    },
+    {
+      "id": "2715",
+      "nameEn": "Gastroenterology",
+      "nameZh": "消化病学",
+      "wikidata": "Q120569",
+      "fieldId": "27"
+    },
+    {
+      "id": "2716",
+      "nameEn": "Genetics (clinical)",
+      "nameZh": "临床遗传学",
+      "wikidata": "Q7162",
+      "fieldId": "27"
+    },
+    {
+      "id": "2717",
+      "nameEn": "Geriatrics and Gerontology",
+      "nameZh": "老年医学与老年学",
+      "wikidata": "Q10384",
+      "fieldId": "27"
+    },
+    {
+      "id": "2718",
+      "nameEn": "Health Informatics",
+      "nameZh": "健康信息学",
+      "wikidata": "Q870895",
+      "fieldId": "27"
+    },
+    {
+      "id": "2720",
+      "nameEn": "Hematology",
+      "nameZh": "血液学",
+      "wikidata": "Q103824",
+      "fieldId": "27"
+    },
+    {
+      "id": "2721",
+      "nameEn": "Hepatology",
+      "nameZh": "肝病学",
+      "wikidata": "Q668064",
+      "fieldId": "27"
+    },
+    {
+      "id": "2723",
+      "nameEn": "Immunology and Allergy",
+      "nameZh": "免疫与过敏",
+      "wikidata": "Q101929",
+      "fieldId": "27"
+    },
+    {
+      "id": "2724",
+      "nameEn": "Internal Medicine",
+      "nameZh": "内科学",
+      "wikidata": "Q11180",
+      "fieldId": "27"
+    },
+    {
+      "id": "2725",
+      "nameEn": "Infectious Diseases",
+      "nameZh": "传染病学",
+      "wikidata": "Q18123741",
+      "fieldId": "27"
+    },
+    {
+      "id": "2726",
+      "nameEn": "Microbiology (medical)",
+      "nameZh": "医学微生物学",
+      "wikidata": "Q7193",
+      "fieldId": "27"
+    },
+    {
+      "id": "2727",
+      "nameEn": "Nephrology",
+      "nameZh": "肾脏病学",
+      "wikidata": "Q177635",
+      "fieldId": "27"
+    },
+    {
+      "id": "2728",
+      "nameEn": "Clinical Neurology",
+      "nameZh": "临床神经病学",
+      "wikidata": "Q83042",
+      "fieldId": "27"
+    },
+    {
+      "id": "2729",
+      "nameEn": "Obstetrics and Gynecology",
+      "nameZh": "妇产科学",
+      "wikidata": "Q80015",
+      "fieldId": "27"
+    },
+    {
+      "id": "2730",
+      "nameEn": "Oncology",
+      "nameZh": "肿瘤学",
+      "wikidata": "Q162555",
+      "fieldId": "27"
+    },
+    {
+      "id": "2731",
+      "nameEn": "Ophthalmology",
+      "nameZh": "眼科学",
+      "wikidata": "Q161437",
+      "fieldId": "27"
+    },
+    {
+      "id": "2732",
+      "nameEn": "Orthopedics and Sports Medicine",
+      "nameZh": "骨科与运动医学",
+      "wikidata": "Q216685",
+      "fieldId": "27"
+    },
+    {
+      "id": "2733",
+      "nameEn": "Otorhinolaryngology",
+      "nameZh": "耳鼻喉科学",
+      "wikidata": "Q189553",
+      "fieldId": "27"
+    },
+    {
+      "id": "2734",
+      "nameEn": "Pathology and Forensic Medicine",
+      "nameZh": "病理学与法医学",
+      "wikidata": "Q7208",
+      "fieldId": "27"
+    },
+    {
+      "id": "2735",
+      "nameEn": "Pediatrics, Perinatology and Child Health",
+      "nameZh": "儿科、围产期与儿童健康",
+      "wikidata": "Q123028",
+      "fieldId": "27"
+    },
+    {
+      "id": "2736",
+      "nameEn": "Pharmacology (medical)",
+      "nameZh": "医学药理学",
+      "wikidata": "Q128406",
+      "fieldId": "27"
+    },
+    {
+      "id": "2737",
+      "nameEn": "Physiology (medical)",
+      "nameZh": "医学生理学",
+      "wikidata": "Q521",
+      "fieldId": "27"
+    },
+    {
+      "id": "2738",
+      "nameEn": "Psychiatry and Mental health",
+      "nameZh": "精神病学与心理健康",
+      "wikidata": "Q7867",
+      "fieldId": "27"
+    },
+    {
+      "id": "2739",
+      "nameEn": "Public Health, Environmental and Occupational Health",
+      "nameZh": "公共卫生、环境与职业健康",
+      "wikidata": "Q189603",
+      "fieldId": "27"
+    },
+    {
+      "id": "2740",
+      "nameEn": "Pulmonary and Respiratory Medicine",
+      "nameZh": "肺部与呼吸医学",
+      "wikidata": "Q96730933",
+      "fieldId": "27"
+    },
+    {
+      "id": "2741",
+      "nameEn": "Radiology, Nuclear Medicine and Imaging",
+      "nameZh": "放射、核医学与成像",
+      "wikidata": "Q77604",
+      "fieldId": "27"
+    },
+    {
+      "id": "2742",
+      "nameEn": "Rehabilitation",
+      "nameZh": "康复医学",
+      "wikidata": "Q2795791",
+      "fieldId": "27"
+    },
+    {
+      "id": "2743",
+      "nameEn": "Reproductive Medicine",
+      "nameZh": "生殖医学",
+      "wikidata": "Q351870",
+      "fieldId": "27"
+    },
+    {
+      "id": "2745",
+      "nameEn": "Rheumatology",
+      "nameZh": "风湿病学",
+      "wikidata": "Q327657",
+      "fieldId": "27"
+    },
+    {
+      "id": "2746",
+      "nameEn": "Surgery",
+      "nameZh": "外科学",
+      "wikidata": "Q40821",
+      "fieldId": "27"
+    },
+    {
+      "id": "2747",
+      "nameEn": "Transplantation",
+      "nameZh": "移植医学",
+      "wikidata": "Q105196",
+      "fieldId": "27"
+    },
+    {
+      "id": "2748",
+      "nameEn": "Urology",
+      "nameZh": "泌尿外科学",
+      "wikidata": "Q105650",
+      "fieldId": "27"
+    },
+    {
+      "id": "2802",
+      "nameEn": "Behavioral Neuroscience",
+      "nameZh": "行为神经科学",
+      "wikidata": "Q846566",
+      "fieldId": "28"
+    },
+    {
+      "id": "2803",
+      "nameEn": "Biological Psychiatry",
+      "nameZh": "生物精神病学",
+      "wikidata": "Q2706176",
+      "fieldId": "28"
+    },
+    {
+      "id": "2804",
+      "nameEn": "Cellular and Molecular Neuroscience",
+      "nameZh": "细胞与分子神经科学",
+      "wikidata": "Q6896018",
+      "fieldId": "28"
+    },
+    {
+      "id": "2805",
+      "nameEn": "Cognitive Neuroscience",
+      "nameZh": "认知神经科学",
+      "wikidata": "Q1138951",
+      "fieldId": "28"
+    },
+    {
+      "id": "2806",
+      "nameEn": "Developmental Neuroscience",
+      "nameZh": "发育神经科学",
+      "wikidata": "Q207011",
+      "fieldId": "28"
+    },
+    {
+      "id": "2807",
+      "nameEn": "Endocrine and Autonomic Systems",
+      "nameZh": "内分泌与自主神经系统",
+      "wikidata": "Q162606",
+      "fieldId": "28"
+    },
+    {
+      "id": "2808",
+      "nameEn": "Neurology",
+      "nameZh": "神经病学",
+      "wikidata": "Q83042",
+      "fieldId": "28"
+    },
+    {
+      "id": "2809",
+      "nameEn": "Sensory Systems",
+      "nameZh": "感觉系统",
+      "wikidata": "Q162668",
+      "fieldId": "28"
+    },
+    {
+      "id": "2910",
+      "nameEn": "Issues, ethics and legal aspects",
+      "nameZh": "护理伦理与法律",
+      "wikidata": "Q9465",
+      "fieldId": "29"
+    },
+    {
+      "id": "2911",
+      "nameEn": "Leadership and Management",
+      "nameZh": "护理领导与管理",
+      "wikidata": "Q484275",
+      "fieldId": "29"
+    },
+    {
+      "id": "2916",
+      "nameEn": "Nutrition and Dietetics",
+      "nameZh": "营养与膳食学",
+      "wikidata": "Q113129166",
+      "fieldId": "29"
+    },
+    {
+      "id": "2922",
+      "nameEn": "Research and Theory",
+      "nameZh": "护理研究与理论",
+      "wikidata": "Q42240",
+      "fieldId": "29"
+    },
+    {
+      "id": "3002",
+      "nameEn": "Drug Discovery",
+      "nameZh": "药物发现",
+      "wikidata": "Q1418791",
+      "fieldId": "30"
+    },
+    {
+      "id": "3003",
+      "nameEn": "Pharmaceutical Science",
+      "nameZh": "制药科学",
+      "wikidata": "Q7180763",
+      "fieldId": "30"
+    },
+    {
+      "id": "3004",
+      "nameEn": "Pharmacology",
+      "nameZh": "药理学",
+      "wikidata": "Q128406",
+      "fieldId": "30"
+    },
+    {
+      "id": "3005",
+      "nameEn": "Toxicology",
+      "nameZh": "毒理学",
+      "wikidata": "Q7218",
+      "fieldId": "30"
+    },
+    {
+      "id": "3102",
+      "nameEn": "Acoustics and Ultrasonics",
+      "nameZh": "声学与超声学",
+      "wikidata": "Q82811",
+      "fieldId": "31"
+    },
+    {
+      "id": "3103",
+      "nameEn": "Astronomy and Astrophysics",
+      "nameZh": "天文学与天体物理",
+      "wikidata": "Q333",
+      "fieldId": "31"
+    },
+    {
+      "id": "3104",
+      "nameEn": "Condensed Matter Physics",
+      "nameZh": "凝聚态物理",
+      "wikidata": "Q214781",
+      "fieldId": "31"
+    },
+    {
+      "id": "3105",
+      "nameEn": "Instrumentation",
+      "nameZh": "仪器科学",
+      "wikidata": "Q1770203",
+      "fieldId": "31"
+    },
+    {
+      "id": "3106",
+      "nameEn": "Nuclear and High Energy Physics",
+      "nameZh": "核与高能物理",
+      "wikidata": "Q350265",
+      "fieldId": "31"
+    },
+    {
+      "id": "3107",
+      "nameEn": "Atomic and Molecular Physics, and Optics",
+      "nameZh": "原子分子物理与光学",
+      "wikidata": "Q489328",
+      "fieldId": "31"
+    },
+    {
+      "id": "3108",
+      "nameEn": "Radiation",
+      "nameZh": "辐射",
+      "wikidata": "Q18335",
+      "fieldId": "31"
+    },
+    {
+      "id": "3109",
+      "nameEn": "Statistical and Nonlinear Physics",
+      "nameZh": "统计与非线性物理",
+      "wikidata": "Q677916",
+      "fieldId": "31"
+    },
+    {
+      "id": "3200",
+      "nameEn": "General Psychology",
+      "nameZh": "普通心理学",
+      "wikidata": "Q1361345",
+      "fieldId": "32"
+    },
+    {
+      "id": "3202",
+      "nameEn": "Applied Psychology",
+      "nameZh": "应用心理学",
+      "wikidata": "Q538904",
+      "fieldId": "32"
+    },
+    {
+      "id": "3203",
+      "nameEn": "Clinical Psychology",
+      "nameZh": "临床心理学",
+      "wikidata": "Q199906",
+      "fieldId": "32"
+    },
+    {
+      "id": "3204",
+      "nameEn": "Developmental and Educational Psychology",
+      "nameZh": "发展与教育心理学",
+      "wikidata": "Q175002",
+      "fieldId": "32"
+    },
+    {
+      "id": "3205",
+      "nameEn": "Experimental and Cognitive Psychology",
+      "nameZh": "实验与认知心理学",
+      "wikidata": "Q23373",
+      "fieldId": "32"
+    },
+    {
+      "id": "3206",
+      "nameEn": "Neuropsychology and Physiological Psychology",
+      "nameZh": "神经心理与生理心理学",
+      "wikidata": "Q3872",
+      "fieldId": "32"
+    },
+    {
+      "id": "3207",
+      "nameEn": "Social Psychology",
+      "nameZh": "社会心理学",
+      "wikidata": "Q161272",
+      "fieldId": "32"
+    },
+    {
+      "id": "3300",
+      "nameEn": "General Social Sciences",
+      "nameZh": "社会科学通论",
+      "wikidata": "Q34749",
+      "fieldId": "33"
+    },
+    {
+      "id": "3302",
+      "nameEn": "Archeology",
+      "nameZh": "考古学",
+      "wikidata": "Q23498",
+      "fieldId": "33"
+    },
+    {
+      "id": "3303",
+      "nameEn": "Development",
+      "nameZh": "发展研究",
+      "wikidata": "Q651571",
+      "fieldId": "33"
+    },
+    {
+      "id": "3304",
+      "nameEn": "Education",
+      "nameZh": "教育学",
+      "wikidata": "Q8434",
+      "fieldId": "33"
+    },
+    {
+      "id": "3305",
+      "nameEn": "Geography, Planning and Development",
+      "nameZh": "地理、规划与发展",
+      "wikidata": "Q1071",
+      "fieldId": "33"
+    },
+    {
+      "id": "3306",
+      "nameEn": "Health",
+      "nameZh": "健康研究",
+      "wikidata": "Q12147",
+      "fieldId": "33"
+    },
+    {
+      "id": "3307",
+      "nameEn": "Human Factors and Ergonomics",
+      "nameZh": "人因工程与工效学",
+      "wikidata": "Q1750812",
+      "fieldId": "33"
+    },
+    {
+      "id": "3308",
+      "nameEn": "Law",
+      "nameZh": "法学",
+      "wikidata": "Q7748",
+      "fieldId": "33"
+    },
+    {
+      "id": "3309",
+      "nameEn": "Library and Information Sciences",
+      "nameZh": "图书馆与信息科学",
+      "wikidata": "Q13420675",
+      "fieldId": "33"
+    },
+    {
+      "id": "3310",
+      "nameEn": "Linguistics and Language",
+      "nameZh": "语言学与语言",
+      "wikidata": "Q8162",
+      "fieldId": "33"
+    },
+    {
+      "id": "3311",
+      "nameEn": "Safety Research",
+      "nameZh": "安全研究",
+      "wikidata": "Q998500",
+      "fieldId": "33"
+    },
+    {
+      "id": "3312",
+      "nameEn": "Sociology and Political Science",
+      "nameZh": "社会学与政治科学",
+      "wikidata": "Q34749",
+      "fieldId": "33"
+    },
+    {
+      "id": "3313",
+      "nameEn": "Transportation",
+      "nameZh": "交通运输",
+      "wikidata": "Q7590",
+      "fieldId": "33"
+    },
+    {
+      "id": "3314",
+      "nameEn": "Anthropology",
+      "nameZh": "人类学",
+      "wikidata": "Q23404",
+      "fieldId": "33"
+    },
+    {
+      "id": "3315",
+      "nameEn": "Communication",
+      "nameZh": "传播学",
+      "wikidata": "Q11024",
+      "fieldId": "33"
+    },
+    {
+      "id": "3316",
+      "nameEn": "Cultural Studies",
+      "nameZh": "文化研究",
+      "wikidata": "Q1143546",
+      "fieldId": "33"
+    },
+    {
+      "id": "3317",
+      "nameEn": "Demography",
+      "nameZh": "人口学",
+      "wikidata": "Q37732",
+      "fieldId": "33"
+    },
+    {
+      "id": "3318",
+      "nameEn": "Gender Studies",
+      "nameZh": "性别研究",
+      "wikidata": "Q1662673",
+      "fieldId": "33"
+    },
+    {
+      "id": "3319",
+      "nameEn": "Life-span and Life-course Studies",
+      "nameZh": "生命周期与历程研究",
+      "wikidata": "Q22675021",
+      "fieldId": "33"
+    },
+    {
+      "id": "3320",
+      "nameEn": "Political Science and International Relations",
+      "nameZh": "政治学与国际关系",
+      "wikidata": "Q55659900",
+      "fieldId": "33"
+    },
+    {
+      "id": "3321",
+      "nameEn": "Public Administration",
+      "nameZh": "公共管理",
+      "wikidata": "Q31728",
+      "fieldId": "33"
+    },
+    {
+      "id": "3322",
+      "nameEn": "Urban Studies",
+      "nameZh": "城市研究",
+      "wikidata": "Q23578769",
+      "fieldId": "33"
+    },
+    {
+      "id": "3402",
+      "nameEn": "Equine",
+      "nameZh": "马科动物",
+      "wikidata": "Q726",
+      "fieldId": "34"
+    },
+    {
+      "id": "3404",
+      "nameEn": "Small Animals",
+      "nameZh": "小动物",
+      "wikidata": "Q729",
+      "fieldId": "34"
+    },
+    {
+      "id": "3500",
+      "nameEn": "General Dentistry",
+      "nameZh": "牙科学通论",
+      "wikidata": "Q12128",
+      "fieldId": "35"
+    },
+    {
+      "id": "3504",
+      "nameEn": "Oral Surgery",
+      "nameZh": "口腔外科",
+      "wikidata": "Q504033",
+      "fieldId": "35"
+    },
+    {
+      "id": "3505",
+      "nameEn": "Orthodontics",
+      "nameZh": "正畸学",
+      "wikidata": "Q118301",
+      "fieldId": "35"
+    },
+    {
+      "id": "3506",
+      "nameEn": "Periodontics",
+      "nameZh": "牙周病学",
+      "wikidata": "Q938196",
+      "fieldId": "35"
+    },
+    {
+      "id": "3600",
+      "nameEn": "General Health Professions",
+      "nameZh": "卫生专业通论",
+      "wikidata": "Q3922583",
+      "fieldId": "36"
+    },
+    {
+      "id": "3603",
+      "nameEn": "Complementary and Manual Therapy",
+      "nameZh": "辅助与手法治疗",
+      "wikidata": "Q64831118",
+      "fieldId": "36"
+    },
+    {
+      "id": "3604",
+      "nameEn": "Emergency Medical Services",
+      "nameZh": "急救医疗服务",
+      "wikidata": "Q860447",
+      "fieldId": "36"
+    },
+    {
+      "id": "3605",
+      "nameEn": "Health Information Management",
+      "nameZh": "健康信息管理",
+      "wikidata": "Q55693901",
+      "fieldId": "36"
+    },
+    {
+      "id": "3607",
+      "nameEn": "Medical Laboratory Technology",
+      "nameZh": "医学检验技术",
+      "wikidata": "Q28119945",
+      "fieldId": "36"
+    },
+    {
+      "id": "3608",
+      "nameEn": "Medical Terminology",
+      "nameZh": "医学术语",
+      "wikidata": "Q1192539",
+      "fieldId": "36"
+    },
+    {
+      "id": "3609",
+      "nameEn": "Occupational Therapy",
+      "nameZh": "作业治疗",
+      "wikidata": "Q380141",
+      "fieldId": "36"
+    },
+    {
+      "id": "3611",
+      "nameEn": "Pharmacy",
+      "nameZh": "药学",
+      "wikidata": "Q614304",
+      "fieldId": "36"
+    },
+    {
+      "id": "3612",
+      "nameEn": "Physical Therapy, Sports Therapy and Rehabilitation",
+      "nameZh": "物理治疗、运动治疗与康复",
+      "wikidata": "Q186005",
+      "fieldId": "36"
+    },
+    {
+      "id": "3614",
+      "nameEn": "Radiological and Ultrasound Technology",
+      "nameZh": "放射与超声技术",
+      "wikidata": "Q77604",
+      "fieldId": "36"
+    },
+    {
+      "id": "3616",
+      "nameEn": "Speech and Hearing",
+      "nameZh": "言语与听觉",
+      "wikidata": "Q42195840",
+      "fieldId": "36"
+    }
+  ]
+}

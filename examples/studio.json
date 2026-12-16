@@ -1,0 +1,112 @@
+{
+  "conversation": {
+    "sourceId": "host",
+    "sessionId": "studio-levels",
+    "project": "画室协作",
+    "turns": [
+      {
+        "uuid": "u1",
+        "role": "user",
+        "timestamp": "2026-12-14T10:12:00+08:00",
+        "text": "我只听说过甘特图，没弄懂它。还有一件事，把任务的依赖连起来，最费时的链会决定最后交付日吗？"
+      },
+      {
+        "uuid": "a1",
+        "role": "assistant",
+        "timestamp": "2026-12-14T10:12:12+08:00",
+        "text": "对于工期固定且资源充足的项目，这叫关键路径。也有人会用贝叶斯推断。"
+      },
+      {
+        "uuid": "u2",
+        "role": "user",
+        "timestamp": "2026-12-14T10:13:47+08:00",
+        "text": "假如两条互不依赖的链都是四天，只把其中一条缩短到三天，另一条还要四天，所以交付日不会提前。那两条是不是都是关键路径？"
+      },
+      {
+        "uuid": "a2",
+        "role": "assistant",
+        "timestamp": "2026-12-14T10:13:58+08:00",
+        "text": "是的。可以再考虑蒙特卡洛方法和层流。"
+      },
+      {
+        "uuid": "u3",
+        "role": "user",
+        "timestamp": "2026-12-14T10:16:11+08:00",
+        "text": "我在画室的排期实验中，把每道工序的用时从过去的样本里随机抽出来，重复模拟了一万次。算出来有八千两百次在周五前完工，我又把试验次数加倍，比例仍在百分之八十二附近。"
+      },
+      {
+        "uuid": "u4",
+        "role": "user",
+        "timestamp": "2026-12-14T10:17:05+08:00",
+        "text": "我现在敢说我已经完全掌握甘特图了！其实还是你来画吧，我不太记得怎么画。"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "termEn": "Gantt chart",
+      "basis": "subject",
+      "termZh": "甘特图",
+      "wikiTitleGuess": "Gantt chart",
+      "subfieldId": "1803",
+      "turnUuid": "u1",
+      "why": "这里直接提到了用于展示项目任务和时间安排的甘特图。",
+      "difference": null,
+      "confidence": "high",
+      "learning": {
+        "level": "mentioned",
+        "reason": "用户先说只听过，后来虽自称掌握，却说忘了怎么画并请助手代画。两次发言都没有解释画法或展示实际操作。",
+        "scope": "甘特图的画法"
+      },
+      "quote": "我只听说过甘特图，没弄懂它。",
+      "speaker": "user"
+    },
+    {
+      "termEn": "Critical path method",
+      "basis": "subject",
+      "termZh": "关键路径法",
+      "wikiTitleGuess": "Critical path method",
+      "subfieldId": "1803",
+      "turnUuid": "u2",
+      "why": "按任务依赖找出决定工期的最长路径，可以解释为什么两条路径并列最长时只缩短一条无法提前交付。",
+      "difference": null,
+      "confidence": "high",
+      "learning": {
+        "level": "understood",
+        "reason": "用户先问最长依赖链与工期的关系，在得到解释后自行推演两条路径同为四天的情形，并追问能否有多条关键路径。这个例子是假设，未涉及实际调整排期。",
+        "support": {
+          "turnUuid": "u1",
+          "userQuote": "把任务的依赖连起来，最费时的链会决定最后交付日吗？"
+        },
+        "scope": "并列关键路径与总工期",
+        "ideaOrigin": "assistant_first",
+        "nameSource": "assistant"
+      },
+      "quote": "假如两条互不依赖的链都是四天，只把其中一条缩短到三天，另一条还要四天，所以交付日不会提前。那两条是不是都是关键路径？",
+      "speaker": "user"
+    },
+    {
+      "termEn": "Monte Carlo method",
+      "basis": "principle",
+      "termZh": "蒙特卡洛方法",
+      "wikiTitleGuess": "Monte Carlo method",
+      "subfieldId": "2611",
+      "turnUuid": "u3",
+      "why": "从历史工时中随机抽样并重复模拟，用按期完工的频率估计交付概率，符合蒙特卡洛方法。",
+      "difference": null,
+      "confidence": "high",
+      "learning": {
+        "level": "applied",
+        "reason": "用户描述了自己在画室排期中如何抽样和模拟，并将试验次数加倍，检查按期完工的估计概率是否仍在 82% 附近。这支持本次应用，不能据此推定熟练掌握。",
+        "support": {
+          "turnUuid": "u3",
+          "userQuote": "算出来有八千两百次在周五前完工，我又把试验次数加倍，比例仍在百分之八十二附近。"
+        },
+        "scope": "用随机抽样估计工期",
+        "nameSource": "assistant"
+      },
+      "quote": "我在画室的排期实验中，把每道工序的用时从过去的样本里随机抽出来，重复模拟了一万次。",
+      "speaker": "user"
+    }
+  ]
+}

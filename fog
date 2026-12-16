@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+# Keep relative transcript paths relative to the caller. A desktop shell and a
+# terminal can have different Node installations on macOS.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+for runtime in node /opt/homebrew/opt/node@24/bin/node /usr/local/opt/node@24/bin/node /opt/homebrew/bin/node /usr/local/bin/node; do
+  if "$runtime" -e 'process.exit(Number(process.versions.node.split(".")[0])>=24?0:1)' >/dev/null 2>&1; then
+    exec "$runtime" "$here/src/cli.ts" "$@"
+  fi
+done
+echo "知识迷雾需要 Node.js 24 或更新版本。" >&2
+exit 1

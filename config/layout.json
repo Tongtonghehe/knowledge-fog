@@ -1,0 +1,125 @@
+{
+  "domainCenters": {
+    "Social Sciences": [
+      -130,
+      0
+    ],
+    "Physical Sciences": [
+      -32,
+      0
+    ],
+    "Life Sciences": [
+      60,
+      0
+    ],
+    "Health Sciences": [
+      133,
+      0
+    ]
+  },
+  "unclassifiedSeed": [
+    5,
+    -67
+  ],
+  "goldenAngleDeg": 137.50776,
+  "fieldSpiralDeg": 19,
+  "subfieldSpiralDeg": 7,
+  "cellCapDeg": 9.2,
+  "conceptCapRatio": 0.94,
+  "projection": {
+    "globeUntilZoom": 3,
+    "mercatorFromZoom": 4.5
+  },
+  "zoomRanges": {
+    "domainLabels": [
+      0,
+      2.95
+    ],
+    "fieldLabels": [
+      2.65,
+      4.6
+    ],
+    "subfieldLabels": [
+      3.5,
+      24
+    ],
+    "litNodes": [
+      0,
+      24
+    ],
+    "fringeNodes": [
+      3.5,
+      24
+    ],
+    "nodeLabels": [
+      3.85,
+      24
+    ]
+  },
+  "colors": {
+    "domains": {
+      "Social Sciences": "#F6AC50",
+      "Physical Sciences": "#54A0FF",
+      "Health Sciences": "#FB778A",
+      "Life Sciences": "#50D1A6"
+    },
+    "unclassified": "#9AA4B2",
+    "fog": "#161E2C",
+    "background": "#0A101A",
+    "litOpacity": 0.78,
+    "fringeOpacity": 0.4,
+    "fogOpacity": 0.23,
+    "palettes": {
+      "Physical Sciences": [
+        "#618CDA",
+        "#4A70AE",
+        "#65B2D7",
+        "#476495",
+        "#88B4E5",
+        "#4B92BA",
+        "#6983BF",
+        "#547790",
+        "#447BA4",
+        "#5C94B4"
+      ],
+      "Social Sciences": [
+        "#DC966B",
+        "#B47D68",
+        "#D6AB74",
+        "#B37E4E",
+        "#F4C583",
+        "#C3936E",
+        "#BE8174",
+        "#DC9760",
+        "#9C7C67",
+        "#CA875C"
+      ],
+      "Life Sciences": [
+        "#5BAE96",
+        "#488B79",
+        "#6AB495",
+        "#549693",
+        "#80CAB4",
+        "#5E9E7B",
+        "#428477",
+        "#6DB4AD",
+        "#719E8B",
+        "#6A9C73"
+      ],
+      "Health Sciences": [
+        "#C28FAF",
+        "#A376A1",
+        "#D6A3B1",
+        "#AD717F",
+        "#D89DBF",
+        "#A88EAC",
+        "#BD7793",
+        "#B17F92",
+        "#C598BE",
+        "#976588"
+      ]
+    }
+  },
+  "sampleCount": 14000,
+  "relaxations": 14
+}

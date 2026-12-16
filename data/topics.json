@@ -1,0 +1,659 @@
+{
+  "entries": [
+    {
+      "id": "Q7600677",
+      "zhLabel": "计算机图形学",
+      "enTitle": "Computer graphics",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q184793",
+      "zhLabel": "计算机辅助设计",
+      "enTitle": "Computer-aided design",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q18386598",
+      "zhLabel": "参数化设计",
+      "enTitle": "Parametric design",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q48769818",
+      "zhLabel": "几何约束",
+      "enTitle": "Constraint (computer-aided design)",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q1002535",
+      "zhLabel": "几何建模",
+      "enTitle": "Geometric modeling",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q214728",
+      "zhLabel": "贝塞尔曲线",
+      "enTitle": "Bézier curve",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q926066",
+      "zhLabel": "贝塞尔曲面",
+      "enTitle": "Bézier surface",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q1179419",
+      "zhLabel": "德卡斯特里奥算法",
+      "enTitle": "De Casteljau's algorithm",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q2083109",
+      "zhLabel": "B样条",
+      "enTitle": "B-spline",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q734737",
+      "zhLabel": "非均匀有理B样条",
+      "enTitle": "Non-uniform rational B-spline",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q1529124",
+      "zhLabel": "细分曲面",
+      "enTitle": "Subdivision surface",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q619942",
+      "zhLabel": "光线追踪",
+      "enTitle": "Ray tracing (graphics)",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q752176",
+      "zhLabel": "纹理映射",
+      "enTitle": "Texture mapping",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q1531701",
+      "zhLabel": "全局光照",
+      "enTitle": "Global illumination",
+      "subfieldId": "1704"
+    },
+    {
+      "id": "Q2539",
+      "zhLabel": "机器学习",
+      "enTitle": "Machine learning",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q30642",
+      "zhLabel": "自然语言处理",
+      "enTitle": "Natural language processing",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q197536",
+      "zhLabel": "深度学习",
+      "enTitle": "Deep learning",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q192776",
+      "zhLabel": "神经网络",
+      "enTitle": "Neural network (machine learning)",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q1457734",
+      "zhLabel": "循环神经网络",
+      "enTitle": "Recurrent neural network",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q103701642",
+      "zhLabel": "注意力机制",
+      "enTitle": "Attention (machine learning)",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q85810444",
+      "zhLabel": "Transformer",
+      "enTitle": "Transformer (deep learning)",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q115305900",
+      "zhLabel": "大语言模型",
+      "enTitle": "Large language model",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q18395344",
+      "zhLabel": "词嵌入",
+      "enTitle": "Word embedding",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q108941486",
+      "zhLabel": "提示工程",
+      "enTitle": "Prompt engineering",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q117286419",
+      "zhLabel": "模型微调",
+      "enTitle": "Fine-tuning (deep learning)",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q121362277",
+      "zhLabel": "检索增强生成",
+      "enTitle": "Retrieval-augmented generation",
+      "subfieldId": "1702"
+    },
+    {
+      "id": "Q816826",
+      "zhLabel": "信息检索",
+      "enTitle": "Information retrieval",
+      "subfieldId": "1710"
+    },
+    {
+      "id": "Q857102",
+      "zhLabel": "软件设计",
+      "enTitle": "Software design",
+      "subfieldId": "1712"
+    },
+    {
+      "id": "Q131560",
+      "zhLabel": "KISS原则",
+      "enTitle": "KISS principle",
+      "subfieldId": "1712"
+    },
+    {
+      "id": "Q556987",
+      "zhLabel": "YAGNI原则",
+      "enTitle": "You aren't gonna need it",
+      "subfieldId": "1712"
+    },
+    {
+      "id": "Q1620158",
+      "zhLabel": "模块化设计",
+      "enTitle": "Modular design",
+      "subfieldId": "1712"
+    }
+  ],
+  "topics": [
+    {
+      "id": "graphics",
+      "name": "计算机图形学",
+      "subfieldId": "1704",
+      "subjectId": "Q7600677",
+      "description": "从几何形状到屏幕上的图像，取图形学课程的建模与渲染单元。",
+      "claims": [
+        {
+          "conceptId": "Q1002535",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q214728",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q1529124",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q619942",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q752176",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q1531701",
+          "member": true,
+          "source": "cs184"
+        },
+        {
+          "conceptId": "Q926066",
+          "member": true,
+          "source": "patch"
+        },
+        {
+          "conceptId": "Q1179419",
+          "member": true,
+          "source": "patch"
+        },
+        {
+          "conceptId": "Q2083109",
+          "member": true,
+          "source": "splines"
+        }
+      ]
+    },
+    {
+      "id": "cad",
+      "name": "计算机辅助设计",
+      "subfieldId": "1704",
+      "subjectId": "Q184793",
+      "description": "选取辅助几何设计和参数化建模中的方法。",
+      "claims": [
+        {
+          "conceptId": "Q214728",
+          "member": true,
+          "source": "ecs278"
+        },
+        {
+          "conceptId": "Q926066",
+          "member": true,
+          "source": "ecs278"
+        },
+        {
+          "conceptId": "Q2083109",
+          "member": true,
+          "source": "ecs278"
+        },
+        {
+          "conceptId": "Q1529124",
+          "member": true,
+          "source": "ecs278"
+        },
+        {
+          "conceptId": "Q18386598",
+          "member": true,
+          "source": "fusion"
+        },
+        {
+          "conceptId": "Q48769818",
+          "member": true,
+          "source": "fusion"
+        },
+        {
+          "conceptId": "Q18386598",
+          "member": true,
+          "source": "cad"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "name": "几何建模",
+      "subfieldId": "1704",
+      "subjectId": "Q1002535",
+      "description": "用曲线与曲面来表示物体形状。",
+      "claims": [
+        {
+          "conceptId": "Q214728",
+          "member": true,
+          "source": "ecs178"
+        },
+        {
+          "conceptId": "Q2083109",
+          "member": true,
+          "source": "ecs178"
+        },
+        {
+          "conceptId": "Q734737",
+          "member": true,
+          "source": "ecs178"
+        },
+        {
+          "conceptId": "Q926066",
+          "member": true,
+          "source": "ecs278"
+        },
+        {
+          "conceptId": "Q1529124",
+          "member": true,
+          "source": "ecs278"
+        }
+      ]
+    },
+    {
+      "id": "parametric",
+      "name": "参数化设计",
+      "subfieldId": "1704",
+      "subjectId": "Q18386598",
+      "description": "用几何约束和尺寸参数表达设计意图，先从草图约束入手。",
+      "claims": [
+        {
+          "conceptId": "Q48769818",
+          "member": true,
+          "source": "inventor"
+        }
+      ]
+    },
+    {
+      "id": "curve",
+      "name": "单参数曲线",
+      "subfieldId": "1704",
+      "description": "比较标准几何对象本身。这里的曲线用一个独立参数求值。",
+      "claims": [
+        {
+          "conceptId": "Q214728",
+          "member": true,
+          "source": "patch"
+        },
+        {
+          "conceptId": "Q926066",
+          "member": false,
+          "source": "patch"
+        }
+      ]
+    },
+    {
+      "id": "surface",
+      "name": "双参数曲面",
+      "subfieldId": "1704",
+      "description": "比较标准几何对象本身。这里的曲面需要两个独立参数。",
+      "claims": [
+        {
+          "conceptId": "Q926066",
+          "member": true,
+          "source": "patch"
+        },
+        {
+          "conceptId": "Q214728",
+          "member": false,
+          "source": "patch"
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "name": "机器学习",
+      "subfieldId": "1702",
+      "subjectId": "Q2539",
+      "description": "从神经网络到语言模型的训练和使用。",
+      "claims": [
+        {
+          "conceptId": "Q192776",
+          "member": true,
+          "source": "mlp"
+        },
+        {
+          "conceptId": "Q197536",
+          "member": true,
+          "source": "mlp"
+        },
+        {
+          "conceptId": "Q18395344",
+          "member": true,
+          "source": "embedding"
+        },
+        {
+          "conceptId": "Q1457734",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q103701642",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q85810444",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q115305900",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q108941486",
+          "member": true,
+          "source": "tune"
+        },
+        {
+          "conceptId": "Q117286419",
+          "member": true,
+          "source": "tune"
+        }
+      ]
+    },
+    {
+      "id": "nlp",
+      "name": "自然语言处理",
+      "subfieldId": "1702",
+      "subjectId": "Q30642",
+      "description": "语言表示、文本理解、检索与生成。",
+      "claims": [
+        {
+          "conceptId": "Q18395344",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q192776",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q1457734",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q103701642",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q85810444",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q115305900",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q108941486",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q121362277",
+          "member": true,
+          "source": "nlp"
+        },
+        {
+          "conceptId": "Q816826",
+          "member": true,
+          "source": "ir"
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "name": "大语言模型",
+      "subfieldId": "1702",
+      "subjectId": "Q115305900",
+      "description": "聚焦大语言模型的结构、适配与应用方法。",
+      "claims": [
+        {
+          "conceptId": "Q85810444",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q103701642",
+          "member": true,
+          "source": "transformer"
+        },
+        {
+          "conceptId": "Q108941486",
+          "member": true,
+          "source": "tune"
+        },
+        {
+          "conceptId": "Q117286419",
+          "member": true,
+          "source": "tune"
+        },
+        {
+          "conceptId": "Q121362277",
+          "member": true,
+          "source": "rag"
+        }
+      ]
+    },
+    {
+      "id": "adapt",
+      "name": "语言模型适配",
+      "subfieldId": "1702",
+      "description": "在任务中通过训练或提示改变模型的输出。",
+      "claims": [
+        {
+          "conceptId": "Q108941486",
+          "member": true,
+          "source": "tune"
+        },
+        {
+          "conceptId": "Q117286419",
+          "member": true,
+          "source": "tune"
+        }
+      ]
+    },
+    {
+      "id": "rag",
+      "name": "检索增强生成",
+      "subfieldId": "1702",
+      "subjectId": "Q121362277",
+      "description": "把检索到的外部材料提供给语言模型。",
+      "claims": [
+        {
+          "conceptId": "Q816826",
+          "member": true,
+          "source": "rag"
+        },
+        {
+          "conceptId": "Q115305900",
+          "member": true,
+          "source": "rag"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "软件设计",
+      "subfieldId": "1712",
+      "subjectId": "Q857102",
+      "description": "从简化功能和划分职责入手的设计原则。",
+      "claims": [
+        {
+          "conceptId": "Q131560",
+          "member": true,
+          "source": "software"
+        },
+        {
+          "conceptId": "Q556987",
+          "member": true,
+          "source": "software"
+        },
+        {
+          "conceptId": "Q1620158",
+          "member": true,
+          "source": "software"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "cs184": {
+      "label": "加州大学伯克利分校 · CS 184",
+      "url": "https://www2.eecs.berkeley.edu/Courses/CS184/",
+      "note": "图形学课程列出几何建模、曲线、细分曲面、纹理与光照渲染。"
+    },
+    "splines": {
+      "label": "伯克利 CS 184 · 曲线与曲面",
+      "url": "https://www-inst.eecs.berkeley.edu/~cs184/fa12/",
+      "note": "课程中讲授贝塞尔曲线与 B 样条。"
+    },
+    "patch": {
+      "label": "伯克利 CS 184 · 贝塞尔求值",
+      "url": "https://cs184.eecs.berkeley.edu/sp26/hw/hw2/section1/",
+      "note": "练习区分单参数 t 的贝塞尔曲线与双参数 u、v 的贝塞尔曲面，并分别求值。"
+    },
+    "ecs278": {
+      "label": "加州大学戴维斯分校 · ECS 278",
+      "url": "https://cs.ucdavis.edu/schedules-classes/ecs-278-computer-aided-geometric-design",
+      "note": "计算机辅助几何设计课程明确覆盖贝塞尔曲线与曲面、B 样条和细分曲面。"
+    },
+    "ecs178": {
+      "label": "加州大学戴维斯分校 · ECS 178",
+      "url": "https://cs.ucdavis.edu/schedules-classes/ecs-178-geometric-modeling",
+      "note": "几何建模课程讲授贝塞尔表示、B 样条与有理样条。"
+    },
+    "fusion": {
+      "label": "Autodesk · 参数化建模",
+      "url": "https://www.autodesk.com/learn/catalog/parametric",
+      "note": "CAD 参数化建模单元包含使用参数约束草图几何。"
+    },
+    "inventor": {
+      "label": "Autodesk Inventor · 二维草图",
+      "url": "https://www.autodesk.com/learn/ondemand/curated/inventor-parametric-modeling/3fSvE28JYygjjqbOr1hRHR",
+      "note": "以命名尺寸参数和草图约束控制零件设计。"
+    },
+    "mlp": {
+      "label": "Google 机器学习课程 · 神经网络",
+      "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+      "note": "从网络的节点、隐藏层与激活函数讲到深层神经网络。"
+    },
+    "embedding": {
+      "label": "Google 机器学习课程 · 嵌入",
+      "url": "https://developers.google.com/machine-learning/crash-course/embeddings/",
+      "note": "用低维嵌入表示数据，包含词语的向量表示。"
+    },
+    "transformer": {
+      "label": "Google 机器学习课程 · 语言模型",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+      "note": "比较循环模型与大语言模型，介绍 Transformer 和注意力机制。"
+    },
+    "tune": {
+      "label": "Google 机器学习课程 · 模型适配",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/tuning",
+      "note": "在大语言模型的使用场景下区分模型微调与提示工程。"
+    },
+    "rag": {
+      "label": "Google Cloud · 检索增强生成",
+      "url": "https://cloud.google.com/use-cases/retrieval-augmented-generation",
+      "note": "说明如何将信息检索引入大语言模型生成过程。"
+    },
+    "nlp": {
+      "label": "斯坦福大学 · CS 224N",
+      "url": "https://web.stanford.edu/class/cs224n/",
+      "note": "自然语言处理课程涵盖词向量、神经网络、注意力、语言模型、提示和检索增强。"
+    },
+    "ir": {
+      "label": "斯坦福大学 · CS 276",
+      "url": "https://web.stanford.edu/class/cs276/index.html",
+      "note": "课程将信息检索列为自然语言处理中的一项任务。"
+    },
+    "software": {
+      "label": "哈佛大学 Kempner Institute · 软件设计原则",
+      "url": "https://handbook.eng.kempnerinstitute.harvard.edu/s2_swe_for_research/software_design_principles.html",
+      "note": "软件设计章节并列介绍 KISS、YAGNI，并讨论怎么把程序拆成职责单一、接口精简的模块。"
+    },
+    "cad": {
+      "label": "Autodesk · 参数化建模的原理",
+      "url": "https://www.autodesk.com/solutions/parametric-modeling",
+      "note": "课程解释了尺寸、公式与几何约束如何控制 CAD 模型，并将参数化建模列为 CAD 工具。"
+    }
+  }
+}

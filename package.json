@@ -1,0 +1,66 @@
+{
+  "name": "knowledge-fog",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "fog": "./src/cli.ts"
+  },
+  "scripts": {
+    "fog": "node src/cli.ts",
+    "dev": "pnpm build && node --watch src/cli.ts serve",
+    "build": "node atlas-study/relations/build.mjs && node plugins/build.ts",
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p web",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:capacity": "node atlas-study/qa/world.mjs --capacity",
+    "test:relations": "node atlas-study/qa/relations.mjs && node atlas-study/qa/incremental.mjs && node atlas-study/qa/world.mjs && node atlas-study/qa/relations-browser.mjs",
+    "check": "pnpm typecheck && pnpm lint && pnpm build && pnpm test",
+    "package:local": "pnpm build && pnpm preview:build && python3 scripts/package.py",
+    "start": "node src/cli.ts serve",
+    "verify": "pnpm check && pnpm test:relations",
+    "test:dense": "node atlas-study/qa/world.mjs --dense",
+    "test:memory": "node atlas-study/qa/memory.mjs 313 10000 30000 50000 --wide --repeat",
+    "test:library": "node atlas-study/qa/large-library.mjs 50000",
+    "preview:build": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.120",
+    "@ai-sdk/deepseek": "3.0.98",
+    "@ai-sdk/google": "4.0.139",
+    "@ai-sdk/openai": "4.0.134",
+    "ai": "7.1.5",
+    "d3-geo": "3.1.2",
+    "d3-geo-voronoi": "2.1.0",
+    "express": "5.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "3.1.1",
+    "@types/express": "5.0.6",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitest/browser-playwright": "5.1.2",
+    "eslint": "10.17.0",
+    "lucide-react": "1.91.0",
+    "maplibre-gl": "6.22.0",
+    "playwright": "1.62.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  },
+  "description": "Explore a local knowledge globe built from selected Codex conversations.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tongtonghehe/knowledge-fog.git"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

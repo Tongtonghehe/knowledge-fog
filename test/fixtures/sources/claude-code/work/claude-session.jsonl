@@ -1,0 +1,6 @@
+{"type":"user","cwd":"/examples/Studio","uuid":"u1","timestamp":"2026-12-03T01:00:00Z","message":{"content":"我想排出最短工期。"}}
+{"type":"user","isMeta":true,"message":{"content":"注入一"}}
+{"type":"user","isSidechain":true,"message":{"content":"注入二"}}
+{"type":"assistant","uuid":"a1","timestamp":"2026-12-03T01:00:04Z","message":{"content":[{"type":"thinking","thinking":"隐藏内容"},{"type":"text","text":"先看工序。"}]}}
+not-json
+{"type":"user","uuid":"u2","timestamp":"2026-12-03T01:02:00Z","message":{"content":[{"type":"tool_result","text":"运行结果"},{"type":"text","text":"<system-reminder>环境</system-reminder>"},{"type":"text","text":"两条链都要四天。"}]}}

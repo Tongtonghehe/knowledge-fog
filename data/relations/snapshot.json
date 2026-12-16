@@ -1,0 +1,4037 @@
+{
+  "date": "2026-12-15",
+  "terms": [
+    {
+      "id": "Q7600677",
+      "title": "Computer graphics",
+      "revision": 1387953490,
+      "categories": [
+        "1960 neologisms",
+        "Computer graphics"
+      ],
+      "label": "计算机图形学",
+      "home": "1704",
+      "parents": []
+    },
+    {
+      "id": "Q184793",
+      "title": "Computer-aided design",
+      "revision": 1391285647,
+      "categories": [
+        "Computer-aided design",
+        "Computer-aided design software",
+        "Design engineering",
+        "Engineering-related lists"
+      ],
+      "label": "计算机辅助设计",
+      "home": "1704",
+      "parents": []
+    },
+    {
+      "id": "Q18386598",
+      "title": "Parametric design",
+      "revision": 1374729228,
+      "categories": [
+        "Architecture",
+        "Computer-aided design",
+        "Design"
+      ],
+      "label": "参数化设计",
+      "home": "1704",
+      "parents": []
+    },
+    {
+      "id": "Q48769818",
+      "title": "Constraint (computer-aided design)",
+      "revision": 1301277066,
+      "categories": [
+        "Computer-aided design",
+        "Computer-aided design software",
+        "Design engineering"
+      ],
+      "label": "几何约束",
+      "home": "1704",
+      "parents": [
+        [
+          "Computer-aided design software",
+          "Computer-aided design"
+        ]
+      ]
+    },
+    {
+      "id": "Q1002535",
+      "title": "Geometric modeling",
+      "revision": 1383237023,
+      "categories": [
+        "Applied geometry",
+        "Applied mathematics stubs",
+        "Computer-aided design",
+        "Geometric algorithms"
+      ],
+      "label": "几何建模",
+      "home": "1704",
+      "parents": []
+    },
+    {
+      "id": "Q214728",
+      "title": "Bézier curve",
+      "revision": 1383230532,
+      "categories": [
+        "Digital typography",
+        "French inventions",
+        "Graphic design",
+        "Splines (mathematics)"
+      ],
+      "label": "贝塞尔曲线",
+      "home": "1704",
+      "parents": [
+        [
+          "Digital typography",
+          "Computer graphics"
+        ]
+      ]
+    },
+    {
+      "id": "Q926066",
+      "title": "Bézier surface",
+      "revision": 1321323976,
+      "categories": [
+        "Multivariate interpolation",
+        "Surfaces"
+      ],
+      "label": "贝塞尔曲面",
+      "home": "1704",
+      "parents": []
+    },
+    {
+      "id": "Q1179419",
+      "title": "De Casteljau's algorithm",
+      "revision": 1391208299,
+      "categories": [
+        "Numerical analysis",
+        "Splines (mathematics)"
+      ],
+      "label": "德卡斯特里奥算法",
+      "home": "1704",
+      "parents": [
+        [
+          "Splines (mathematics)",
+          "Computer graphics algorithms"
+        ]
+      ]
+    },
+    {
+      "id": "Q2083109",
+      "title": "B-spline",
+      "revision": 1383141232,
+      "categories": [
+        "Interpolation",
+        "Splines (mathematics)"
+      ],
+      "label": "B样条",
+      "home": "1704",
+      "parents": [
+        [
+          "Splines (mathematics)",
+          "Computer graphics algorithms"
+        ],
+        [
+          "Interpolation",
+          "Numerical analysis"
+        ]
+      ]
+    },
+    {
+      "id": "Q734737",
+      "title": "Non-uniform rational B-spline",
+      "revision": 1363480328,
+      "categories": [
+        "3D computer graphics",
+        "Computer-aided design",
+        "Interpolation",
+        "Multivariate interpolation",
+        "Splines (mathematics)"
+      ],
+      "label": "非均匀有理B样条",
+      "home": "1704",
+      "parents": [
+        [
+          "3D computer graphics",
+          "Computer graphics"
+        ],
+        [
+          "3D computer graphics",
+          "Computer-aided design"
+        ],
+        [
+          "Interpolation",
+          "Numerical analysis"
+        ]
+      ]
+    },
+    {
+      "id": "Q1529124",
+      "title": "Subdivision surface",
+      "revision": 1376084839,
+      "categories": [
+        "3D computer graphics",
+        "Multivariate interpolation",
+        "Surfaces"
+      ],
+      "label": "细分曲面",
+      "home": "1704",
+      "parents": [
+        [
+          "3D computer graphics",
+          "Computer graphics"
+        ],
+        [
+          "3D computer graphics",
+          "Computer-aided design"
+        ]
+      ]
+    },
+    {
+      "id": "Q619942",
+      "title": "Ray tracing (graphics)",
+      "revision": 1385868351,
+      "categories": [
+        "3D computer graphics",
+        "Computer graphics",
+        "Geometrical optics",
+        "Global illumination algorithms",
+        "Ray tracing (graphics)",
+        "Shading",
+        "Virtual reality"
+      ],
+      "label": "光线追踪",
+      "home": "1704",
+      "parents": [
+        [
+          "3D computer graphics",
+          "Computer graphics"
+        ],
+        [
+          "3D computer graphics",
+          "Computer-aided design"
+        ]
+      ]
+    },
+    {
+      "id": "Q752176",
+      "title": "Texture mapping",
+      "revision": 1382835507,
+      "categories": [
+        "Computer graphics",
+        "Texture mapping"
+      ],
+      "label": "纹理映射",
+      "home": "1704",
+      "parents": [
+        [
+          "Texture mapping",
+          "3D computer graphics"
+        ]
+      ]
+    },
+    {
+      "id": "Q1531701",
+      "title": "Global illumination",
+      "revision": 1366158836,
+      "categories": [
+        "Global illumination algorithms"
+      ],
+      "label": "全局光照",
+      "home": "1704",
+      "parents": [
+        [
+          "Global illumination algorithms",
+          "Computer graphics algorithms"
+        ]
+      ]
+    },
+    {
+      "id": "Q2539",
+      "title": "Machine learning",
+      "revision": 1391271016,
+      "categories": [
+        "Cybernetics",
+        "Data science",
+        "Definition",
+        "Learning",
+        "Machine learning"
+      ],
+      "label": "机器学习",
+      "home": "1702",
+      "parents": []
+    },
+    {
+      "id": "Q30642",
+      "title": "Natural language processing",
+      "revision": 1389021188,
+      "categories": [
+        "Computational fields of study",
+        "Computational linguistics",
+        "Natural language processing"
+      ],
+      "label": "自然语言处理",
+      "home": "1702",
+      "parents": []
+    },
+    {
+      "id": "Q197536",
+      "title": "Deep learning",
+      "revision": 1391277248,
+      "categories": [
+        "Deep learning"
+      ],
+      "label": "深度学习",
+      "home": "1702",
+      "parents": [
+        [
+          "Deep learning",
+          "Artificial neural networks"
+        ]
+      ]
+    },
+    {
+      "id": "Q192776",
+      "title": "Neural network (machine learning)",
+      "revision": 1391272059,
+      "categories": [
+        "Artificial neural networks",
+        "Bioinspiration",
+        "Classification algorithms",
+        "Computational neuroscience",
+        "Computational statistics",
+        "Market research",
+        "Mathematical and quantitative methods (economics)",
+        "Mathematical psychology"
+      ],
+      "label": "神经网络",
+      "home": "1702",
+      "parents": [
+        [
+          "Artificial neural networks",
+          "Machine learning"
+        ]
+      ]
+    },
+    {
+      "id": "Q1457734",
+      "title": "Recurrent neural network",
+      "revision": 1383645247,
+      "categories": [
+        "Neural network architectures"
+      ],
+      "label": "循环神经网络",
+      "home": "1702",
+      "parents": [
+        [
+          "Neural network architectures",
+          "Artificial neural networks"
+        ]
+      ]
+    },
+    {
+      "id": "Q103701642",
+      "title": "Attention (machine learning)",
+      "revision": 1389575947,
+      "categories": [
+        "Machine learning"
+      ],
+      "label": "注意力机制",
+      "home": "1702",
+      "parents": []
+    },
+    {
+      "id": "Q85810444",
+      "title": "Transformer (deep learning)",
+      "revision": 1391276147,
+      "categories": [
+        "2017 in artificial intelligence",
+        "Google software",
+        "Natural language processing",
+        "Neural network architectures"
+      ],
+      "label": "Transformer",
+      "home": "1702",
+      "parents": [
+        [
+          "Neural network architectures",
+          "Artificial neural networks"
+        ],
+        [
+          "Natural language processing",
+          "Computational linguistics"
+        ]
+      ]
+    },
+    {
+      "id": "Q115305900",
+      "title": "Large language model",
+      "revision": 1391295006,
+      "categories": [
+        "Deep learning",
+        "Energy consumption",
+        "Energy policy",
+        "Environmental impact by source",
+        "Environmental impact of the energy industry",
+        "Large language models",
+        "Natural language processing",
+        "Water and the environment"
+      ],
+      "label": "大语言模型",
+      "home": "1702",
+      "parents": [
+        [
+          "Deep learning",
+          "Artificial neural networks"
+        ],
+        [
+          "Large language models",
+          "Language modeling"
+        ]
+      ]
+    },
+    {
+      "id": "Q18395344",
+      "title": "Word embedding",
+      "revision": 1391467987,
+      "categories": [
+        "Artificial neural networks",
+        "Computational linguistics",
+        "Language modeling",
+        "Natural language processing",
+        "Semantic relations"
+      ],
+      "label": "词嵌入",
+      "home": "1702",
+      "parents": [
+        [
+          "Artificial neural networks",
+          "Machine learning"
+        ],
+        [
+          "Language modeling",
+          "Computational linguistics"
+        ]
+      ]
+    },
+    {
+      "id": "Q108941486",
+      "title": "Prompt engineering",
+      "revision": 1391273337,
+      "categories": [
+        "2022 neologisms",
+        "Deep learning",
+        "Generative AI",
+        "Linguistics",
+        "Machine learning",
+        "Natural language processing",
+        "Unsupervised learning"
+      ],
+      "label": "提示工程",
+      "home": "1702",
+      "parents": [
+        [
+          "Deep learning",
+          "Artificial neural networks"
+        ],
+        [
+          "Natural language processing",
+          "Computational linguistics"
+        ]
+      ]
+    },
+    {
+      "id": "Q117286419",
+      "title": "Fine-tuning (deep learning)",
+      "revision": 1384627410,
+      "categories": [
+        "Deep learning",
+        "Machine learning"
+      ],
+      "label": "模型微调",
+      "home": "1702",
+      "parents": [
+        [
+          "Deep learning",
+          "Artificial neural networks"
+        ]
+      ]
+    },
+    {
+      "id": "Q121362277",
+      "title": "Retrieval-augmented generation",
+      "revision": 1391273987,
+      "categories": [
+        "Generative AI",
+        "Information retrieval systems",
+        "Large language models",
+        "Natural language processing"
+      ],
+      "label": "检索增强生成",
+      "home": "1702",
+      "parents": [
+        [
+          "Large language models",
+          "Language modeling"
+        ]
+      ]
+    },
+    {
+      "id": "Q816826",
+      "title": "Information retrieval",
+      "revision": 1387555692,
+      "categories": [
+        "Information retrieval",
+        "Natural language processing"
+      ],
+      "label": "信息检索",
+      "home": "1710",
+      "parents": [
+        [
+          "Natural language processing",
+          "Computational linguistics"
+        ]
+      ]
+    },
+    {
+      "id": "Q857102",
+      "title": "Software design",
+      "revision": 1386016463,
+      "categories": [
+        "Software architecture",
+        "Software design",
+        "Software engineering"
+      ],
+      "label": "软件设计",
+      "home": "1712",
+      "parents": []
+    },
+    {
+      "id": "Q131560",
+      "title": "KISS principle",
+      "revision": 1383884598,
+      "categories": [
+        "Adages",
+        "Computer jargon",
+        "Design",
+        "Programming principles",
+        "Simple living"
+      ],
+      "label": "KISS原则",
+      "home": "1712",
+      "parents": []
+    },
+    {
+      "id": "Q556987",
+      "title": "You aren't gonna need it",
+      "revision": 1374076145,
+      "categories": [
+        "English phrases",
+        "Extreme programming",
+        "Programming principles"
+      ],
+      "label": "YAGNI原则",
+      "home": "1712",
+      "parents": []
+    },
+    {
+      "id": "Q1620158",
+      "title": "Modular design",
+      "revision": 1387281459,
+      "categories": [
+        "Decomposition methods",
+        "Design",
+        "Engineering concepts",
+        "Holism",
+        "Modular design",
+        "Open-source hardware",
+        "Systems engineering"
+      ],
+      "label": "模块化设计",
+      "home": "1712",
+      "parents": []
+    },
+    {
+      "id": "Q121362472",
+      "title": "Neural radiance field",
+      "revision": 1372993670,
+      "categories": [
+        "Computer vision",
+        "Machine learning algorithms"
+      ],
+      "label": "神经辐射场",
+      "home": "1704",
+      "parents": [
+        [
+          "Machine learning algorithms",
+          "Machine learning"
+        ]
+      ]
+    },
+    {
+      "id": "Q735256",
+      "title": "Spline (mathematics)",
+      "revision": 1376646065,
+      "categories": [
+        "Interpolation",
+        "Splines (mathematics)"
+      ],
+      "label": "样条函数",
+      "home": "math",
+      "seed": [
+        -123,
+        -9
+      ],
+      "parents": [
+        [
+          "Splines (mathematics)",
+          "Computer graphics algorithms"
+        ],
+        [
+          "Interpolation",
+          "Numerical analysis"
+        ]
+      ]
+    },
+    {
+      "id": "Q43260",
+      "title": "Polynomial",
+      "revision": 1384733644,
+      "categories": [
+        "Algebra",
+        "Polynomials"
+      ],
+      "label": "多项式",
+      "home": "math",
+      "seed": [
+        -101,
+        1
+      ],
+      "parents": [
+        [
+          "Polynomials",
+          "Numerical analysis"
+        ],
+        [
+          "Polynomials",
+          "Abstract algebra"
+        ]
+      ]
+    },
+    {
+      "id": "Q187631",
+      "title": "Interpolation",
+      "revision": 1383534684,
+      "categories": [
+        "Interpolation",
+        "Video",
+        "Video signal"
+      ],
+      "label": "插值",
+      "home": "math",
+      "seed": [
+        -122,
+        14
+      ],
+      "parents": [
+        [
+          "Interpolation",
+          "Numerical analysis"
+        ]
+      ]
+    },
+    {
+      "id": "Q753445",
+      "title": "Numerical integration",
+      "revision": 1388403696,
+      "categories": [
+        "Numerical analysis",
+        "Numerical integration"
+      ],
+      "label": "数值积分",
+      "home": "math",
+      "seed": [
+        -113,
+        37
+      ],
+      "parents": [
+        [
+          "Numerical integration",
+          "Numerical analysis"
+        ]
+      ]
+    },
+    {
+      "id": "Q74304",
+      "title": "Least squares",
+      "revision": 1383927548,
+      "categories": [
+        "Least squares",
+        "Optimization algorithms and methods",
+        "Single-equation methods (econometrics)"
+      ],
+      "label": "最小二乘法",
+      "home": "math",
+      "seed": [
+        -83,
+        -22
+      ],
+      "parents": []
+    },
+    {
+      "id": "Q6520159",
+      "title": "Fourier transform",
+      "revision": 1390412627,
+      "categories": [
+        "Fourier analysis",
+        "Integral transforms",
+        "Joseph Fourier",
+        "Mathematical physics",
+        "Unitary operators"
+      ],
+      "label": "傅里叶变换",
+      "home": "math",
+      "seed": [
+        -112,
+        55
+      ],
+      "parents": []
+    },
+    {
+      "id": "Q125977",
+      "title": "Vector space",
+      "revision": 1386235292,
+      "categories": [
+        "Concepts in physics",
+        "Group theory",
+        "Mathematical structures",
+        "Vector spaces",
+        "Vectors (mathematics and physics)"
+      ],
+      "label": "向量空间",
+      "home": "math",
+      "seed": [
+        -88,
+        18
+      ],
+      "parents": [
+        [
+          "Vector spaces",
+          "Linear algebra"
+        ],
+        [
+          "Concepts in physics",
+          "Physics"
+        ]
+      ]
+    },
+    {
+      "id": "Q44337",
+      "title": "Matrix (mathematics)",
+      "revision": 1390355055,
+      "categories": [
+        "Matrices (mathematics)"
+      ],
+      "label": "矩阵",
+      "home": "math",
+      "seed": [
+        -72,
+        2
+      ],
+      "parents": [
+        [
+          "Matrices (mathematics)",
+          "Linear algebra"
+        ]
+      ]
+    },
+    {
+      "id": "Q190524",
+      "title": "Eigenvalues and eigenvectors",
+      "revision": 1391556562,
+      "categories": [
+        "Abstract algebra",
+        "Linear algebra",
+        "Mathematical physics",
+        "Matrix theory",
+        "Singular value decomposition"
+      ],
+      "label": "特征值与特征向量",
+      "home": "math",
+      "seed": [
+        -76,
+        35
+      ],
+      "parents": [
+        [
+          "Abstract algebra",
+          "Algebra"
+        ]
+      ]
+    },
+    {
+      "id": "Q6510488",
+      "title": "Heat equation",
+      "revision": 1382273952,
+      "categories": [
+        "Diffusion",
+        "Heat conduction",
+        "Heat transfer",
+        "Parabolic partial differential equations"
+      ],
+      "label": "热方程",
+      "home": "physics",
+      "seed": [
+        -46,
+        68
+      ],
+      "parents": []
+    },
+    {
+      "id": "Q193846",
+      "title": "Wave equation",
+      "revision": 1384628041,
+      "categories": [
+        "Equations of physics",
+        "Functions of space and time",
+        "Hyperbolic partial differential equations",
+        "Wave mechanics"
+      ],
+      "label": "波动方程",
+      "home": "physics",
+      "seed": [
+        -77,
+        65
+      ],
+      "parents": [
+        [
+          "Wave mechanics",
+          "Classical mechanics"
+        ]
+      ]
+    },
+    {
+      "id": "Q11397",
+      "title": "Classical mechanics",
+      "revision": 1382006987,
+      "categories": [
+        "Classical mechanics",
+        "History of physics"
+      ],
+      "label": "经典力学",
+      "home": "physics",
+      "seed": [
+        -162,
+        62
+      ],
+      "parents": [
+        [
+          "History of physics",
+          "Physics"
+        ]
+      ]
+    },
+    {
+      "id": "Q44455",
+      "title": "Game theory",
+      "revision": 1390623367,
+      "categories": [
+        "Artificial intelligence",
+        "Formal sciences",
+        "Game theory",
+        "John von Neumann",
+        "Mathematical economics"
+      ],
+      "label": "博弈论",
+      "home": "economics",
+      "seed": [
+        -112,
+        -46
+      ],
+      "parents": [
+        [
+          "Game theory",
+          "Mathematical economics"
+        ]
+      ]
+    },
+    {
+      "id": "Q166656",
+      "title": "Supply and demand",
+      "revision": 1390736486,
+      "categories": [
+        "Demand",
+        "Economics curves",
+        "Economics laws",
+        "Market (economics)",
+        "Supply"
+      ],
+      "label": "供给与需求",
+      "home": "economics",
+      "seed": [
+        -95,
+        -68
+      ],
+      "parents": [
+        [
+          "Economics curves",
+          "Economics"
+        ]
+      ]
+    },
+    {
+      "id": "Q10861030",
+      "title": "Linear regression",
+      "revision": 1389194225,
+      "categories": [
+        "Curve fitting",
+        "Estimation theory",
+        "Parametric statistics",
+        "Regression analysis",
+        "Single-equation methods (econometrics)"
+      ],
+      "label": "线性回归",
+      "home": "math",
+      "seed": [
+        -63,
+        -35
+      ],
+      "parents": [
+        [
+          "Regression analysis",
+          "Numerical analysis"
+        ],
+        [
+          "Estimation theory",
+          "Econometrics"
+        ]
+      ]
+    },
+    {
+      "id": "Q160039",
+      "title": "Econometrics",
+      "revision": 1391463757,
+      "categories": [
+        "Econometrics"
+      ],
+      "label": "计量经济学",
+      "home": "economics",
+      "seed": [
+        -86,
+        -43
+      ],
+      "parents": [
+        [
+          "Econometrics",
+          "Mathematical economics"
+        ]
+      ]
+    }
+  ],
+  "profiles": {
+    "wiki": {
+      "Q7600677": [],
+      "Q184793": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391285647,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer graphics"
+        }
+      ],
+      "Q18386598": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1374729228,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computer-aided design"
+        }
+      ],
+      "Q48769818": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1301277066,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computer-aided design"
+        },
+        {
+          "topic": "parametric",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1301277066,
+          "reason": "导言中提到相关术语。",
+          "ref": "Parametric design"
+        }
+      ],
+      "Q1002535": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1383237023,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computer-aided design"
+        }
+      ],
+      "Q214728": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383230532,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Digital typography → Computer graphics"
+        },
+        {
+          "topic": "curve",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383230532,
+          "reason": "导言中提到相关术语。",
+          "ref": "Parametric curve"
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1383230532,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Splines (mathematics)"
+        },
+        {
+          "topic": "phys",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383230532,
+          "reason": "导言中提到相关术语。",
+          "ref": "Physics"
+        }
+      ],
+      "Q926066": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1321323976,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer graphics"
+        },
+        {
+          "topic": "cad",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1321323976,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer-aided design"
+        }
+      ],
+      "Q1179419": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391208299,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Splines (mathematics) → Computer graphics algorithms"
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391208299,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Splines (mathematics)"
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391208299,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Numerical analysis"
+        },
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391208299,
+          "reason": "导言中提到相关术语。",
+          "ref": "Polynomials"
+        }
+      ],
+      "Q2083109": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383141232,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Splines (mathematics) → Computer graphics algorithms"
+        },
+        {
+          "topic": "cad",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383141232,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer-aided design"
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1383141232,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Splines (mathematics)"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383141232,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Interpolation → Numerical analysis"
+        },
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383141232,
+          "reason": "导言中提到相关术语。",
+          "ref": "Polynomial"
+        }
+      ],
+      "Q734737": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1363480328,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "3D computer graphics"
+        },
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1363480328,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computer-aided design"
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1363480328,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Splines (mathematics)"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1363480328,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Interpolation → Numerical analysis"
+        }
+      ],
+      "Q1529124": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1376084839,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "3D computer graphics"
+        },
+        {
+          "topic": "cad",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376084839,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "3D computer graphics → Computer-aided design"
+        }
+      ],
+      "Q619942": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1385868351,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "3D computer graphics"
+        },
+        {
+          "topic": "cad",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1385868351,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "3D computer graphics → Computer-aided design"
+        }
+      ],
+      "Q752176": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1382835507,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computer graphics"
+        }
+      ],
+      "Q1531701": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1366158836,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Global illumination algorithms → Computer graphics algorithms"
+        }
+      ],
+      "Q2539": [],
+      "Q30642": [],
+      "Q197536": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391277248,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Deep learning"
+        },
+        {
+          "topic": "nlp",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391277248,
+          "reason": "导言中提到相关术语。",
+          "ref": "Natural language processing"
+        }
+      ],
+      "Q192776": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391272059,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Artificial neural networks"
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391272059,
+          "reason": "导言中提到相关术语。",
+          "ref": "Large language models"
+        }
+      ],
+      "Q1457734": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1383645247,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Neural network architectures"
+        },
+        {
+          "topic": "nlp",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383645247,
+          "reason": "导言中提到相关术语。",
+          "ref": "Natural language processing"
+        }
+      ],
+      "Q103701642": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1389575947,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Machine learning"
+        },
+        {
+          "topic": "nlp",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1389575947,
+          "reason": "导言中提到相关术语。",
+          "ref": "Natural language processing"
+        }
+      ],
+      "Q85810444": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391276147,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Neural network architectures"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391276147,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Natural language processing"
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391276147,
+          "reason": "导言中提到相关术语。",
+          "ref": "Large language models"
+        }
+      ],
+      "Q115305900": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391295006,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Deep learning"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391295006,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Natural language processing"
+        }
+      ],
+      "Q18395344": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391467987,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Artificial neural networks"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391467987,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Computational linguistics"
+        }
+      ],
+      "Q108941486": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391273337,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Deep learning"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391273337,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Natural language processing"
+        },
+        {
+          "topic": "rag",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1391273337,
+          "reason": "导言中提到相关术语。",
+          "ref": "Retrieval-augmented generation"
+        }
+      ],
+      "Q117286419": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1384627410,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Deep learning"
+        }
+      ],
+      "Q121362277": [
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391273987,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Natural language processing"
+        },
+        {
+          "topic": "llm",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391273987,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Large language models"
+        }
+      ],
+      "Q816826": [
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1387555692,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Natural language processing"
+        }
+      ],
+      "Q857102": [],
+      "Q131560": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1383884598,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Programming principles"
+        }
+      ],
+      "Q556987": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1374076145,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Programming principles"
+        }
+      ],
+      "Q1620158": [],
+      "Q121362472": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1372993670,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Machine learning algorithms"
+        },
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1372993670,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer graphics"
+        }
+      ],
+      "Q735256": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376646065,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Splines (mathematics) → Computer graphics algorithms"
+        },
+        {
+          "topic": "cad",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376646065,
+          "reason": "导言中提到相关术语。",
+          "ref": "Computer-aided design"
+        },
+        {
+          "topic": "curve",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376646065,
+          "reason": "导言中提到相关术语。",
+          "ref": "Parametric curve"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376646065,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Interpolation → Numerical analysis"
+        },
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1376646065,
+          "reason": "导言中提到相关术语。",
+          "ref": "Polynomial"
+        }
+      ],
+      "Q43260": [
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1384733644,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Polynomials → Numerical analysis"
+        },
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1384733644,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Algebra"
+        },
+        {
+          "topic": "phys",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1384733644,
+          "reason": "导言中提到相关术语。",
+          "ref": "Physics"
+        },
+        {
+          "topic": "econ",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1384733644,
+          "reason": "导言中提到相关术语。",
+          "ref": "Economics"
+        }
+      ],
+      "Q187631": [
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383534684,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Interpolation → Numerical analysis"
+        }
+      ],
+      "Q753445": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1388403696,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Numerical analysis"
+        }
+      ],
+      "Q74304": [
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1383927548,
+          "reason": "导言中提到相关术语。",
+          "ref": "Algebra"
+        }
+      ],
+      "Q6520159": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1390412627,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Mathematical physics"
+        }
+      ],
+      "Q125977": [
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1386235292,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Vector spaces → Linear algebra"
+        },
+        {
+          "topic": "phys",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1386235292,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Concepts in physics → Physics"
+        }
+      ],
+      "Q44337": [
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1390355055,
+          "reason": "导言中提到相关术语。",
+          "ref": "Numerical analysis"
+        },
+        {
+          "topic": "algebra",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1390355055,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Matrices (mathematics) → Linear algebra"
+        }
+      ],
+      "Q190524": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391556562,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Abstract algebra"
+        },
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391556562,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Mathematical physics"
+        }
+      ],
+      "Q6510488": [],
+      "Q193846": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1384628041,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Equations of physics"
+        }
+      ],
+      "Q11397": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1382006987,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Classical mechanics"
+        }
+      ],
+      "Q44455": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1390623367,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Mathematical economics"
+        }
+      ],
+      "Q166656": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1390736486,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Economics laws"
+        }
+      ],
+      "Q10861030": [
+        {
+          "topic": "ml",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1389194225,
+          "reason": "导言中提到相关术语。",
+          "ref": "Machine learning"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1389194225,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Regression analysis → Numerical analysis"
+        },
+        {
+          "topic": "econ",
+          "kind": "related",
+          "strength": 1,
+          "status": "documented",
+          "revision": 1389194225,
+          "reason": "上一级分类提供了查找线索。",
+          "ref": "Estimation theory → Econometrics"
+        }
+      ],
+      "Q160039": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 2,
+          "status": "documented",
+          "revision": 1391463757,
+          "reason": "百科分类与专题词表匹配。",
+          "ref": "Econometrics"
+        }
+      ]
+    },
+    "agent": {
+      "Q7600677": [
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "设计软件通过图形渲染显示模型的视图与外观",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "related",
+          "strength": 2,
+          "reason": "几何模型为图形渲染提供物体的形状信息",
+          "status": "inferred"
+        }
+      ],
+      "Q184793": [
+        {
+          "topic": "parametric",
+          "kind": "related",
+          "strength": 2,
+          "reason": "许多参数化设计在支持尺寸驱动的设计软件中完成",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "related",
+          "strength": 2,
+          "reason": "设计软件是实体和曲面建模的重要应用场景",
+          "status": "inferred"
+        }
+      ],
+      "Q18386598": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 3,
+          "reason": "通过修改尺寸和规则来更新模型是计算机辅助设计的主要方法",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "related",
+          "strength": 2,
+          "reason": "参数化设计可借助几何建模将设计规则转化为形状",
+          "status": "inferred"
+        }
+      ],
+      "Q48769818": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 3,
+          "reason": "草图用相切、平行等约束规定几何元素之间的关系",
+          "status": "inferred"
+        },
+        {
+          "topic": "parametric",
+          "kind": "part",
+          "strength": 3,
+          "reason": "约束规定尺寸变化时哪些几何关系必须保持",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "求解几何约束可确定满足给定关系的点线位置",
+          "status": "inferred"
+        }
+      ],
+      "Q1002535": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "物体的形状表示和构造是图形学的基础主题",
+          "status": "inferred"
+        },
+        {
+          "topic": "cad",
+          "kind": "part",
+          "strength": 3,
+          "reason": "建模内核负责设计中曲线、曲面和实体的构造与修改",
+          "status": "inferred"
+        },
+        {
+          "topic": "parametric",
+          "kind": "use",
+          "strength": 3,
+          "reason": "参数和规则通过几何构造生成可随输入变化的形状",
+          "status": "inferred"
+        }
+      ],
+      "Q214728": [
+        {
+          "topic": "curve",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "单一参数决定各控制点的伯恩斯坦权重及曲线上对应的点",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "控制多边形与曲线形状的关系是曲线建模的基本内容",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "矢量图形常用分段贝塞尔曲线描述平滑路径",
+          "status": "inferred"
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "设计师可用控制点和端点切线调整产品轮廓",
+          "status": "inferred"
+        },
+        {
+          "topic": "spline",
+          "kind": "related",
+          "strength": 1,
+          "reason": "多段贝塞尔曲线满足一定拼接条件时可形成样条曲线",
+          "status": "inferred"
+        }
+      ],
+      "Q926066": [
+        {
+          "topic": "surface",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "张量积贝塞尔曲面由两个参数和一张控制网定义",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "利用控制网构造曲面片是自由曲面建模的基本方法",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "渲染器可将光滑的贝塞尔曲面片细分为三角形",
+          "status": "inferred"
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "设计中可拼接贝塞尔曲面片来构造产品外形",
+          "status": "inferred"
+        }
+      ],
+      "Q1179419": [
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "对控制点逐层线性插值可求出贝塞尔曲线上的点",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 2,
+          "reason": "依次沿两个参数方向递推可求值张量积贝塞尔曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "递推得到的中间点可直接组成分割后两段曲线的控制点",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 1,
+          "reason": "可稳定求值区间内以伯恩斯坦基表示的多项式",
+          "status": "inferred"
+        }
+      ],
+      "Q2083109": [
+        {
+          "topic": "spline",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "B样条是由节点序列确定的一类局部支撑样条基函数",
+          "status": "inferred"
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用同一参数下的基函数值加权控制点即可构造曲线",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 3,
+          "reason": "两个参数方向上的基函数相乘可构造张量积曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 3,
+          "reason": "基函数的局部支撑使控制点只影响附近的形状",
+          "status": "inferred"
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "样条建模工具利用局部控制来修改设计轮廓",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "样条逼近常以B样条为基求解拟合系数",
+          "status": "inferred"
+        }
+      ],
+      "Q734737": [
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 3,
+          "reason": "非均匀有理B样条在B样条基上引入权重并归一化",
+          "status": "inferred"
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "单参数有理样条可精确表示圆弧和其他圆锥曲线段",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 3,
+          "reason": "双参数有理样条用加权控制网定义自由曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "设计系统用有理样条统一表达解析曲面和自由曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "节点、控制点和权重共同决定曲线与曲面的形状",
+          "status": "inferred"
+        }
+      ],
+      "Q1529124": [
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "细分曲面由控制网格反复细分后的极限形状定义",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "角色和物体建模常通过细分粗网格生成光滑外形",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "related",
+          "strength": 2,
+          "reason": "细分曲面可局部参数化，任意拓扑下未必有统一的双参数表示",
+          "status": "inferred"
+        }
+      ],
+      "Q619942": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "光线追踪通过计算射线与场景的交点模拟可见性和光传播",
+          "status": "inferred"
+        }
+      ],
+      "Q752176": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "纹理映射用表面坐标查找纹理值以表现物体细节",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "related",
+          "strength": 1,
+          "reason": "纹理坐标可借用曲面参数，也可单独指定",
+          "status": "inferred"
+        }
+      ],
+      "Q1531701": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "全局光照研究光在物体表面间多次反射产生的明暗与颜色",
+          "status": "inferred"
+        }
+      ],
+      "Q2539": [
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "语言处理系统从语料学习文本分类和生成规则",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 3,
+          "reason": "大语言模型的训练属于机器学习的应用范畴",
+          "status": "inferred"
+        }
+      ],
+      "Q30642": [
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 3,
+          "reason": "大语言模型可用于翻译、问答等自然语言处理任务",
+          "status": "inferred"
+        },
+        {
+          "topic": "rag",
+          "kind": "related",
+          "strength": 2,
+          "reason": "开放域文本问答是检索增强生成的典型应用",
+          "status": "inferred"
+        }
+      ],
+      "Q197536": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "深度学习研究如何用多层神经网络从数据学习表示",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "深层网络用于学习语境表示并预测后续词元",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "大语言模型通常通过训练多层网络来学习语言分布",
+          "status": "inferred"
+        }
+      ],
+      "Q192776": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "神经网络通过调整连接权重学习输入和输出之间的映射",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "神经网络可根据前后文学习文本表示并生成序列",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "大语言模型利用深层神经网络估计下一个词元的概率",
+          "status": "inferred"
+        },
+        {
+          "topic": "algebra",
+          "kind": "requires",
+          "strength": 2,
+          "reason": "理解网络层的加权变换需要向量与矩阵运算知识",
+          "status": "inferred"
+        }
+      ],
+      "Q1457734": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "循环神经网络通过逐步更新隐藏状态对序列建模",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "循环网络按顺序处理词元，曾广泛用于语言建模和翻译",
+          "status": "inferred"
+        }
+      ],
+      "Q103701642": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "注意力机制学习如何按相关性聚合输入信息",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "模型可依据上下文为不同词元分配权重",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "part",
+          "strength": 3,
+          "reason": "主流语言模型的自注意力层负责在词元间传递信息",
+          "status": "inferred"
+        }
+      ],
+      "Q85810444": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "Transformer是以注意力机制为核心的神经网络架构",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "自注意力可直接建立文本序列中相隔较远的词元联系",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "part",
+          "strength": 3,
+          "reason": "许多大语言模型以堆叠的Transformer模块作为主干",
+          "status": "inferred"
+        }
+      ],
+      "Q115305900": [
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 3,
+          "reason": "大语言模型是文本理解与生成研究的重要对象",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "大规模语言建模是自监督学习与生成建模的重要课题",
+          "status": "inferred"
+        },
+        {
+          "topic": "rag",
+          "kind": "part",
+          "strength": 3,
+          "reason": "常见检索增强系统用大语言模型结合检索材料生成回答",
+          "status": "inferred"
+        },
+        {
+          "topic": "adapt",
+          "kind": "related",
+          "strength": 3,
+          "reason": "大语言模型是指令微调等适配方法作用的对象",
+          "status": "inferred"
+        },
+        {
+          "topic": "prompt",
+          "kind": "related",
+          "strength": 3,
+          "reason": "提示设计通常需要考虑目标语言模型如何解释上下文",
+          "status": "inferred"
+        }
+      ],
+      "Q18395344": [
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 3,
+          "reason": "词嵌入用稠密向量表示词及其语义关系",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "词嵌入将离散词汇转换为可供模型学习的连续特征",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 2,
+          "reason": "大语言模型多用词元嵌入，单个词元可能只对应词的一部分",
+          "status": "inferred"
+        },
+        {
+          "topic": "algebra",
+          "kind": "requires",
+          "strength": 2,
+          "reason": "理解嵌入间的距离与夹角需要向量和内积知识",
+          "status": "inferred"
+        }
+      ],
+      "Q108941486": [
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用指令、示例和上下文引导大语言模型生成所需输出",
+          "status": "inferred"
+        },
+        {
+          "topic": "adapt",
+          "kind": "use",
+          "strength": 3,
+          "reason": "通过输入任务示例可在不改动权重的情况下调整模型表现",
+          "status": "inferred"
+        },
+        {
+          "topic": "rag",
+          "kind": "use",
+          "strength": 2,
+          "reason": "生成环节常将检索片段、问题与引用要求组织为提示",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 2,
+          "reason": "可将分类、抽取等文本任务表述为模型能响应的指令",
+          "status": "inferred"
+        }
+      ],
+      "Q117286419": [
+        {
+          "topic": "adapt",
+          "kind": "use",
+          "strength": 3,
+          "reason": "在任务数据上继续训练可使预训练模型适应特定任务",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "指令微调通过更新模型参数改善指令遵循能力",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "微调是将预训练模型迁移到新任务的重要方法",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用标注语料继续训练可让语言模型适应文本分类等任务",
+          "status": "inferred"
+        }
+      ],
+      "Q121362277": [
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "把外部检索材料交给大语言模型以支持有依据的回答",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "reason": "检索增强生成将文档检索与文本生成结合用于知识问答",
+          "status": "inferred"
+        },
+        {
+          "topic": "adapt",
+          "kind": "related",
+          "strength": 2,
+          "reason": "引入领域材料可改善回答，通常无需更新模型参数",
+          "status": "inferred"
+        },
+        {
+          "topic": "prompt",
+          "kind": "related",
+          "strength": 2,
+          "reason": "检索结果常作为上下文被编入生成提示",
+          "status": "inferred"
+        }
+      ],
+      "Q816826": [
+        {
+          "topic": "rag",
+          "kind": "part",
+          "strength": 3,
+          "reason": "检索环节按查询从外部语料中找出支持回答的材料",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "related",
+          "strength": 2,
+          "reason": "文本检索与语言处理共享查询理解和语义匹配问题",
+          "status": "inferred"
+        }
+      ],
+      "Q857102": [],
+      "Q131560": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "reason": "KISS原则主张设计时减少不必要的复杂性",
+          "status": "inferred"
+        }
+      ],
+      "Q556987": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "reason": "YAGNI原则主张等到需求明确后再加入相应功能",
+          "status": "inferred"
+        }
+      ],
+      "Q1620158": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 3,
+          "reason": "模块化设计用明确的职责和接口划分系统",
+          "status": "inferred"
+        }
+      ],
+      "Q121362472": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "神经辐射场从多视图图像学习场景并合成新视角",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "requires",
+          "strength": 2,
+          "reason": "理解经典神经辐射场的训练需要神经网络和优化的基础知识",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "related",
+          "strength": 2,
+          "reason": "辐射场通过空间密度间接表达场景的几何结构",
+          "status": "inferred"
+        }
+      ],
+      "Q735256": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "样条用满足连接条件的分段函数实现插值和逼近",
+          "status": "inferred"
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "可用同一参数的多个样条函数描述曲线的各坐标",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 3,
+          "reason": "沿两个参数方向组合样条基函数可构造张量积曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 3,
+          "reason": "分段样条便于局部修改形状并控制连接处的光滑度",
+          "status": "inferred"
+        }
+      ],
+      "Q43260": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "多项式的运算、因式分解和根是代数的基本研究内容",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "插值和近似算法常用多项式逼近难以直接计算的函数",
+          "status": "inferred"
+        },
+        {
+          "topic": "spline",
+          "kind": "part",
+          "strength": 3,
+          "reason": "多项式样条在相邻节点间由一个多项式片段定义",
+          "status": "inferred"
+        }
+      ],
+      "Q187631": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "插值通过给定数据点构造函数以估计点间的值",
+          "status": "inferred"
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 3,
+          "reason": "样条插值需要同时满足数据点条件和分段连接条件",
+          "status": "inferred"
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 2,
+          "reason": "给定参数值和对应点可构造通过这些点的曲线",
+          "status": "inferred"
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 2,
+          "reason": "对网格数据沿两个参数方向插值可构成曲面",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "光栅化时通过插值从顶点属性计算片元的纹理坐标",
+          "status": "inferred"
+        }
+      ],
+      "Q753445": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "数值积分用有限次函数采样近似计算定积分",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "路径追踪用蒙特卡洛积分估计到达视点的辐射亮度",
+          "status": "inferred"
+        },
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 2,
+          "reason": "在力随位置变化时可通过数值积分近似计算所做的功",
+          "status": "inferred"
+        }
+      ],
+      "Q74304": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "最小二乘拟合以残差平方和最小为求解目标",
+          "status": "inferred"
+        },
+        {
+          "topic": "econ",
+          "kind": "use",
+          "strength": 3,
+          "reason": "普通最小二乘法常用于估计计量经济模型的回归系数",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "回归训练可通过最小化预测误差的平方和学习参数",
+          "status": "inferred"
+        }
+      ],
+      "Q6520159": [
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 3,
+          "reason": "将波或温度场分解为频率分量有助于求解演化方程",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "傅里叶谱方法在频域中计算导数以求解微分方程",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "频谱分析可解释图像采样中的混叠并指导滤波",
+          "status": "inferred"
+        }
+      ],
+      "Q125977": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "向量空间是研究基、维数和线性映射的基本代数结构",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "许多模型把样本表示为向量并在特征空间中学习决策边界",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 2,
+          "reason": "分布式语义表示将词映射到向量空间以比较语义相似度",
+          "status": "inferred"
+        }
+      ],
+      "Q44337": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "矩阵可表示选定基下的线性映射并描述映射的复合",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "数值求解线性方程组常将系数矩阵分解为易求解的形式",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "图形管线用齐次矩阵组合模型变换和相机投影",
+          "status": "inferred"
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 3,
+          "reason": "模型常用矩阵表示批量数据及各层的线性变换",
+          "status": "inferred"
+        }
+      ],
+      "Q190524": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "线性变换把特征向量映为它自身的标量倍数",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "矩阵特征值与特征向量的近似求解是数值线性代数的主要问题",
+          "status": "inferred"
+        },
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 2,
+          "reason": "耦合系统的特征值问题可给出固有频率和振动模式",
+          "status": "inferred"
+        }
+      ],
+      "Q6510488": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "热方程描述温度分布如何随热传导而变化",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 2,
+          "reason": "热方程常用来分析时间离散方法的稳定性",
+          "status": "inferred"
+        }
+      ],
+      "Q193846": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "波动方程描述弦的振动和声波等扰动的传播",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 2,
+          "reason": "波动方程常用于研究离散格式的传播误差和稳定性",
+          "status": "inferred"
+        }
+      ],
+      "Q11397": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "经典力学研究物体在力的作用下如何运动",
+          "status": "inferred"
+        }
+      ],
+      "Q44455": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "博弈论分析市场参与者如何根据彼此的选择制定策略",
+          "status": "inferred"
+        }
+      ],
+      "Q166656": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "供给与需求共同解释市场均衡价格和交易数量",
+          "status": "inferred"
+        }
+      ],
+      "Q10861030": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "线性回归是预测连续目标值的基础监督学习模型",
+          "status": "inferred"
+        },
+        {
+          "topic": "econ",
+          "kind": "use",
+          "strength": 3,
+          "reason": "实证研究常用线性回归估计经济变量间的条件关系",
+          "status": "inferred"
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 2,
+          "reason": "线性回归的最小二乘估计可转化为矩阵求解问题",
+          "status": "inferred"
+        }
+      ],
+      "Q160039": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "计量经济学用经济数据估计模型并检验经济假说",
+          "status": "inferred"
+        }
+      ]
+    },
+    "hybrid": {
+      "Q7600677": [
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "设计软件用图形技术显示和交互编辑图纸与模型",
+          "status": "inferred"
+        }
+      ],
+      "Q184793": [
+        {
+          "topic": "graphics",
+          "kind": "related",
+          "strength": 2,
+          "reason": "机械制图用矢量或栅格图形展示设计对象",
+          "status": "documented",
+          "ref": "uses either vector-based graphics",
+          "revision": 1391285647
+        },
+        {
+          "topic": "geometry",
+          "kind": "related",
+          "strength": 2,
+          "reason": "设计零件外形是几何建模的典型应用场景",
+          "status": "documented",
+          "ref": "design of geometric models for object shapes",
+          "revision": 1391285647
+        }
+      ],
+      "Q18386598": [
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用参数和规则驱动设计变更，减少手工重画",
+          "status": "documented",
+          "ref": "Computer-aided design",
+          "revision": 1374729228
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "调整参数即可按规则生成一系列不同形状",
+          "status": "documented",
+          "ref": "by changing these parameters, new shapes are created",
+          "revision": 1374729228
+        }
+      ],
+      "Q48769818": [
+        {
+          "topic": "cad",
+          "kind": "field",
+          "strength": 3,
+          "reason": "等长、定角等约束能让草图在编辑后保持结构",
+          "status": "documented",
+          "ref": "maintains its structure as the model is manipulated",
+          "revision": 1301277066
+        },
+        {
+          "topic": "parametric",
+          "kind": "part",
+          "strength": 3,
+          "reason": "约束规定参数改变后各几何元素仍须满足的关系",
+          "status": "documented",
+          "ref": "displacement in parametric design",
+          "revision": 1301277066
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用等长或等半径等关系限定模型的形状",
+          "status": "documented",
+          "ref": "two lines may be constrained to have equal length",
+          "revision": 1301277066
+        }
+      ],
+      "Q1002535": [
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用数学模型描述零件和装配体的三维外形",
+          "status": "documented",
+          "ref": "Three-dimensional models are central to computer-aided design",
+          "revision": 1383237023
+        },
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "构造和表示场景中的物体形状是图形学的基础",
+          "status": "inferred"
+        },
+        {
+          "topic": "parametric",
+          "kind": "use",
+          "strength": 2,
+          "reason": "把设计参数和约束转化为可更新的几何形状",
+          "status": "inferred"
+        }
+      ],
+      "Q214728": [
+        {
+          "topic": "curve",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "给定一组控制点后，一个参数就能确定曲线上的点",
+          "status": "documented",
+          "ref": "a parametric curve",
+          "revision": 1383230532
+        },
+        {
+          "topic": "spline",
+          "kind": "part",
+          "strength": 2,
+          "reason": "多段贝塞尔曲线可以首尾相接构成贝塞尔样条",
+          "status": "documented",
+          "ref": "can be combined to form a Bézier spline",
+          "revision": 1383230532
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "用离散控制点描述连续光滑的轮廓",
+          "status": "documented",
+          "ref": "defines a smooth, continuous curve",
+          "revision": 1383230532
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "矢量绘图用它构造缩放后仍平滑的路径",
+          "status": "documented",
+          "ref": "In vector graphics",
+          "revision": 1383230532
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "车身轮廓设计用控制点调整曲线形状",
+          "status": "inferred"
+        }
+      ],
+      "Q926066": [
+        {
+          "topic": "surface",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "曲面片上的位置由两个独立参数共同确定",
+          "status": "inferred"
+        },
+        {
+          "topic": "spline",
+          "kind": "kind",
+          "strength": 2,
+          "reason": "贝塞尔曲面是用控制点定义的一类多元样条",
+          "status": "documented",
+          "ref": "a type of mathematical spline",
+          "revision": 1321323976
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "借助控制点网格构造和调整光滑曲面",
+          "status": "documented",
+          "ref": "defined by a set of control points",
+          "revision": 1321323976
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用曲面片表现三维物体的平滑外观",
+          "status": "documented",
+          "ref": "used in computer graphics",
+          "revision": 1321323976
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "通过调整控制点修改设计对象的曲面形状",
+          "status": "documented",
+          "ref": "computer-aided design",
+          "revision": 1321323976
+        }
+      ],
+      "Q1179419": [
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 2,
+          "reason": "递归插值可求贝塞尔曲线上的点并切分曲线",
+          "status": "documented",
+          "ref": "split a single Bézier curve into two",
+          "revision": 1391208299
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 2,
+          "reason": "递归求值能提高伯恩斯坦形式多项式计算的稳定性",
+          "status": "documented",
+          "ref": "Numerical analysis",
+          "revision": 1391208299
+        },
+        {
+          "topic": "spline",
+          "kind": "use",
+          "strength": 2,
+          "reason": "可逐段计算或细分贝塞尔样条",
+          "status": "documented",
+          "ref": "Splines (mathematics)",
+          "revision": 1391208299
+        }
+      ],
+      "Q2083109": [
+        {
+          "topic": "spline",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "同次数和节点下的样条可由这些基函数线性组合得到",
+          "status": "documented",
+          "ref": "a type of spline function",
+          "revision": 1383141232
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 2,
+          "reason": "局部支撑的基函数适合构造插值和拟合算法",
+          "status": "documented",
+          "ref": "In numerical analysis",
+          "revision": 1383141232
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用单变量基函数对控制点加权，得到样条曲线",
+          "status": "documented",
+          "ref": "shape curves",
+          "revision": 1383141232
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 3,
+          "reason": "沿两个参数方向组合基函数可构造样条曲面",
+          "status": "documented",
+          "ref": "curves and surfaces",
+          "revision": 1383141232
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用一组控制点调节曲线或曲面的局部形状",
+          "status": "documented",
+          "ref": "set of control points",
+          "revision": 1383141232
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "设计师用样条基函数表示可编辑的零件轮廓",
+          "status": "documented",
+          "ref": "computer-aided design",
+          "revision": 1383141232
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "图形软件用控制点编辑样条曲线和曲面",
+          "status": "documented",
+          "ref": "computer graphics",
+          "revision": 1383141232
+        }
+      ],
+      "Q734737": [
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 3,
+          "reason": "在样条基函数上引入权重，扩展为有理表示",
+          "status": "documented",
+          "ref": "using basis splines",
+          "revision": 1363480328
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "单参数形式可精确表示圆弧等常用曲线",
+          "status": "documented",
+          "ref": "curve modeling",
+          "revision": 1363480328
+        },
+        {
+          "topic": "surface",
+          "kind": "use",
+          "strength": 3,
+          "reason": "双参数形式将两个参数映射到空间曲面上的点",
+          "status": "documented",
+          "ref": "functions of two parameters",
+          "revision": 1363480328
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 3,
+          "reason": "统一表示规则几何形状和自由造型",
+          "status": "documented",
+          "ref": "both analytic (defined by common mathematical formulae) and modeled shapes",
+          "revision": 1363480328
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 3,
+          "reason": "工业设计软件常用它表示和交换精确曲线曲面",
+          "status": "documented",
+          "ref": "Computer-aided design",
+          "revision": 1363480328
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "三维图形软件用它创建和编辑平滑曲面",
+          "status": "documented",
+          "ref": "3D computer graphics",
+          "revision": 1363480328
+        }
+      ],
+      "Q1529124": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 2,
+          "reason": "从粗多边形网格逐步生成平滑的三维外形",
+          "status": "documented",
+          "ref": "3D computer graphics",
+          "revision": 1376084839
+        },
+        {
+          "topic": "geometry",
+          "kind": "field",
+          "strength": 3,
+          "reason": "反复细分控制网格，以其极限定义曲面",
+          "status": "documented",
+          "ref": "functional limit of an iterative process",
+          "revision": 1376084839
+        },
+        {
+          "topic": "surface",
+          "kind": "related",
+          "strength": 2,
+          "reason": "规则区域可用双参数曲面片表示，整体由网格细分定义",
+          "status": "inferred"
+        }
+      ],
+      "Q619942": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "沿光线路径模拟光传输以生成图像",
+          "status": "documented",
+          "ref": "technique for modeling light transport",
+          "revision": 1385868351
+        },
+        {
+          "topic": "phys",
+          "kind": "related",
+          "strength": 2,
+          "reason": "渲染借用了几何光学中的反射和折射规律",
+          "status": "documented",
+          "ref": "Geometrical optics",
+          "revision": 1385868351
+        }
+      ],
+      "Q752176": [
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "把二维图像映射到三维模型上以表现表面细节",
+          "status": "documented",
+          "ref": "2D images are projected onto 3D models",
+          "revision": 1382835507
+        }
+      ],
+      "Q1531701": [
+        {
+          "topic": "graphics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "计算表面之间的间接反射，表现环境对照明的影响",
+          "status": "documented",
+          "ref": "algorithms used in 3D computer graphics",
+          "revision": 1366158836
+        }
+      ],
+      "Q2539": [
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "从语料中学习分类、翻译和生成所需的模式",
+          "status": "inferred"
+        },
+        {
+          "topic": "algebra",
+          "kind": "requires",
+          "strength": 2,
+          "reason": "理解线性模型和神经网络需要向量与矩阵运算",
+          "status": "inferred"
+        }
+      ],
+      "Q30642": [
+        {
+          "topic": "ml",
+          "kind": "related",
+          "strength": 2,
+          "reason": "文本分类和机器翻译是机器学习的典型应用场景",
+          "status": "inferred"
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 2,
+          "reason": "语言理解和生成任务为评估大语言模型提供依据",
+          "status": "inferred"
+        }
+      ],
+      "Q197536": [
+        {
+          "topic": "ml",
+          "kind": "kind",
+          "strength": 3,
+          "reason": "通过训练多层神经网络从数据中学习表示",
+          "status": "documented",
+          "ref": "In machine learning, deep learning",
+          "revision": 1391277248
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "多层网络广泛用于机器翻译和语言表示学习",
+          "status": "documented",
+          "ref": "natural language processing, machine translation",
+          "revision": 1391277248
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "现代大语言模型通常通过训练深层神经网络获得生成能力",
+          "status": "inferred"
+        }
+      ],
+      "Q192776": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "神经网络通过训练调整连接权重，从而学习数据模式",
+          "status": "documented",
+          "ref": "In machine learning, a neural network",
+          "revision": 1391272059
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "大语言模型通常由基于注意力机制的深层网络构成",
+          "status": "documented",
+          "ref": "have been the basis of large language models",
+          "revision": 1391272059
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "神经网络支撑了对话系统和大规模文本生成",
+          "status": "documented",
+          "ref": "chatbots, large-scale text",
+          "revision": 1391272059
+        }
+      ],
+      "Q1457734": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "循环连接使网络能够学习序列中跨时间步的依赖",
+          "status": "documented",
+          "ref": "Neural network architectures",
+          "revision": 1383645247
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 2,
+          "reason": "通过逐步更新隐状态处理文本序列和机器翻译",
+          "status": "documented",
+          "ref": "natural language processing, and neural machine translation",
+          "revision": 1383645247
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 1,
+          "reason": "循环结构是理解现代语言模型如何处理上下文的对照",
+          "status": "inferred"
+        }
+      ],
+      "Q103701642": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "让模型学习序列中各元素对彼此的重要程度",
+          "status": "documented",
+          "ref": "In machine learning, attention is a method",
+          "revision": 1389575947
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "通过分配权重，让词的表示随上下文变化",
+          "status": "documented",
+          "ref": "weights assigned to each word in a sentence",
+          "revision": 1389575947
+        },
+        {
+          "topic": "llm",
+          "kind": "part",
+          "strength": 3,
+          "reason": "主流大语言模型用自注意力聚合不同位置的信息",
+          "status": "inferred"
+        }
+      ],
+      "Q85810444": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 3,
+          "reason": "以多头注意力为基础的一类神经网络架构",
+          "status": "documented",
+          "ref": "Neural network architectures",
+          "revision": 1391276147
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "通过注意力建立词元间的联系，用于翻译和文本理解",
+          "status": "documented",
+          "ref": "used in large-scale natural language processing",
+          "revision": 1391276147
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "多种大语言模型采用这一架构的变体进行训练",
+          "status": "documented",
+          "ref": "widely adopted for training large language models",
+          "revision": 1391276147
+        }
+      ],
+      "Q115305900": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "通过大规模文本训练获得语言生成能力的机器学习模型",
+          "status": "documented",
+          "ref": "a machine learning model",
+          "revision": 1391295006
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 3,
+          "reason": "可在多种语境下生成、翻译、摘要和分析文本",
+          "status": "documented",
+          "ref": "natural language processing tasks, especially language generation",
+          "revision": 1391295006
+        },
+        {
+          "topic": "rag",
+          "kind": "part",
+          "strength": 3,
+          "reason": "典型系统用语言模型读取检索材料并生成回答",
+          "status": "inferred"
+        },
+        {
+          "topic": "adapt",
+          "kind": "related",
+          "strength": 2,
+          "reason": "预训练语言模型常被进一步微调以遵循指令",
+          "status": "documented",
+          "ref": "fine-tuned to follow instructions",
+          "revision": 1391295006
+        }
+      ],
+      "Q18395344": [
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 3,
+          "reason": "将词映射为向量，使词义相近的词在空间中靠近",
+          "status": "documented",
+          "ref": "In natural language processing, a word embedding",
+          "revision": 1391467987
+        },
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "通过特征学习把离散词项转换为连续向量表示",
+          "status": "documented",
+          "ref": "language modeling and feature learning techniques",
+          "revision": 1391467987
+        },
+        {
+          "topic": "algebra",
+          "kind": "requires",
+          "strength": 2,
+          "reason": "理解词向量的距离和方向需要向量空间的概念",
+          "status": "documented",
+          "ref": "closer in the vector space",
+          "revision": 1391467987
+        },
+        {
+          "topic": "llm",
+          "kind": "related",
+          "strength": 2,
+          "reason": "大语言模型的词元嵌入沿用向量表示思路，单位可小于词",
+          "status": "inferred"
+        }
+      ],
+      "Q108941486": [
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "组织指令和示例，控制语言模型回答的内容与格式",
+          "status": "inferred"
+        },
+        {
+          "topic": "adapt",
+          "kind": "use",
+          "strength": 2,
+          "reason": "通过输入任务说明和少量示例调整模型表现，无需改权重",
+          "status": "inferred"
+        },
+        {
+          "topic": "rag",
+          "kind": "use",
+          "strength": 2,
+          "reason": "将问题和检索片段编排到输入中，引导模型依据材料作答",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "reason": "研究自然语言输入的组织方式如何改变生成结果",
+          "status": "documented",
+          "ref": "Natural language processing",
+          "revision": 1391273337
+        }
+      ],
+      "Q117286419": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "复用预训练参数并继续学习，是迁移学习的重要方法",
+          "status": "documented",
+          "ref": "a form of transfer learning",
+          "revision": 1384627410
+        },
+        {
+          "topic": "adapt",
+          "kind": "use",
+          "strength": 3,
+          "reason": "使用任务数据继续训练语言模型的全部或部分参数",
+          "status": "documented",
+          "ref": "to produce language models such as ChatGPT",
+          "revision": 1384627410
+        },
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "在预训练模型上继续训练，适配对话等具体任务",
+          "status": "documented",
+          "ref": "a fine-tuned version of GPT models",
+          "revision": 1384627410
+        },
+        {
+          "topic": "nlp",
+          "kind": "use",
+          "strength": 2,
+          "reason": "在通用语料预训练后，继续针对具体语言任务训练",
+          "status": "documented",
+          "ref": "pre-trained on large, general corpora",
+          "revision": 1384627410
+        }
+      ],
+      "Q121362277": [
+        {
+          "topic": "llm",
+          "kind": "use",
+          "strength": 3,
+          "reason": "让语言模型查阅外部资料后再回答问题",
+          "status": "documented",
+          "ref": "enables large language models",
+          "revision": 1391273987
+        },
+        {
+          "topic": "adapt",
+          "kind": "use",
+          "strength": 2,
+          "reason": "在推理时补充领域资料，使模型能回答特定业务问题",
+          "status": "documented",
+          "ref": "use non-public, domain-specific or updated information",
+          "revision": 1391273987
+        },
+        {
+          "topic": "nlp",
+          "kind": "field",
+          "strength": 2,
+          "reason": "将文档检索与自然语言生成结合用于问答",
+          "status": "documented",
+          "ref": "Natural language processing",
+          "revision": 1391273987
+        },
+        {
+          "topic": "prompt",
+          "kind": "related",
+          "strength": 2,
+          "reason": "常把检索结果放入提示上下文，检索本身另有独立步骤",
+          "status": "inferred"
+        }
+      ],
+      "Q816826": [
+        {
+          "topic": "rag",
+          "kind": "part",
+          "strength": 3,
+          "reason": "检索阶段依据问题选出相关文档，供生成阶段引用",
+          "status": "inferred"
+        },
+        {
+          "topic": "nlp",
+          "kind": "related",
+          "strength": 2,
+          "reason": "文本检索需要匹配查询与文档，检索对象也可包括图像",
+          "status": "documented",
+          "ref": "Natural language processing",
+          "revision": 1387555692
+        }
+      ],
+      "Q857102": [],
+      "Q131560": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "reason": "把简单性作为设计目标，减少不必要的结构和逻辑",
+          "status": "documented",
+          "ref": "Programming principles",
+          "revision": 1383884598
+        }
+      ],
+      "Q556987": [
+        {
+          "topic": "software",
+          "kind": "field",
+          "strength": 2,
+          "reason": "等需求明确后再增加功能，避免提前设计用不到的扩展",
+          "status": "documented",
+          "ref": "a programmer should not add functionality until deemed necessary",
+          "revision": 1374076145
+        }
+      ],
+      "Q1620158": [
+        {
+          "topic": "software",
+          "kind": "use",
+          "strength": 3,
+          "reason": "将软件拆成边界明确、可独立修改和替换的模块",
+          "status": "inferred"
+        }
+      ],
+      "Q121362472": [
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "从多张图像学习场景表示，生成新视角图像",
+          "status": "documented",
+          "ref": "novel view synthesis",
+          "revision": 1372993670
+        },
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 1,
+          "reason": "用神经网络从二维观测中学习三维场景的表示",
+          "status": "documented",
+          "ref": "Machine learning algorithms",
+          "revision": 1372993670
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 1,
+          "reason": "可从学习到的场景表示中重建物体几何形状",
+          "status": "documented",
+          "ref": "scene geometry reconstruction",
+          "revision": 1372993670
+        }
+      ],
+      "Q735256": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "用分段低次多项式插值，减轻高次插值的振荡问题",
+          "status": "documented",
+          "ref": "spline interpolation is often preferred",
+          "revision": 1376646065
+        },
+        {
+          "topic": "curve",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用分段多项式连接成平滑的参数曲线",
+          "status": "documented",
+          "ref": "a piecewise polynomial (parametric) curve",
+          "revision": 1376646065
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 3,
+          "reason": "通过分段拟合逼近复杂形状并支持交互编辑",
+          "status": "documented",
+          "ref": "approximate complex shapes through curve fitting",
+          "revision": 1376646065
+        },
+        {
+          "topic": "cad",
+          "kind": "use",
+          "strength": 2,
+          "reason": "设计软件用样条表示可交互编辑的轮廓线",
+          "status": "documented",
+          "ref": "computer-aided design",
+          "revision": 1376646065
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "图形系统用样条构造便于求值的平滑曲线",
+          "status": "documented",
+          "ref": "computer graphics",
+          "revision": 1376646065
+        }
+      ],
+      "Q43260": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "多项式构成多项式环，也用于建立和研究代数方程",
+          "status": "documented",
+          "ref": "polynomial rings and algebraic varieties",
+          "revision": 1384733644
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用易于计算的多项式近似复杂函数",
+          "status": "documented",
+          "ref": "numerical analysis to approximate other functions",
+          "revision": 1384733644
+        },
+        {
+          "topic": "spline",
+          "kind": "part",
+          "strength": 3,
+          "reason": "多项式样条在每个节点区间内由一段多项式给出",
+          "status": "inferred"
+        }
+      ],
+      "Q187631": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "从离散样本构造函数，估计采样点之间的值",
+          "status": "documented",
+          "ref": "In the mathematical field of numerical analysis",
+          "revision": 1383534684
+        },
+        {
+          "topic": "spline",
+          "kind": "field",
+          "strength": 3,
+          "reason": "样条插值要求分段函数通过给定数据点并在节点处衔接",
+          "status": "inferred"
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "构造经过指定点的曲线或曲面以满足形状要求",
+          "status": "inferred"
+        }
+      ],
+      "Q753445": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "在给定误差要求下近似计算定积分的值",
+          "status": "documented",
+          "ref": "Numerical analysis",
+          "revision": 1388403696
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "路径追踪通过采样近似计算光照积分",
+          "status": "inferred"
+        },
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 1,
+          "reason": "对离散采样得到的速度作时间积分，估计物体的位移",
+          "status": "inferred"
+        }
+      ],
+      "Q74304": [
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "最小化残差平方和是数据拟合的基本问题",
+          "status": "documented",
+          "ref": "minimizing the sum of the squared residuals",
+          "revision": 1383927548
+        },
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 2,
+          "reason": "线性最小二乘可从列空间上的正交投影来理解",
+          "status": "documented",
+          "ref": "numerical linear algebra",
+          "revision": 1383927548
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用预测误差平方和作为训练回归模型的目标",
+          "status": "inferred"
+        },
+        {
+          "topic": "econ",
+          "kind": "use",
+          "strength": 2,
+          "reason": "计量经济学常用它估计回归方程中的未知系数",
+          "status": "documented",
+          "ref": "Single-equation methods (econometrics)",
+          "revision": 1383927548
+        }
+      ],
+      "Q6520159": [
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 3,
+          "reason": "将信号分解到频域，便于分析波动和热扩散",
+          "status": "documented",
+          "ref": "spatial Fourier transform very natural in the study of waves",
+          "revision": 1390412627
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 2,
+          "reason": "频谱方法借助离散傅里叶变换近似求解微分方程",
+          "status": "inferred"
+        }
+      ],
+      "Q125977": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "向量加法和标量乘法定义了线性代数的基本结构",
+          "status": "documented",
+          "ref": "fundamental for linear algebra",
+          "revision": 1386235292
+        },
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用向量叠加描述力和速度这类有方向的物理量",
+          "status": "documented",
+          "ref": "modeling of physical quantities (such as forces and velocity)",
+          "revision": 1386235292
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "将样本表示为特征向量，便于比较距离和学习线性映射",
+          "status": "inferred"
+        }
+      ],
+      "Q44337": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "矩阵表示线性映射，并可通过乘法表示映射的复合",
+          "status": "documented",
+          "ref": "In linear algebra, matrices are used as linear maps",
+          "revision": 1390355055
+        },
+        {
+          "topic": "numerics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "线性方程组等数值问题常归结为矩阵计算",
+          "status": "documented",
+          "ref": "reducing them to a matrix computation",
+          "revision": 1390355055
+        },
+        {
+          "topic": "geometry",
+          "kind": "use",
+          "strength": 2,
+          "reason": "用矩阵表达模型的旋转与坐标变换",
+          "status": "documented",
+          "ref": "geometric transformations (for example rotations) and coordinate changes",
+          "revision": 1390355055
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 3,
+          "reason": "用权重矩阵表示网络层的线性运算并批量处理样本",
+          "status": "inferred"
+        },
+        {
+          "topic": "graphics",
+          "kind": "use",
+          "strength": 3,
+          "reason": "通过矩阵变换把模型坐标转换为相机和投影坐标",
+          "status": "inferred"
+        }
+      ],
+      "Q190524": [
+        {
+          "topic": "algebra",
+          "kind": "field",
+          "strength": 3,
+          "reason": "特征向量给出线性变换下保持共线的方向，特征值描述缩放",
+          "status": "documented",
+          "ref": "Linear algebra",
+          "revision": 1391556562
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 3,
+          "reason": "计算大型矩阵的特征值和特征向量是数值线性代数的重要问题",
+          "status": "inferred"
+        },
+        {
+          "topic": "phys",
+          "kind": "use",
+          "strength": 2,
+          "reason": "振动系统的特征向量描述振型，特征值与固有频率有关",
+          "status": "documented",
+          "ref": "Mathematical physics",
+          "revision": 1391556562
+        },
+        {
+          "topic": "ml",
+          "kind": "use",
+          "strength": 2,
+          "reason": "主成分分析通过协方差矩阵的特征向量寻找主要变化方向",
+          "status": "inferred"
+        }
+      ],
+      "Q6510488": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "描述热传导过程中物体温度如何随时间演化",
+          "status": "documented",
+          "ref": "theory of heat transfer",
+          "revision": 1382273952
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "reason": "常用作研究扩散问题离散方法与稳定性的例题",
+          "status": "inferred"
+        }
+      ],
+      "Q193846": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "描述声波等波动的传播以及驻波的形成",
+          "status": "documented",
+          "ref": "description of waves or standing wave fields",
+          "revision": 1384628041
+        },
+        {
+          "topic": "numerics",
+          "kind": "related",
+          "strength": 1,
+          "reason": "常用来研究波传播数值计算中的稳定性和色散误差",
+          "status": "inferred"
+        }
+      ],
+      "Q11397": [
+        {
+          "topic": "phys",
+          "kind": "field",
+          "strength": 3,
+          "reason": "研究力如何影响宏观物体的运动",
+          "status": "documented",
+          "ref": "In physics, classical mechanics is a theory",
+          "revision": 1382006987
+        }
+      ],
+      "Q44455": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "刻画多个决策者相互影响时的策略选择和收益",
+          "status": "documented",
+          "ref": "field of economics that models strategic interactions",
+          "revision": 1390623367
+        }
+      ],
+      "Q166656": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "供给量与需求量相等时可确定竞争市场的均衡价格",
+          "status": "documented",
+          "ref": "economic model of price determination in a market",
+          "revision": 1390736486
+        }
+      ],
+      "Q10861030": [
+        {
+          "topic": "ml",
+          "kind": "field",
+          "strength": 2,
+          "reason": "从带标签数据学习线性预测函数，是基础监督学习模型",
+          "status": "documented",
+          "ref": "a type of machine learning algorithm",
+          "revision": 1389194225
+        },
+        {
+          "topic": "econ",
+          "kind": "use",
+          "strength": 3,
+          "reason": "计量研究用回归系数估计经济变量之间的关系",
+          "status": "documented",
+          "ref": "Single-equation methods (econometrics)",
+          "revision": 1389194225
+        },
+        {
+          "topic": "numerics",
+          "kind": "field",
+          "strength": 2,
+          "reason": "估计线性模型的参数是最小二乘拟合的典型问题",
+          "status": "documented",
+          "ref": "often fitted using the least squares approach",
+          "revision": 1389194225
+        }
+      ],
+      "Q160039": [
+        {
+          "topic": "econ",
+          "kind": "field",
+          "strength": 3,
+          "reason": "用统计方法分析经济数据，检验理论并估计变量关系",
+          "status": "documented",
+          "ref": "application of statistical methods to economic data",
+          "revision": 1391463757
+        }
+      ]
+    }
+  }
+}

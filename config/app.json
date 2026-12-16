@@ -1,0 +1,18 @@
+{
+  "reviewDays": { "mentioned": 2, "understood": 7, "applied": 14, "analyzed": 14, "evaluated": 21, "created": 30 },
+  "dataDir": "~/.knowledge-fog",
+  "recognizer": {
+    "model": "anthropic:claude-opus-5-5",
+    "maxTokens": 16000,
+    "maxCharsPerChunk": 300000,
+    "providerOptions": {},
+    "priceUsdPerMTok": { "input": 4, "output": 20 }
+  },
+  "sources": {
+    "claude-code": { "enabled": false, "root": "~/.claude/projects" },
+    "codex": { "enabled": true, "root": "~/.codex/sessions" }
+  },
+  "minIdleMinutes": 30,
+  "neighborCacheDays": 30,
+  "wikimediaContact": ""
+}

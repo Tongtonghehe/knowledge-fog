@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; worker-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>知识迷雾 · 知识球</title>
+<link rel="icon" href="data:,">
+<style>/* STYLES */</style>
+</head>
+<body class="net">
+<div id="loading" role="status"><span></span>正在绘制知识版图…</div>
+<!-- SYMBOLS -->
+<header>
+  <button id="brand" class="brand" aria-label="知识迷雾首页"><!-- BRAND --><span>知识迷雾</span><span class="r-edition">知识球</span></button>
+  <div class="actions">
+   <label class="r-filter" id="filter-control" hidden>
+    <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 5h16M5 10h10M8 15h4"/></svg>
+    <span id="filter-label">认知筛选</span>
+    <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg>
+    <select id="level-filter" aria-label="按认知程度筛选地图"></select>
+   </label>
+   <button id="search" aria-label="搜索学科和知识点" title="浏览学科或搜索知识点 (⌘ K)" aria-haspopup="dialog"><svg><use href="#i-search"/></svg><span>搜索</span><kbd>⌘ K</kbd></button>
+   <button id="mine" aria-haspopup="dialog" hidden><span>我的记录</span> <b></b></button>
+   <button id="help" class="icon" aria-label="如何读图" aria-haspopup="dialog"><svg><use href="#i-info"/></svg></button>
+  </div>
+</header>
+<main id="stage">
+  <section id="camera" aria-label="交互知识球">
+    <svg id="rim" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+    <canvas id="sphere" tabindex="0" aria-label="知识球，拖动或按方向键旋转，加减键缩放，回车查看地块，Home 回到全图"></canvas>
+    <div id="names"></div>
+    <div id="ink-hint" hidden><i class="ink"></i><b></b><span></span></div>
+  </section>
+  <section id="place">
+   <div class="path" id="path">知识地图</div><h1 id="area">知识版图</h1>
+   <div class="scale"><span id="scale-level"></span><div id="scale-steps" role="group" aria-label="跳至地图层级"></div><span id="scale-value"></span></div>
+   <div id="where"></div>
+  </section>
+  <section id="legend" aria-label="当前地图图例">
+    <div class="key-heading"><span id="key-title"></span><button id="ink-reset" hidden>恢复全色 <svg><use href="#i-close"/></svg></button><i></i></div>
+    <div id="key"></div><p id="note"></p>
+  </section>
+  <button id="locator" hidden title="返回子学科" aria-label="缩小到子学科视图"><canvas width="168" height="168"></canvas></button>
+  <nav id="tools" aria-label="视角">
+   <div class="pod"><button class="icon" id="plus" aria-label="放大"><svg><use href="#i-plus"/></svg></button>
+   <button class="icon" id="minus" aria-label="缩小"><svg><use href="#i-minus"/></svg></button></div>
+   <button id="home" class="pod icon" aria-label="回到全图" title="回到全图 (Home)"><svg><use href="#i-home"/></svg></button>
+  </nav>
+  <div id="orbit" hidden><button id="pause" title="暂停或继续自转（空格）" aria-label="暂停自转" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5v9m5-9v9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 2.7l9 5.3-9 5.3z" fill="currentColor"/></svg></button></div>
+  <aside id="panel" aria-labelledby="term" hidden></aside>
+</main>
+<dialog id="find" aria-label="搜索词条和专题">
+ <div class="finder"><svg><use href="#i-search"/></svg><input id="query" type="search" aria-label="搜索词条" autocomplete="off" placeholder="搜索学科或知识点…"><button class="icon" data-dismiss aria-label="关闭搜索"><svg><use href="#i-close"/></svg></button></div>
+ <div class="r-summary">
+   <select id="find-filter" aria-label="按认知程度筛选地图和搜索结果" hidden></select>
+   <select id="catalog-field" aria-label="按所属学科查找个人记录" hidden></select>
+   <div id="found" role="status"></div>
+ </div>
+ <div id="results"></div>
+</dialog>
+<dialog id="guide" aria-labelledby="guide-title"></dialog>
+<div id="workspace"></div>
+<div id="status" role="status" hidden></div>
+<script type="application/json" id="graph-data">/* DATA */</script>
+<script>/* APP */</script>
+</body>
+</html>

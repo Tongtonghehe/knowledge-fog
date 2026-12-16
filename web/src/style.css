@@ -1,0 +1,309 @@
+/* Native sheets live above the existing paper globe. Header and footer never scroll. */
+.net .brand { min-height: 36px; }
+.net #mine { color: var(--tint); font-weight: 550; }
+.net #mine b { font-variant-numeric: tabular-nums; }
+.sheet {
+  --gutter: clamp(17px, 3.4vw, 28px);
+  --paper: #f5f6f4;
+  --faint: #59635f;
+  --rule: 1px solid #344d411f;
+  width: min(550px, 100vw - 32px);
+  max-width: none;
+  max-height: min(88dvh, 850px);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  background: var(--paper);
+  border-radius: 15px;
+  border: 1px solid #fafffdab;
+  box-shadow: 0 20px 76px #18272026, 0 2px 8px #192d210e;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: #262f2b;
+}
+.sheet[open] { display: flex; flex-direction: column; }
+.sheet::backdrop { background: #17261f54; backdrop-filter: blur(5px); }
+.sheet + .sheet::backdrop, .sheet .sheet::backdrop { background: #14251f3d; backdrop-filter: blur(3px); }
+.sheet button, .sheet a, .sheet summary { touch-action: manipulation; }
+.sheet .icon { min-width: 34px; }
+.sheet svg { width: 16px; height: 16px; }
+.sheet :focus-visible { outline: 2px solid var(--tint); outline-offset: 2px; }
+.sheet h2 { font: 700 25px/1.3 "Songti SC", "STSong", serif; letter-spacing: .035em; margin: 0; }
+.sheet h3 { font-size: 15px; margin: 0; color: var(--ink); letter-spacing: .01em; }
+.sheet-heading, .sheet > footer {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 19px var(--gutter);
+  border-bottom: var(--rule);
+}
+.sheet-heading { padding-right: calc(var(--gutter) - 6px); }
+.sheet-heading > div { flex: 1; min-width: 0; max-height: min(26dvh, 130px); overflow: auto; }
+.sheet-caption { margin-top: 4px; color: var(--faint); font-size: 12px; line-height: 1.7; }
+.sheet .sheet-caption .quiet { min-height: 0; color: var(--tint); font-size: inherit; }
+.sheet-caption button[aria-pressed=true] { text-decoration: underline; text-underline-offset: 3px; }
+.sheet > footer {
+  min-height: 54px;
+  padding-block: 10px;
+  justify-content: space-between;
+  border-top: var(--rule);
+  border-bottom: 0;
+  background: #eff1ed;
+  color: var(--faint);
+  font-size: 12px;
+}
+.sheet .push { margin-left: auto; }
+.sheet .action, .sheet .quiet {
+  gap: 6px;
+  min-height: 34px;
+  font-size: 13px;
+  color: var(--tint);
+  font-weight: 550;
+  white-space: nowrap;
+}
+.sheet .action {
+  padding: 0 14px;
+  border: 1px solid #36564633;
+  border-radius: 7px;
+  background: #fafbf9;
+}
+.sheet .quiet:hover, .sheet summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+.sheet .action:hover { background: #e3ede7; }
+.sheet .primary { background: var(--tint); color: #fff; }
+.sheet .primary:hover { background: #164d43; }
+.sheet .danger { background: #924237; color: white; }
+.sheet .danger:hover { background: #772f22; }
+.sheet-content, .record-items {
+  flex: 1 1 auto;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #455f5544 transparent;
+  overscroll-behavior: contain;
+  padding: 21px var(--gutter);
+  line-height: 1.75;
+}
+.sheet-content p { color: var(--faint); margin-block: 8px 14px; }
+.sheet-content p:last-child { margin-bottom: 0; }
+.sheet-content blockquote { margin: 10px 0; padding: 12px 16px; border-left: 2px solid #2b69535e; background: #fff9; white-space: pre-wrap; }
+.sheet summary { font-size: 12px; cursor: pointer; color: var(--tint); }
+.sheet [role=alert], .sheet .caution { color: #963f2e; }
+.sheet small { color: var(--faint); font-size: 12px; }
+.sheet code { display: block; font: 11px/1.65 var(--mono); overflow-wrap: anywhere; margin-top: 5px; }
+.sheet .section-rule { border-top: var(--rule); margin: 23px 0; }
+.sheet .source-choice { display: flex; gap: 10px; margin-block: 12px; }
+.sheet .source-choice a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  border: var(--rule);
+  background: #fff8;
+  border-radius: 8px;
+  flex: 1;
+  padding: 13px 15px;
+  font-weight: 550;
+  color: var(--ink);
+}
+.sheet .source-choice [aria-current] { color: var(--tint); background: #e2ece6; border-color: #225f5444; }
+.sheet .source-choice a:hover { text-decoration: none; border-color: var(--tint); }
+#settings .sheet-content details { margin-top: 15px; }
+#settings .sheet-content small { display: block; margin-top: 24px; }
+#settings code { font: inherit; margin: 0; }
+
+/* One record per concept, with the matching scope and excerpt. */
+#records {
+  --end: 55px;
+  --columns: minmax(0,1.1fr) minmax(0,2fr) 125px;
+  width: min(935px, 100vw - 46px);
+  height: min(82dvh, 780px);
+}
+#records > .sheet-heading { border: none; padding-bottom: 15px; }
+#records > .sheet-heading h2 { font-size: 27px; }
+.sheet .record-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 175px 170px;
+  padding: 0 var(--gutter) 17px;
+  border-bottom: var(--rule);
+  gap: 10px;
+}
+.record-tools label, .record-tools select {
+  height: 38px;
+  min-width: 0;
+  background: #fff9;
+  border: 1px solid #2b483b30;
+  border-radius: 7px;
+  padding: 0 10px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.record-tools label { display: flex; align-items: center; gap: 9px; }
+.record-tools label:focus-within { border-color: #225f54a8; box-shadow: 0 0 0 2px #225f5413; }
+.record-tools select { width: 100%; cursor: pointer; text-overflow: ellipsis; }
+.record-tools label svg { color: var(--r-muted); }
+.record-tools label input { padding: 0; border: 0; background: none; min-width: 0; width: 100%; outline: none !important; }
+.record-tools input::-webkit-search-cancel-button { display: none; }
+.record-tools label .icon { margin-right: -8px; }
+.record-key, .record-read {
+  display: grid;
+  grid-template-columns: var(--columns);
+  align-items: center;
+  text-align: left;
+  gap: 18px;
+  min-width: 0;
+}
+.record-key {
+  white-space: nowrap;
+  padding: 9px var(--end) 9px var(--gutter);
+  border-bottom: var(--rule);
+  color: var(--faint);
+  font-size: 12px;
+  background: #edefeb;
+}
+.filter-note { padding: 7px var(--gutter); color: var(--tint); font-size: 12px; background: #e3ede7; }
+.record-items { padding: 0; }
+.record-items[aria-busy=true] { opacity: .5; pointer-events: none; }
+.record-items > [role=alert] { padding: 20px var(--gutter); }
+.record-row {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) var(--end);
+  align-items: center;
+  border-bottom: var(--rule);
+}
+.record-row:last-child { border-bottom: 0; }
+.record-row:hover, .record-row:focus-within { background: #e6ece7; }
+.record-read { padding: 14px 0 14px var(--gutter); line-height: 1.6; }
+.record-read:focus-visible { outline-offset: -3px; }
+.record-read > span { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+.record-read b, .record-read small, .record-excerpt span {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-weight: 400;
+}
+.record-read b { font-weight: 600; }
+.record-name { position: relative; padding-left: 19px; }
+.record-name b { font-size: 15px; }
+.record-name i {
+  width: 9px;
+  height: 9px;
+  position: absolute;
+  left: 0;
+  top: 7px;
+  border-radius: 50%;
+  border: 1.4px solid currentColor;
+  color: #808b84;
+}
+.record-name .lit { background: currentColor; }
+.record-excerpt span { color: #48544f; }
+.record-excerpt mark { background: #c9e3d7; color: #184c40; border-radius: 2px; }
+.record-excerpt em { font: 11px var(--mono); color: var(--tint); }
+.record-state .observed { color: var(--tint); font-weight: 600; }
+.record-row .locate { color: #435a50; }
+.record-row .unplaced { font-size: 11px; color: #85622c; }
+.pager { display: flex; gap: 3px; }
+.coverage { font-size: 12px; color: var(--faint); }
+.record-zero { text-align: center; padding: 8vh var(--gutter) 15px; }
+.record-zero p { margin: 6px 0 16px; color: var(--r-muted); }
+
+/* Review and correction share the same paper, type and button hierarchy. */
+#evidence { width: min(612px, 100vw - 32px); }
+#evidence > .sheet-heading h2 { font-size: 26px; }
+#evidence .scope-line, .quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 14px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--r-muted);
+}
+#evidence .scope-line { margin-top: 4px; }
+.scope-line .quiet { margin-left: auto; min-height: 28px; }
+.scope-line b { font-weight: 550; color: var(--ink); }
+.scope-line svg { width: 13px; height: 13px; }
+.my-review { color: var(--tint); margin: 4px 0 10px; white-space: pre-wrap; }
+.quote-actions { justify-content: space-between; border-top: var(--rule); margin-top: 12px; padding-top: 9px; align-items: baseline; }
+.quote-actions details { flex: 1; min-width: 0; }
+.quote-actions button { color: #804239; min-height: 28px; }
+.quote-actions button:hover { text-decoration: underline; }
+.sheet .level-picker { padding: 0; margin: 18px 0; border: 0; min-width: 0; display: grid; gap: 5px; }
+.level-picker legend, .note { font-weight: 550; font-size: 13px; }
+.level-picker legend { padding: 0 0 8px; }
+.level-picker label {
+  display: grid;
+  position: relative;
+  align-items: center;
+  gap: 10px;
+  grid-template-columns: 24px 34px minmax(0,1fr) 16px;
+  cursor: pointer;
+  padding: 9px 12px;
+  border-radius: 7px;
+  border: var(--rule);
+  background: #fff9;
+}
+.level-picker label.selected { color: var(--tint); border-color: #225f54a1; background: #e0eee7; }
+.level-picker label:hover { background: #eaf0ec; }
+.level-picker label:has(:focus-visible) { outline: 2px solid var(--tint); outline-offset: 1px; }
+.level-picker input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.level-picker span { font: 12px var(--mono); }
+.note textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  font-size: 13px;
+  line-height: 1.65;
+  font-family: inherit;
+  font-weight: 400;
+  background: #fff9;
+  color: var(--ink);
+  border: var(--rule);
+  border-radius: 7px;
+  margin-top: 6px;
+  padding: 9px 12px;
+}
+
+@media (max-width: 800px) {
+  #records { --columns: minmax(0,1fr) minmax(0,1.8fr) 105px; --end: 51px; width: calc(100vw - 28px); height: 88dvh; }
+  .record-key, .record-read { gap: 12px; }
+  .sheet .record-tools { grid-template-columns: minmax(0, 1fr) 149px 138px; gap: 7px; }
+}
+@media (max-width: 615px) {
+  .sheet, #records, #evidence { width: calc(100vw - 16px); max-height: 95dvh; border-radius: 13px; --gutter: 15px; }
+  .sheet-heading { padding-block: 13px; gap: 7px; }
+  .sheet-caption { font-size: 11px; }
+  .sheet .sheet-heading h2, #evidence > .sheet-heading h2, #records > .sheet-heading h2 { font-size: 22px; }
+  .sheet-content { padding-block: 14px; }
+  .sheet > footer { padding-block: 6px; gap: 8px; }
+  #records > footer { flex-wrap: wrap; row-gap: 0; }
+  .coverage { order: 1; width: 100%; font-size: 11px; padding-bottom: 3px; }
+  .sheet .action { padding: 0 10px; }
+  .sheet .record-tools { grid-template-columns: repeat(2,minmax(0,1fr)); padding-bottom: 11px; }
+  .record-tools label { grid-column: 1 / -1; }
+  .record-tools input, .note textarea { font-size: 16px; }
+  .record-tools select { font-size: 12px; padding: 0 5px; }
+  #records { height: 94dvh; --end: 48px; --columns: minmax(0,1fr) auto; }
+  .record-key { display: none; }
+  .record-read { padding-block: 12px; row-gap: 6px; }
+  .record-excerpt { grid-column: 1 / -1; grid-row: 2; padding-left: 17px; }
+  .record-name { padding-left: 17px; }
+  .record-state { text-align: right; font-size: 12px; }
+  .record-excerpt small { font-size: 11px; }
+  .record-row .locate { margin: auto; }
+  .sheet .level-picker label { gap: 6px; padding: 8px; }
+  #evidence .scope-line { gap: 2px 10px; }
+  #evidence .r-quote { padding: 12px; }
+  #evidence-body { padding-block: 14px; }
+}
+@media (max-width: 445px) {
+  .net header:has(.r-filter:not([hidden])) .brand > span:first-of-type { display: none; }
+  .sheet-heading { flex-wrap: wrap; }
+  .sheet-caption { display: flex; flex-wrap: wrap; gap: 2px; }
+  .sheet-caption button.quiet { min-height: 18px; font-size: 11px; }
+  #records > .sheet-heading { align-items: flex-start; padding-bottom: 9px; }
+  #records > .sheet-heading .capture { position: absolute; right: 53px; top: 11px; }
+}
+@media (max-height: 470px) {
+  .sheet, #records { height: 96dvh; max-height: 96dvh; }
+  .sheet-heading, #records > .sheet-heading, .sheet .record-tools { padding-block: 5px; }
+  .sheet-caption { max-height: 3em; overflow: auto; }
+  .record-key { display: none; }
+}

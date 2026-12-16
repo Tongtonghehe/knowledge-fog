@@ -1,0 +1,10 @@
+{"type":"session_meta","payload":{"cwd":"/examples/Studio"}}
+{"type":"response_item","payload":{"type":"message","role":"developer","content":[{"type":"input_text","text":"规则"}]}}
+{"type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"# AGENTS.md instructions for /tmp/test"},{"type":"input_text","text":"<environment_context>环境</environment_context>"}]}}
+{"type":"response_item","payload":{"type":"message","role":"user","metadata":{},"content":[{"type":"input_text","text":"上下文载荷"}]}}
+{"type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"# Files mentioned by the user:\n\n## My request:\n我想排出最短工期。"}],"id":"u1"},"timestamp":"2026-12-03T01:00:00Z"}
+{"type":"compacted","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"重放"}]}}
+{"type":"event_msg","payload":{"type":"user_message","message":"重放"}}
+{"type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"先看工序。"}],"id":"a1"},"timestamp":"2026-12-03T01:00:04Z"}
+{"type":"response_item","payload":{"type":"function_call_output","content":"工具返回"}}
+{"type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"两条链都要四天。"}]},"ordinal":9,"timestamp":"2026-12-03T01:02:00Z"}

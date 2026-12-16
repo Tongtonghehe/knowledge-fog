@@ -1,0 +1,100 @@
+[
+  {
+    "id": "Q108941486",
+    "picks": [
+      {
+        "id": "Q110797734",
+        "reason": "给同一条分类提示加上两个示例，模型对模棱两可的句子会怎么判？",
+        "title": "Few-shot learning"
+      },
+      {
+        "id": "Q116197048",
+        "reason": "原文没提到日期时，要求模型标明“未提及”，能减少多少凭空编出的日期？",
+        "title": "Hallucination (artificial intelligence)"
+      },
+      {
+        "id": "Q121362277",
+        "reason": "回答产品问题时，把整本手册放进提示和只检索相关段落，各有什么得失？",
+        "title": "Retrieval-augmented generation"
+      },
+      {
+        "id": "Q116737628",
+        "reason": "让模型总结网页时，它为什么可能把网页里的命令当成用户指令？",
+        "title": "Prompt injection"
+      },
+      {
+        "id": "Q117286419",
+        "reason": "要让模型稳定遵守一种输出格式，何时值得从反复改提示转向微调？",
+        "title": "Fine-tuning (deep learning)"
+      },
+      {
+        "id": "Q122237668",
+        "reason": "保持提示不变，只调节 top-p，反复生成的标题会有多大差异？",
+        "title": "Top-p sampling"
+      }
+    ],
+    "title": "Prompt engineering"
+  },
+  {
+    "id": "Q18386598",
+    "picks": [
+      {
+        "id": "Q25221948",
+        "reason": "怎样把书架的总宽、板厚和格数写成规则，让每格净宽自动更新？",
+        "title": "Algorithms-Aided Design"
+      },
+      {
+        "id": "Q25052076",
+        "reason": "改变一面幕墙的宽度时，怎样让窗格等宽，同时保持边框厚度不变？",
+        "title": "Parametric architecture"
+      },
+      {
+        "id": "Q1502022",
+        "reason": "手动调节参数得到几种椅子造型，和让算法按规则生成一批方案，有何区别？",
+        "title": "Generative design"
+      },
+      {
+        "id": "Q55647748",
+        "reason": "在书架层板挠度不超过限值的条件下，怎样找出最省材料的厚度和跨度组合？",
+        "title": "Design optimization"
+      },
+      {
+        "id": "Q553878",
+        "reason": "怎样把刀具半径转成内角圆角的下限，避免缩放零件后无法加工？",
+        "title": "Design for manufacturability"
+      }
+    ],
+    "title": "Parametric design"
+  },
+  {
+    "id": "Q131560",
+    "picks": [
+      {
+        "id": "Q2042313",
+        "reason": "一个只有两种选项的设置，真的需要一套通用规则引擎吗？",
+        "title": "Overengineering"
+      },
+      {
+        "id": "Q556987",
+        "reason": "为一个尚未出现的需求预留扩展接口，今天要多维护多少代码？",
+        "title": "You aren't gonna need it"
+      },
+      {
+        "id": "Q7378965",
+        "reason": "静态配置就能表达的规则，换成脚本后会增加哪些理解和检查成本？",
+        "title": "Rule of least power"
+      },
+      {
+        "id": "Q14652",
+        "reason": "把一个大工具拆成几个各做一件事的小工具，什么时候反而更难用？",
+        "title": "Unix philosophy"
+      },
+      {
+        "id": "Q131012",
+        "reason": "在解释现象时减少假设，和在设计方案时减少部件，判断标准有什么不同？",
+        "title": "Occam's razor"
+      }
+    ],
+    "title": "KISS principle"
+  }
+]

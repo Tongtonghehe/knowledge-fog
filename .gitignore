@@ -1,0 +1,30 @@
+# Built artifacts and local tooling
+node_modules/
+.pnpm-store/
+dist/
+atlas-study/关系地图.html
+coverage/
+.vitest/
+.cache/
+.playwright-cli/
+output/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+
+# Keep workspaces, exports, credentials and conversations out of Git
+.env*
+.npmrc
+*.local.*
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+.knowledge-fog/
+.codex/
+sessions/
+archived_sessions/
+*.jsonl
+!test/fixtures/sources/**/*.jsonl

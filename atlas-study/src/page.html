@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>知识迷雾 · 知识球</title>
+<style>/* CSS */</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+ <defs>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.4 15.4 5.3 5.3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 4 20 12 7.5 20Z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 9a9 9 0 1 1 .5 7M3 3v6h6"/><path d="M10.5 8.5 16 12l-5.5 3.5Z" fill="currentColor"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.25 9a2.8 2.8 0 0 1 5.6 0c0 2-2.85 2.1-2.85 4.3M12 16.8v.1"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7H7m10 0v10"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M5.5 14a7 7 0 1 1 13 0m-1.3 3.6C15 21 9 21 6.8 17.6M4.2 11.5c-3.8 1.9-2.2 5.2 7.8 5.2s11.6-3.3 7.8-5.2m-11.6 3 3 2.1-2.8 2.1"/></symbol>
+  <symbol id="i-fog" viewBox="0 0 24 24"><path d="M3 13q-1-6 4-6C10-1 19 4 18 9q4 0 3 4M2 16h12m3 0h5M5 20h2m3 0h9"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+  <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 7v4"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M6.5 11V7a1.5 1.5 0 0 1 3 0v3-5.5a1.5 1.5 0 0 1 3 0V10 6a1.5 1.5 0 0 1 3 0v5-3a1.5 1.5 0 0 1 3 0v6c0 5-2 7-6 7s-5-1-7-4l-3-5c-1-2 1-3 2-2l2 2Z"/></symbol>
+ </defs>
+</svg>
+<header>
+ <div class="brand">
+  <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+   <g transform="rotate(32 18 18)" stroke="currentColor" stroke-width="1.7">
+    <circle cx="18" cy="18" r="14.9"/>
+    <ellipse cx="18" cy="18" rx="7.65" ry="14.9"/>
+    <path d="M3 18h30M6.3 8.8c5 4 18.4 4 23.4 0M6.3 27.2c5-4 18.4-4 23.4 0"/>
+   </g>
+  </svg>
+  知识迷雾<a class="edition" id="research" href="先例图鉴.html" target="_blank" rel="noopener" title="浏览复杂集合和知识网络的可视化先例">研究图录 ↗</a>
+ </div>
+ <button id="search" aria-haspopup="dialog" aria-label="搜索知识点" aria-keyshortcuts="Meta+k Control+k">
+   <svg><use href="#i-search"/></svg><span>搜索知识点</span><kbd id="shortcut">⌘ K</kbd>
+ </button>
+ <div class="actions">
+  <button id="fog" role="switch" aria-checked="false" aria-label="模拟认知迷雾"><svg><use href="#i-fog"/></svg><span>模拟迷雾</span><i class="switch"></i></button>
+  <span class="divider"></span>
+  <button id="grow" aria-pressed="false" title="演示收录如何改变边界" aria-label="边界生长演示"><svg><use href="#i-history"/></svg><span>边界生长</span></button>
+  <button class="icon" id="help" aria-label="如何读图" title="如何读图" aria-haspopup="dialog"><svg><use href="#i-info"/></svg></button>
+ </div>
+</header>
+<main id="stage">
+ <section id="camera" aria-label="交互知识球">
+  <svg id="rim" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+  <canvas id="sphere" tabindex="0" aria-label="知识球，可拖动旋转或使用方向键，按加减键缩放，按 Home 复位，按回车查看中心区域。通过顶部搜索可访问全部词条。"></canvas>
+  <div id="names"></div>
+  <div id="ink-hint" hidden aria-hidden="true"><i class="ink"></i><b></b><span></span></div>
+ </section>
+ <button id="locator" hidden title="当前视野 · 缩小到分支" aria-label="缩小到当前区域的分支视图"><canvas width="168" height="168"></canvas></button>
+ <section id="place" aria-label="当前区域">
+  <div class="path" id="path">物质科学 / 计算机科学</div>
+  <h1 id="area">计算机科学</h1>
+  <div class="scale"><span id="scale-level">领域</span><span id="scale-steps" role="group" aria-label="跳至地图层级"></span><span id="scale-value">1.0×</span></div>
+ </section>
+ <section id="legend" aria-label="当前视野的颜色图例">
+   <div class="key-heading"><span id="key-title">样本归属</span><button id="ink-reset" hidden type="button">恢复全色 <svg aria-hidden="true"><use href="#i-close"/></svg></button><i></i></div>
+   <div id="key"></div>
+   <div id="crossings" hidden></div>
+   <div id="subset" hidden></div>
+   <p id="note"></p>
+ </section>
+ <button id="flip" title="转到另一侧"><svg><use href="#i-flip"/></svg><span></span><svg><use href="#i-arrow"/></svg></button>
+ <div id="hint" aria-hidden="true"><svg><use href="#i-hand"/></svg>拖动旋转 <i></i><svg><use href="#i-mouse"/></svg>滚轮缩放<i></i><span id="tap-tip">点击领域放大</span></div>
+ <nav id="tools" aria-label="视角">
+   <div class="pod">
+    <button class="icon" id="plus" aria-label="放大" title="放大 (+)"><svg><use href="#i-plus"/></svg></button>
+    <button class="icon" id="minus" aria-label="缩小" title="缩小 (−)"><svg><use href="#i-minus"/></svg></button>
+   </div>
+   <button id="home" class="icon pod" aria-label="回到全图" title="回到全图 (Home)"><svg><use href="#i-home"/></svg></button>
+ </nav>
+ <section id="history" hidden aria-label="大语言模型收录演示">
+   <div class="history-head">
+    <span>模拟收录顺序</span>
+    <button id="leave" class="icon" aria-label="退出演示"><svg><use href="#i-close"/></svg></button>
+   </div>
+   <div class="history-latest" aria-live="polite"><strong id="added"></strong><span id="tally"></span></div>
+   <div class="history-timeline">
+    <button id="play" class="icon" aria-label="播放演示"><svg><use href="#i-play"/></svg></button>
+    <input id="timeline" type="range" min="1" max="5" value="2" step="1" aria-label="已收录的词条数">
+    <button id="next" class="icon" aria-label="下一个词条"><svg><use href="#i-right"/></svg></button>
+   </div>
+   <p id="growth-note"></p>
+ </section>
+ <aside id="panel" aria-labelledby="term" hidden></aside>
+</main>
+<dialog id="find" aria-label="搜索知识点">
+  <div class="finder"><svg><use href="#i-search"/></svg><input type="search" id="query" placeholder="输入中文、英文或词条编号" autocomplete="off" aria-label="搜索词条"><button data-dismiss aria-label="关闭搜索" class="icon"><svg><use href="#i-close"/></svg></button></div>
+  <div id="found" aria-live="polite"></div><div id="results"></div>
+</dialog>
+<dialog id="guide" aria-labelledby="guide-title"></dialog>
+<dialog id="stress" aria-labelledby="stress-title"></dialog>
+<p id="status" class="sr" role="status"></p>
+<noscript>需要启用 JavaScript 才能操作知识球。</noscript>
+<script type="module">
+// BUNDLE
+</script>
+</body>
+</html>

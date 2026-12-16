@@ -1,0 +1,1408 @@
+.net {
+  --tint: #225f54;
+  --line: #36413e22;
+  --r-muted: #505956;
+  --side: clamp(336px, 30vw, 418px);
+  --pad: clamp(20px, 3.9vw, 72px);
+  --paper: #e9eae9;
+}
+.net [hidden] {
+  display: none !important;
+}
+.net header {
+  display: flex;
+  gap: 12px;
+}
+.net .brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.net .brand-mark {
+  color: #845252;
+}
+.r-edition {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--r-muted);
+  border-left: 1px solid var(--line);
+  padding-left: 12px;
+  margin-left: 5px;
+  font-weight: 500;
+}
+.net #search {
+  position: static;
+  transform: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  width: auto;
+  padding: 0 10px;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  background: transparent;
+}
+.net #search kbd {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: none;
+  color: var(--muted);
+}
+.net .actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.net .actions button:hover {
+  background: #ffffff65;
+}
+.net #place,
+.net #legend {
+  position: absolute;
+  left: var(--pad);
+  margin: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  width: clamp(165px, 16vw, 230px);
+  transform: none;
+  z-index: 1;
+  backdrop-filter: none;
+}
+.net #place {
+  top: 7%;
+  height: auto;
+}
+.net #area {
+  font:
+    600 clamp(21px, 2.1vw, 33px)/1.32 "Songti SC",
+    "Noto Serif CJK SC",
+    serif;
+  letter-spacing: 0.035em;
+  margin: 10px 0 12px;
+  white-space: normal;
+}
+.net .path {
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  color: var(--r-muted);
+}
+.net #legend {
+  top: 49%;
+  bottom: auto;
+  transform: translateY(-42%);
+  max-height: 55%;
+  width: clamp(158px, 15.9vw, 225px);
+}
+.net #key {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  margin: 8px 0;
+}
+.net #key > div {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 3px;
+  height: clamp(28px, 4vh, 37px);
+}
+.net #key > div:hover .r-list span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.r-list,
+.r-solo,
+.r-leftover {
+  display: flex;
+  align-items: center;
+  min-height: 28px;
+}
+.r-solo {
+  min-width: 22px;
+  justify-content: center;
+  margin-left: -5px;
+}
+.r-solo[aria-pressed="true"] .r-dot,
+.r-solo:hover .r-dot {
+  outline: 1px solid var(--swatch);
+  outline-offset: 3px;
+}
+.r-list {
+  min-width: 0;
+  flex: 1;
+  gap: 6px;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.r-list b {
+  font: 12px var(--mono);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.net .r-list strong {
+  color: var(--tint);
+  font-weight: 600;
+}
+.r-leftover {
+  gap: 8px;
+  color: var(--r-muted);
+  font-size: 12px;
+}
+.r-list span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.r-dot {
+  background-color: var(--swatch);
+  flex: none;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px #1111;
+}
+.net #key-title,
+.net #note,
+.net .key-heading {
+  font-size: 12px;
+  color: var(--r-muted);
+}
+.net #note {
+  line-height: 1.65;
+  margin-top: 10px;
+}
+.net #stage.detail #legend,
+.net #stage.detail #place {
+  display: none;
+}
+.net #stage.map-near:not(.detail) #legend,
+.net #stage.map-near:not(.detail) #place {
+  left: calc(var(--pad) - 14px);
+  border-radius: 7px;
+  background: #dedfdfef;
+  padding: 12px 14px;
+  box-sizing: content-box;
+}
+.net .r-label {
+  background: transparent;
+  color: #212925;
+  font-size: clamp(12px, 1.12vw, 17px);
+  padding: 3px 4px;
+  gap: 4px;
+}
+.net .r-label.region,
+.net .r-label.subject,
+.net .r-label.branch {
+  font-family: "Songti SC", "Noto Serif CJK SC", serif;
+  font-size: clamp(17px, 1.85vw, 28px);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.net .r-label.branch,
+.net .r-label.subject {
+  font-size: clamp(15px, 1.44vw, 22px);
+}
+.net .r-label .r-mini {
+  font:
+    500 11px/15px -apple-system,
+    "PingFang SC",
+    sans-serif;
+  letter-spacing: 0.02em;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #36443d;
+}
+.net .r-mini i {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+}
+.net .r-label .pips {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  gap: 2px;
+  font: 10px var(--mono);
+  color: #38413e;
+  align-items: center;
+}
+.net .r-label .pips i {
+  width: 9px;
+  height: 5px;
+}
+.net .r-label.r-mine .name-text:before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border: 1px solid var(--tint);
+  border-radius: 50%;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.net .r-label.r-lit .name-text:before {
+  background: var(--tint);
+}
+.net .r-label:hover .name-text {
+  text-underline-offset: 3px;
+}
+/* Keep the scrolling sheet slightly translucent. Chromium may otherwise
+   occlude its vertically mirrored rectangle in a WebGL canvas underneath. */
+.net #panel {
+  background: #eeefeefc;
+  border-radius: 12px;
+  border: 1px solid #273e351a;
+  width: var(--side);
+  right: 16px;
+  top: 16px;
+  bottom: 16px;
+  height: auto;
+  left: auto;
+  padding: 0;
+  box-shadow: 0 5px 23px #14211c0b;
+  overflow: auto;
+}
+.r-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 0.055em;
+  color: var(--r-muted);
+  padding: 8px 12px 7px 20px;
+  background: #eeefee;
+}
+.r-top [data-back] {
+  transform: rotate(180deg);
+  margin-left: -9px;
+}
+.r-top #close-panel {
+  margin-left: auto;
+  position: static;
+}
+.r-name {
+  padding: 5px 21px 18px;
+}
+.net #term {
+  font:
+    600 26px/1.35 "Songti SC",
+    serif;
+  color: var(--ink);
+  letter-spacing: 0.05em;
+}
+.r-name p,
+.net #panel .r-section p {
+  font-size: 13px;
+  line-height: 1.68;
+  margin: 3px 0;
+  color: var(--r-muted);
+  word-break: break-word;
+}
+.r-section {
+  padding: 16px 21px;
+  border-top: 1px solid var(--line);
+}
+.net #panel h3 {
+  color: #202523;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 9px;
+  letter-spacing: 0.025em;
+}
+.r-section h3 b {
+  margin-left: 4px;
+  color: var(--muted);
+  font: 12px var(--mono);
+}
+.r-section button:hover span,
+.r-section button:hover:not(.r-swatches button, .islands button),
+.net .r-section a:hover {
+  color: var(--tint);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.net .r-section a,
+.net .r-section code,
+.net .r-section details {
+  font-size: 12px;
+}
+.net .r-section a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--tint);
+  font-weight: 500;
+}
+.net .r-section a svg {
+  width: 12px;
+  height: 12px;
+}
+.net .r-section small,
+.r-small {
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+.net .r-section summary {
+  cursor: pointer;
+  list-style: none;
+}
+.net .r-section summary::-webkit-details-marker {
+  display: none;
+}
+.net .r-section summary svg,
+.r-row svg,
+.r-path svg,
+.r-head svg {
+  width: 13px;
+  height: 13px;
+  opacity: 0.65;
+}
+.net .r-section details[open] > summary svg {
+  transform: rotate(90deg);
+}
+.r-row,
+.r-match > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  width: 100%;
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 38px;
+  padding: 6px 0;
+}
+.r-row span,
+.r-match > summary span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.net .r-row small,
+.net .r-match small {
+  max-width: 48%;
+  font-size: 12px;
+  color: var(--r-muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.net .r-row + .r-row,
+.r-match + .r-match {
+  border-top: 1px solid #2d36330c;
+}
+.r-inset {
+  padding: 0 10px;
+  background: #27322d08;
+  border-radius: 6px;
+}
+.islands,
+.r-path,
+.r-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 10px;
+}
+.islands button,
+.r-swatches button,
+.r-path button,
+.r-head button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+.islands button,
+.r-swatches button {
+  padding: 6px 9px;
+  font-size: 12px;
+  background: #ffffff75;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.islands button b {
+  font: 11px var(--mono);
+  opacity: 0.8;
+}
+.islands button:hover,
+.r-swatches button:hover {
+  background: white;
+}
+.islands button[aria-pressed="true"] {
+  background: #244f48;
+  color: white;
+}
+.r-path {
+  margin: 0;
+}
+.r-path button {
+  font-size: 12px;
+  color: var(--tint);
+}
+.net .r-colour .r-rest {
+  margin: 10px 0 0;
+  font-size: 12px;
+}
+.net .r-colour .r-rest.called {
+  color: var(--tint);
+  font-weight: 600;
+}
+.net [data-evidence] {
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding: 9px 11px;
+  border: 1px solid #225f5433;
+  border-radius: 6px;
+  background: #225f540a;
+  color: var(--tint);
+  font-size: 13px;
+  font-weight: 550;
+}
+.net [data-evidence]:hover {
+  background: #225f5412;
+}
+.net [data-evidence] svg {
+  width: 14px;
+  height: 14px;
+}
+#evidence-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: 18px var(--gutter) 21px;
+  color: var(--r-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+#evidence-body:focus-visible {
+  outline-offset: -3px;
+}
+#evidence h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+#evidence section + section {
+  margin-top: 24px;
+}
+.r-quote {
+  padding: 15px 16px;
+  margin-top: 9px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #ffffffb3;
+}
+.r-byline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--r-muted);
+}
+.r-byline {
+  flex-wrap: wrap;
+}
+.r-byline strong {
+  color: var(--ink);
+  font-size: 13px;
+}
+.r-byline b {
+  margin-left: auto;
+  color: var(--tint);
+  background: #225f5410;
+  font-weight: 500;
+  padding: 1px 7px;
+  border-radius: 4px;
+}
+.r-quote blockquote {
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.78;
+  white-space: pre-wrap;
+  margin: 10px 0 14px;
+}
+.r-judgment {
+  border-top: 1px solid var(--line);
+  padding-top: 11px;
+  font-weight: 600;
+  color: var(--tint);
+}
+#evidence section p {
+  margin-top: 6px;
+}
+.r-quote p b {
+  color: #363e3c;
+  font-weight: 550;
+  margin-right: 9px;
+}
+.r-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+.r-head button,
+.r-head b {
+  font-weight: 600;
+  font-size: 14px;
+}
+.r-head span {
+  font-size: 11px;
+  color: var(--r-muted);
+}
+.r-statement {
+  padding: 11px 0;
+}
+.r-statement:last-child {
+  padding-bottom: 1px;
+}
+.r-statement + .r-statement {
+  border-top: 1px solid #2d363315;
+}
+.net #panel .r-statement p {
+  margin: 5px 0;
+  line-height: 1.55;
+  color: #414d48;
+}
+.r-proof summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--tint);
+  font-size: 11.5px;
+}
+.ref-note,
+.r-chain {
+  padding: 8px 10px;
+  margin-top: 5px;
+  background: #27322d08;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.net .r-section.r-issue h3 {
+  color: #91653c;
+}
+.bars {
+  display: flex;
+  gap: 2px;
+}
+.bars i {
+  background: #cccfcf;
+  width: 8px;
+  height: 6px;
+  border-radius: 1px;
+}
+.bars i:first-child,
+.b2 i:nth-child(2),
+.b3 i {
+  background: #4b786a;
+}
+.net .r-foot details {
+  margin-top: 9px;
+  color: var(--tint);
+}
+.net .r-foot code {
+  overflow-wrap: anywhere;
+}
+.net #found button {
+  color: var(--tint);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  line-height: 1.8;
+}
+#unplaced {
+  background: #225f540b;
+  border-bottom: 1px solid var(--line);
+}
+#unplaced .r-row {
+  font-size: 12px;
+  color: var(--tint);
+}
+#unplaced .r-row span {
+  color: var(--ink);
+  font-size: 14px;
+}
+#unplaced .r-row small {
+  display: block;
+  max-width: none;
+  white-space: normal;
+}
+.r-filter {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 10px;
+  font-size: 13px;
+  color: var(--r-muted);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.r-filter.filtered {
+  background: #2465560e;
+  border-color: #225f5459;
+  color: var(--tint);
+  font-weight: 550;
+}
+.r-filter:hover {
+  background: #ffffff65;
+}
+.r-filter:focus-within {
+  outline: 2px solid var(--tint);
+  outline-offset: 2px;
+}
+.r-filter svg {
+  width: 16px;
+  height: 16px;
+}
+.r-filter svg:last-of-type {
+  width: 13px;
+}
+.r-filter select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.r-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.net #found {
+  padding: 0;
+  line-height: 1.6;
+}
+#find-filter,
+#catalog-field {
+  font-size: 12px;
+  color: var(--tint);
+  background: #ffffff75;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  min-height: 32px;
+  padding: 0 7px;
+  max-width: 100%;
+  min-width: 0;
+  cursor: pointer;
+}
+.r-summary:has(#catalog-field:not([hidden])) select {
+  flex: 1;
+}
+.r-summary:has(#catalog-field:not([hidden])) #found {
+  flex-basis: 100%;
+}
+.r-directory {
+  position: sticky;
+  top: 0;
+  padding: 9px 18px;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--tint);
+  background: #e1e6e3;
+  border-bottom: 1px solid var(--line);
+}
+.net #stage.sparse:is([data-level="0"], [data-level="1"]) .r-label .pips {
+  display: none;
+}
+@media (max-width: 520px) {
+  .r-summary {
+    padding: 10px 15px;
+  }
+  #find-filter,
+  #catalog-field {
+    width: 100%;
+    min-height: 36px;
+    font-size: 13px;
+  }
+  .r-summary:has(#catalog-field:not([hidden])) select {
+    font-size: 12px;
+    padding: 0 3px;
+  }
+  .net .actions {
+    gap: 3px;
+  }
+  .r-filter {
+    gap: 3px;
+    padding: 0 5px;
+    font-size: 12px;
+  }
+  .r-filter svg:first-of-type {
+    display: none;
+  }
+  .net .brand:has(a) .brand-mark {
+    display: none;
+  }
+}
+@media (max-width: 405px) {
+  .net header:has(.r-filter:not([hidden])) {
+    padding: 0 9px;
+  }
+  .net header:has(.r-filter:not([hidden])) .brand > span:first-of-type {
+    display: none;
+  }
+  .net header:has(.r-filter:not([hidden])) .brand-mark {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+  .net header:has(.r-filter:not([hidden])) .brand:has(a) .brand-mark {
+    display: none;
+  }
+  .net .actions .icon {
+    width: 28px;
+  }
+  .net .r-filter select {
+    font-size: 16px;
+  }
+}
+.net #results .r-row {
+  padding: 8px 18px;
+  font-size: 14px;
+  scroll-margin-top: 42px;
+}
+.net #results .r-row:hover,
+.net #results .r-row:focus {
+  background: #0001;
+}
+.net #guide {
+  max-width: min(495px, 94vw);
+  max-height: 84dvh;
+  border-radius: 10px;
+}
+.net #guide .dialog-head {
+  padding: 12px 22px;
+  background: var(--paper);
+}
+.r-guide {
+  padding: 2px 23px 24px;
+  line-height: 1.75;
+  font-size: 13px;
+  color: var(--r-muted);
+}
+.r-guide p {
+  margin: 6px 0;
+}
+.r-guide h3 {
+  margin: 16px 0 6px;
+  font-weight: 650;
+  color: var(--ink);
+}
+.r-guide table {
+  width: 100%;
+  font-size: 12px;
+  text-align: right;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.r-guide th,
+.r-guide td {
+  padding: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.r-guide th:first-child {
+  text-align: left;
+}
+.net #status {
+  position: fixed;
+  z-index: 5;
+  top: calc(var(--toolbar) + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 85vw;
+  width: max-content;
+  pointer-events: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #283630f0;
+  color: #fff;
+  font-size: 12px;
+}
+@media (max-width: 950px) {
+  .net .r-edition,
+  .net #search kbd {
+    display: none;
+  }
+  .net header {
+    padding: 0 17px;
+    gap: 7px;
+  }
+  .net .r-list,
+  .net .r-leftover {
+    font-size: 12px;
+  }
+  .net #legend {
+    width: 143px;
+  }
+  .net .r-label.region {
+    font-size: 16px;
+  }
+  .net #place {
+    width: 163px;
+    top: 5%;
+  }
+  .net #area {
+    font-size: 21px;
+  }
+}
+@media (max-width: 700px) {
+  .net {
+    --toolbar: 54px;
+    --pad: 16px;
+  }
+  .net header {
+    padding: 0 13px;
+    display: flex;
+    gap: 0 6px;
+  }
+  .net .brand {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .net .brand-mark {
+    width: 25px;
+    height: 25px;
+  }
+  .net #search {
+    min-width: 28px;
+    border: 0;
+    padding: 0 4px;
+  }
+  .net #search span,
+  .net #note {
+    display: none;
+  }
+  .net #place,
+  .net #stage.map-near:not(.detail) #place {
+    top: 10px;
+    right: auto;
+    width: auto;
+    max-width: 71%;
+    height: auto;
+    padding: 4px 7px;
+    left: 9px;
+    transform: none;
+  }
+  .net #place .path {
+    font-size: 10px;
+  }
+  .net #area {
+    font-size: 18px;
+    margin: 2px 0 4px;
+    line-height: 1.2;
+  }
+  .net #stage .scale {
+    font-size: 10px;
+    gap: 6px;
+  }
+  .net #legend,
+  .net #stage.map-near:not(.detail) #legend {
+    top: auto;
+    left: 8px;
+    bottom: 20px;
+    transform: none;
+    width: calc(100% - 75px);
+    padding: 6px 8px;
+    max-height: 126px;
+    box-sizing: border-box;
+  }
+  .net #key {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+    margin: 1px 0;
+  }
+  .net #key > div {
+    height: 25px;
+    gap: 0;
+  }
+  .net #key-title,
+  .net .key-heading,
+  .net #ink-reset {
+    font-size: 10px;
+    min-height: 16px;
+    line-height: 16px;
+  }
+  .net .r-list,
+  .net .r-list b {
+    font-size: 11px;
+  }
+  .net .r-list b {
+    margin-right: 1px;
+  }
+  .net .r-dot {
+    width: 8px;
+    height: 8px;
+  }
+  .net .r-solo {
+    min-width: 20px;
+    margin-left: -5px;
+  }
+  .net #tools {
+    bottom: calc(17px + var(--mapbottom, 0px));
+    right: 14px;
+    gap: 5px;
+  }
+  .net #stage.detail #tools {
+    bottom: calc(10px + var(--mapbottom, 0px));
+  }
+  .net #tools .icon {
+    width: 31px;
+    height: 31px;
+    min-height: 31px;
+  }
+  .net .r-label {
+    font-size: 11px;
+    padding: 2px;
+    gap: 3px;
+  }
+  .net .r-label.region,
+  .net .r-label.subject,
+  .net .r-label.branch {
+    font-size: 14px;
+  }
+  .net .r-label .r-mini {
+    font-size: 9px;
+    line-height: 1.1;
+  }
+  .net #panel {
+    left: 6px;
+    right: 6px;
+    width: auto;
+    max-height: none;
+    top: auto;
+    bottom: 6px;
+    height: 49%;
+    transform: none;
+    border-radius: 11px;
+  }
+  .net .r-name {
+    padding-top: 0;
+    padding-bottom: 10px;
+  }
+  .net #term {
+    font-size: 22px;
+  }
+  .net .r-section {
+    padding: 12px 18px;
+  }
+  .net .r-top {
+    padding: 3px 9px 1px 18px;
+  }
+  .net #locator {
+    display: none;
+  }
+}
+@media (max-height: 590px) and (min-width: 701px) {
+  .net #place {
+    top: 2%;
+  }
+  .net #legend {
+    top: 50%;
+    max-height: calc(100% - 190px);
+    overflow: auto;
+  }
+  .net #area {
+    font-size: 19px;
+    margin: 3px 0;
+  }
+  .net #tools {
+    bottom: 12px;
+  }
+  .net #note {
+    display: none;
+  }
+  .net #key > div {
+    height: 27px;
+  }
+}
+
+.net #stage:not(.map-near) :is(#legend, #place) {
+  background: transparent;
+}
+.net #stage[data-level] #key {
+  row-gap: 0;
+}
+.net #stage #legend .key-heading {
+  margin: 0 0 3px;
+}
+@media (max-width: 700px) {
+  .net #stage[data-level]:not(.detail) #legend {
+    top: auto;
+    bottom: 20px;
+    max-height: 133px;
+    transform: none;
+  }
+  .net #stage[data-level] #key {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 10px;
+  }
+  .net #stage[data-level]:not(.detail) #tools {
+    bottom: 17px;
+    right: 14px;
+    flex-direction: column;
+  }
+  .net #stage #tools .pod:not(button) {
+    flex-direction: column;
+    align-items: center;
+  }
+  .net #stage #tools #minus {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .net #stage[data-level] #place {
+    top: 9px;
+  }
+  .net #stage #legend .key-heading {
+    margin: 0;
+  }
+  .net .r-list,
+  .net .r-solo {
+    min-height: 24px;
+  }
+  .net #stage #area {
+    max-width: 55vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+.net .r-section .r-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--tint);
+  font-size: 12px;
+  padding: 8px 0;
+}
+.net #panel .r-see h3 b {
+  color: var(--tint);
+  font-weight: 600;
+}
+.net #panel .r-see .r-row {
+  color: var(--tint);
+  padding-bottom: 0;
+}
+.net .r-head {
+  flex-wrap: wrap;
+}
+
+.net .r-history details {
+  margin-top: 14px;
+}
+.net .r-history details summary {
+  color: var(--tint);
+}
+.net #panel .r-history p {
+  margin: 9px 0;
+  font-size: 12px;
+}
+.net .r-request {
+  display: block;
+  font-size: 12px;
+  color: var(--tint);
+  padding: 6px 10px;
+  background: #ffffff80;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  margin-top: 9px;
+}
+
+.net #mine {
+  height: 34px;
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  border-radius: 7px;
+  padding: 0 10px;
+  color: var(--tint);
+  font-size: 13px;
+}
+.net #mine b {
+  font: 12px var(--mono);
+  background: #2655480d;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+.net #where {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 10px;
+  color: var(--r-muted);
+  font-variant-numeric: tabular-nums;
+}
+.net #where,
+.net #area,
+.net #path {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.net #orbit {
+  position: absolute;
+  bottom: 5%;
+  left: var(--pad);
+}
+.net #pause {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #414b4436;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #31403b;
+  background-color: #edeeeb99;
+}
+.net #pause:hover {
+  background-color: #ffffff8c;
+}
+.net #pause svg {
+  height: 16px;
+  width: 16px;
+}
+.net #pause[aria-pressed="true"] path:first-child,
+.net #pause[aria-pressed="false"] path:last-child {
+  display: none;
+}
+.net .r-label.depth-1 {
+  font-size: clamp(14px, 1.4vw, 21px);
+}
+.net .r-label.depth-2 {
+  font-size: clamp(13px, 1.23vw, 18px);
+}
+.net .r-label .name-text,
+.net .r-label .r-sub {
+  max-width: min(38vw, 276px);
+  white-space: normal;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.net .r-label .r-sub {
+  display: none;
+}
+.net #stage[data-level="6"] .r-sub {
+  display: block;
+  font:
+    500 12px/1.45 -apple-system,
+    "PingFang SC",
+    sans-serif;
+}
+.net #loading {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--paper);
+  color: var(--r-muted);
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+.net #loading span {
+  width: 17px;
+  height: 17px;
+  border: 2px dotted var(--tint);
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .net #loading span {
+    animation: turn 4s linear infinite;
+  }
+}
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.net .r-request svg {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+.net #stage .scale {
+  font-size: 11px;
+}
+.net #stage .scale #scale-steps button {
+  width: 12px;
+}
+.net #stage .scale #scale-value {
+  min-width: 28px;
+}
+.net #stage #legend {
+  max-height: calc(100% - 277px);
+}
+@media (min-width: 701px) {
+  .net #legend,
+  .net #stage.map-near:not(.detail) #legend {
+    top: max(231px, 50% - 58px);
+    transform: none;
+    max-height: calc(100% - max(231px, 50% - 58px) - 82px);
+    overflow: auto;
+  }
+  .net #stage.map-near:not(.detail) #place {
+    top: min(7%, 30px);
+  }
+}
+@media (max-height: 650px) and (min-width: 701px) {
+  .net #place,
+  .net #stage.map-near:not(.detail) #place {
+    top: 10px;
+  }
+  .net #stage #legend,
+  .net #stage.map-near:not(.detail) #legend {
+    top: 180px;
+    max-height: calc(100% - 255px);
+  }
+}
+@media (max-width: 700px) {
+  .net #orbit {
+    bottom: auto;
+    top: 16px;
+    left: auto;
+    right: 15px;
+  }
+  .net #where {
+    font-size: 11px;
+    margin-top: 4px;
+    -webkit-line-clamp: 1;
+  }
+  .net #mine {
+    padding: 0 4px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .net #stage #legend {
+    max-height: 112px;
+  }
+  .net #stage .scale #scale-steps button {
+    width: 12px;
+  }
+  .net .r-label .name-text {
+    max-width: 36vw;
+  }
+  .net .r-label.depth-2 {
+    font-size: 12px;
+  }
+  .net .r-label.depth-0 {
+    font-size: 16px;
+  }
+}
+
+.net #ink-hint {
+  background: #f6f7f5;
+  color: #25302c;
+  z-index: 4;
+}
+.net #ink-hint b,
+.net #ink-hint span {
+  line-height: 1.45;
+}
+.net #ink-hint b {
+  flex-shrink: 0;
+  max-width: 55%;
+}
+@media (min-width: 701px) and (max-height: 465px) {
+  .net #stage #legend,
+  .net #stage.map-near:not(.detail) #legend {
+    top: 132px;
+    max-height: calc(100% - 200px);
+    padding-top: 5px;
+    padding-bottom: 3px;
+  }
+  .net #stage #legend #key {
+    margin: 0;
+  }
+  .net #stage #legend #key > div,
+  .net #stage #legend button {
+    min-height: 22px;
+    height: 22px;
+  }
+  .net #stage #place .path,
+  .net #stage #place #where {
+    display: none;
+  }
+  .net #stage #legend .key-heading {
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+  .net #stage #place,
+  .net #stage.map-near:not(.detail) #place {
+    top: 5px;
+  }
+}
+
+@media (max-width: 350px) {
+  .net #where {
+    font-size: 10px;
+  }
+  .net #stage #legend #key {
+    column-gap: 7px;
+  }
+  .net #stage #legend .r-list {
+    gap: 3px;
+    font-size: 11px;
+  }
+  .net #stage #legend .r-list b {
+    font-size: 10px;
+    letter-spacing: -0.6px;
+    word-spacing: -2px;
+  }
+}
+
+/* Long lists retain only the current page, including collapsed memberships. */
+.r-page {
+  width: 100%;
+  scroll-margin-top: 54px;
+}
+.r-pages {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 2px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--dim, #60645f);
+}
+.net .r-pages button {
+  color: inherit;
+  min-height: 36px;
+  text-align: center;
+  justify-self: start;
+  padding: 7px 10px;
+  border: 1px solid #26252227;
+  border-radius: 7px;
+}
+.net .r-pages button:last-child {
+  justify-self: end;
+}
+.net .r-pages button:hover {
+  background: #2625220b;
+}
