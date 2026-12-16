@@ -91,52 +91,43 @@ export function sphereMath() {
       0.0045 * sin(54 * z - 0.7),
     (t) => 0.0068 * sin(31 * t + 1.6) + 0.003 * sin(68 * t + 0.5) + 0.00155 * sin(107 * t),
   ];
-  function warp(p, inverse = false) {
-    let [x, y, z] = p;
-    function aroundY() {
-      const a = (inverse ? -1 : 1) * twists[0](y);
-      const c = cos(a),
-        s = sin(a);
-      [x, z] = [x * c - z * s, x * s + z * c];
-    }
-    function aroundX() {
-      const a = (inverse ? -1 : 1) * twists[1](x);
-      const c = cos(a),
-        s = sin(a);
-      [y, z] = [y * c - z * s, y * s + z * c];
-    }
-    function aroundZ() {
-      const a = (inverse ? -1 : 1) * twists[2](z);
-      const c = cos(a),
-        s = sin(a);
-      [x, y] = [x * c - y * s, x * s + y * c];
-    }
-    // An oblique twist breaks up very long straight coasts without relocating the labels.
-    function coast() {
-      const d = Math.SQRT1_2,
-        t = (x + y) * d,
-        v = (y - x) * d;
-      const a = (inverse ? -1 : 1) * twists[3](t);
-      const c = cos(a),
-        s = sin(a),
-        u = c * v - s * z;
-      x = (t - u) * d;
-      y = (t + u) * d;
-      z = s * v + c * z;
-    }
-    if (inverse) {
-      coast();
-      aroundZ();
-      aroundX();
-      aroundY();
-    } else {
-      aroundY();
-      aroundX();
-      aroundZ();
-      coast();
-    }
-    return [x, y, z];
+  // Use the rasterizer's scratch vector on hot paths. No temporary arrays
+  // or per-dot closures are needed for these four reversible rotations.
+  function rotate(q, i, j, angle) {
+    const c = cos(angle),
+      s = sin(angle),
+      u = q[i],
+      v = q[j];
+    q[i] = u * c - v * s;
+    q[j] = u * s + v * c;
   }
+  function coast(q, direction) {
+    const d = Math.SQRT1_2,
+      t = (q[0] + q[1]) * d,
+      v = (q[1] - q[0]) * d;
+    const a = direction * twists[3](t),
+      c = cos(a),
+      s = sin(a),
+      u = c * v - s * q[2];
+    q[0] = (t - u) * d;
+    q[1] = (t + u) * d;
+    q[2] = s * v + c * q[2];
+  }
+  function warpInPlace(q, inverse) {
+    if (inverse) {
+      coast(q, -1);
+      rotate(q, 0, 1, -twists[2](q[2]));
+      rotate(q, 1, 2, -twists[1](q[0]));
+      rotate(q, 0, 2, -twists[0](q[1]));
+    } else {
+      rotate(q, 0, 2, twists[0](q[1]));
+      rotate(q, 1, 2, twists[1](q[0]));
+      rotate(q, 0, 1, twists[2](q[2]));
+      coast(q, 1);
+    }
+    return q;
+  }
+  const warp = (p, inverse = false) => warpInPlace([p[0], p[1], p[2]], inverse);
   // Weighted spherical Voronoi. Every topic is the union of the matching cells.
   // An owner after items.length denotes an unassigned patch of the base map.
   function owner(p, land) {
@@ -160,6 +151,31 @@ export function sphereMath() {
   // two unit-site scores changes by <2e-5. Keep a wider guard at the coast.
   let tables;
   function rasterOwner(land) {
+    const dense = land.sites.length > 8192;
+    const indexOf = land.sites.length > 160 ? siteIndex(land.sites, dense ? 1e-10 : undefined) : null;
+    const q = [0, 0, 0];
+    function exact(x, y, z) {
+      q[0] = x;
+      q[1] = y;
+      q[2] = z;
+      warpInPlace(q, false);
+      const ids = indexOf.near(q[0], q[1], q[2]);
+      let best = -Infinity,
+        index = -1;
+      for (let k = 0; k < ids.length; k++) {
+        const id = ids[k],
+          v = land.sites[id];
+        const s = dot(q, v) + v[3];
+        if (s > best) {
+          best = s;
+          index = id;
+        }
+      }
+      return index < land.anchors.length ? index : -1;
+    }
+    // Most dense samples fall within the interpolation guard. Compute
+    // their exact score once, avoiding two separate index probes.
+    if (dense) return exact;
     const n = 4096;
     tables ??= twists.map((angle) => {
       const t = new Float64Array(4 * n + 2);
@@ -171,7 +187,6 @@ export function sphereMath() {
       return t;
     });
     const sites = new Float64Array(land.sites.flat());
-    const indexOf = land.sites.length > 160 ? siteIndex(land.sites) : null;
     function turn(table, t, p, i, j) {
       const pos = clamp((1 + t) * n, 0, 2 * n);
       const k = Math.min(pos | 0, 2 * n - 1),
@@ -217,16 +232,7 @@ export function sphereMath() {
         if (!indexOf) return owner([x, y, z], land);
         // Re-evaluate the true warp at boundaries. Look up the exact cube
         // again, since interpolation may have crossed one of its planes.
-        const q = warp([x, y, z]);
-        let best = -Infinity;
-        for (const id of indexOf.near(q[0], q[1], q[2])) {
-          const v = land.sites[id];
-          const s = dot(q, v) + v[3];
-          if (s > best) {
-            best = s;
-            index = id;
-          }
-        }
+        return exact(x, y, z);
       }
       return index < land.anchors.length ? index : -1;
     };

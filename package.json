@@ -1,6 +1,6 @@
 {
   "name": "knowledge-fog",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -23,6 +23,7 @@
     "start": "node src/cli.ts serve",
     "verify": "pnpm check && pnpm test:relations",
     "test:dense": "node atlas-study/qa/world.mjs --dense",
+    "test:spin": "node atlas-study/qa/memory.mjs 50000 --spin --wide --repeat",
     "test:memory": "node atlas-study/qa/memory.mjs 313 10000 30000 50000 --wide --repeat",
     "test:library": "node atlas-study/qa/large-library.mjs 50000",
     "preview:build": "node scripts/preview.mjs"

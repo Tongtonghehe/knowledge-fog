@@ -1,6 +1,6 @@
 # 知识迷雾 · Knowledge Fog
 
-[English](README.en.md) · [下载运行包](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-0.7.0.zip>) · [离线体验地图](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-Preview-0.7.0.html>) · [使用指南](docs/getting-started.md) · [性能实测](docs/performance.md)
+[English](README.en.md) · [下载运行包](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-0.7.1.zip>) · [离线体验地图](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-Preview-0.7.1.html>) · [使用指南](docs/getting-started.md) · [性能实测](docs/performance.md)
 
 把你在 Codex 对话里问过、解释过、亲手试过的知识，放回一颗可以缩放的知识球。每条认知判断都能回到当时的原话。
 
@@ -12,10 +12,10 @@
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
-| 看地图怎么工作 | [下载单文件 HTML](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-Preview-0.7.0.html>)，用桌面浏览器打开。合成示例包含 52 个可定位知识点，无需安装，支持拖动、缩放、搜索和筛选。 |
-| 建自己的知识库 | [下载 v0.7.0 运行包](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-0.7.0.zip>)，完整解压。需要 Node.js 24 或更新版本，生产依赖已随包提供。 |
-| 让智能体手动收录 | 运行包内已有 Skill。[独立 Skill](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/knowledge-fog-skill-0.7.0.zip>) 和 [Codex 插件](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/knowledge-fog-codex-0.7.0.zip>) 可选，均需配合本机程序。 |
-| 查看发布文件和校验值 | [GitHub Releases](https://github.com/Tongtonghehe/knowledge-fog/releases/tag/v0.7.0) · [SHA-256](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/SHA256SUMS-0.7.0.txt>) |
+| 看地图怎么工作 | [下载单文件 HTML](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-Preview-0.7.1.html>)，用桌面浏览器打开。合成示例包含 52 个可定位知识点，无需安装，支持拖动、缩放、搜索和筛选。 |
+| 建自己的知识库 | [下载 v0.7.1 运行包](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-0.7.1.zip>)，完整解压。需要 Node.js 24 或更新版本，生产依赖已随包提供。 |
+| 让智能体手动收录 | 运行包内已有 Skill。[独立 Skill](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/knowledge-fog-skill-0.7.1.zip>) 和 [Codex 插件](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/knowledge-fog-codex-0.7.1.zip>) 可选，均需配合本机程序。 |
+| 查看发布文件和校验值 | [GitHub Releases](https://github.com/Tongtonghehe/knowledge-fog/releases/tag/v0.7.1) · [SHA-256](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/SHA256SUMS-0.7.1.txt>) |
 
 **启动运行包**。macOS 可双击 `启动知识迷雾.command`。也可以在解压后的 `Knowledge Fog` 目录打开终端，运行下面的命令。
 

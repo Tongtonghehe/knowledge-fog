@@ -12,6 +12,13 @@ const timeout = Number(process.env.FOG_BENCH_TIMEOUT || 120000);
 const width = Number(process.env.FOG_BENCH_WIDTH || 1360);
 const args = process.argv.slice(2);
 const local = args.includes("--local");
+const spin = args.includes("--spin");
+const seconds = Number(process.env.FOG_BENCH_SECONDS || 30);
+if (spin)
+  assert(
+    Number.isInteger(seconds) && seconds >= 5 && seconds <= 600 && seconds % 5 === 0,
+    "Set FOG_BENCH_SECONDS to a multiple of 5, from 5 to 600",
+  );
 const counts = local ? [0] : args.filter((v) => /^\d+$/.test(v)).map(Number);
 const url = "http://127.0.0.1:" + Number(process.env.FOG_BENCH_PORT || 4175);
 const mb = (n) => Math.round((n / 1048576) * 10) / 10;
@@ -56,7 +63,7 @@ async function measure(n) {
   const browser = await chromium.launch({ headless: true, args: ["--enable-unsafe-swiftshader"] });
   const info = await browser.newBrowserCDPSession();
   const page = await browser.newPage({
-    reducedMotion: "reduce",
+    reducedMotion: spin ? "no-preference" : "reduce",
     viewport: { width, height: width < 600 ? 844 : 850 },
   });
   const cdp = await page.context().newCDPSession(page);
@@ -158,6 +165,23 @@ async function measure(n) {
     if (!local) assert.equal(result.n, n);
     result.backend = await page.locator("#sphere").getAttribute("data-backend");
     result.first = await memory();
+    // Let V8 collect garbage naturally throughout the animated test.
+    if (spin) {
+      await page.waitForFunction(() => document.querySelector("#stage")?.dataset.spin === "running");
+      const stage = page.locator("#stage");
+      const bearing = await stage.getAttribute("data-bearing");
+      result.spin = [];
+      const start = Date.now();
+      for (let t = 5; t <= seconds; t += 5) {
+        await wait(Math.max(0, start + t * 1000 - Date.now()));
+        assert.equal(await stage.getAttribute("data-spin"), "running");
+        result.spin.push({ seconds: t, ...(await memory()) });
+      }
+      assert.notEqual(await stage.getAttribute("data-bearing"), bearing);
+      await page.keyboard.press("Space");
+      await page.waitForFunction(() => document.querySelector("#stage").dataset.spin === "paused");
+      await page.emulateMedia({ reducedMotion: "reduce" });
+    }
     await wait(600);
     result.settled = await memory(true);
     result.cache = await page.evaluate(() => {

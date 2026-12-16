@@ -156,9 +156,22 @@ export function labelLayer($, scene, view, personal) {
         o.w = o.el.offsetWidth / 2;
         o.h = o.el.offsetHeight / 2;
       }
-      for (const o of inView) {
+      // Keep one best anchor per name. If a higher-ranked name covers it,
+      // find the best remaining anchor for that name only. This reproduces
+      // greedy placement without creating a box for every article per frame.
+      function blocked(x, y, a, b) {
+        for (let k = 0; k < used.length; k++) if (over(used[k], x, y, a, b)) return true;
+        for (let k = 0; k < obstacles.length; k++) if (over(obstacles[k], x, y, a, b)) return true;
+        return false;
+      }
+      function best(o, order) {
         const { key, i, w: a, h: b } = o;
         const candidates = key ? groups[key].members : [i];
+        const pinned = Number(o.el?.dataset.i);
+        let score = -Infinity,
+          id = -1,
+          left,
+          top;
         for (const j of candidates) {
           if (group && !view.patchIds.has(j)) continue;
           const u = projected[j * 3],
@@ -183,26 +196,35 @@ export function labelLayer($, scene, view, personal) {
             if (items[j].plates[o.depth][0] === key) priority += 0.75;
             if (items[j].plates[o.depth].length === 1) priority += 0.28;
             if (j === i && o.depth) priority += 0.18;
-            if (o.el?.dataset.i === String(j)) priority += 0.12;
+            if (pinned === j) priority += 0.12;
           } else {
             if (active === i || i === focus) priority += 6;
             if (personal[items[i].id]) priority += 0.18;
           }
           if (masked?.has(j)) priority += 0.3;
-          ranked.push({ o, j, x, y, a, b, priority });
+          if (priority <= score || blocked(x, y, a, b)) continue;
+          score = priority;
+          id = j;
+          left = x;
+          top = y;
         }
+        if (id >= 0) ranked.push({ o, j: id, x: left, y: top, a, b, priority: score, order });
       }
-      ranked.sort((a, b) => b.priority - a.priority);
+      for (let order = 0; order < inView.length; order++) best(inView[order], order);
+      const compare = (a, b) => a.priority - b.priority || b.order - a.order;
+      ranked.sort(compare);
       const next = new Set();
       const total = active >= 0 && !group ? 6 : level < 3 ? (width < 540 ? 6 : 12) : height < 530 ? 8 : 20;
-      for (const box of ranked) {
+      while (ranked.length) {
+        const box = ranked.pop();
         const { o, j, x, y, a, b } = box;
-        if (
-          next.has(o) ||
-          used.some((rect) => over(rect, x, y, a, b)) ||
-          obstacles.some((rect) => over(rect, x, y, a, b))
-        )
+        if (blocked(x, y, a, b)) {
+          if (o.key && groups[o.key].members.length > 1) {
+            best(o, box.order);
+            ranked.sort(compare);
+          }
           continue;
+        }
         used.push(box);
         next.add(o);
         if (!o.el?.isConnected) layer.append((o.el ??= element(o)));

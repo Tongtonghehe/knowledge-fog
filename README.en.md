@@ -1,6 +1,6 @@
 # Knowledge Fog · 知识迷雾
 
-[中文](README.md) · [Offline preview](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-Preview-0.7.0.html>) · [Ready-to-run ZIP](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-0.7.0.zip>) · [Release notes and checksums](https://github.com/Tongtonghehe/knowledge-fog/releases/tag/v0.7.0)
+[中文](README.md) · [Offline preview](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-Preview-0.7.1.html>) · [Ready-to-run ZIP](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-0.7.1.zip>) · [Release notes and checksums](https://github.com/Tongtonghehe/knowledge-fog/releases/tag/v0.7.1)
 
 Explore the ideas you have encountered in selected Codex conversations on a zoomable globe. Each assessment links to a specific observation. The UI and the bundled examples are in Chinese.
 

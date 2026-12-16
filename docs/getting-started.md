@@ -4,7 +4,7 @@
 
 ## 选择入口
 
-- **只试地图**。打开 [单文件预览](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.0/Knowledge-Fog-Preview-0.7.0.html>)。它不连接你的个人库，内嵌合成示例的地图数据，省去了会话引文和写入界面。
+- **只试地图**。打开 [单文件预览](<https://github.com/Tongtonghehe/knowledge-fog/releases/download/v0.7.1/Knowledge-Fog-Preview-0.7.1.html>)。它不连接你的个人库，内嵌合成示例的地图数据，省去了会话引文和写入界面。
 - **试用回看与纠错**。在完整运行包中启动服务，进入 [示例](http://127.0.0.1:4175/?demo=1)。例子放在内存中，重启本机服务后恢复。53 条概念记录中有 52 条可定位，另 1 条留在记录页。
 - **生成自己的地图**。在同一服务打开 [个人地图](http://127.0.0.1:4175/)。刚开始只显示学科。内置的 861 个词条用于名称与位置匹配，不会计入个人进度。
 

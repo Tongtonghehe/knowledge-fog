@@ -1,6 +1,6 @@
 {
   "name": "knowledge-fog",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "把当前项目中用户的发现与已知概念关联，生成分类和可追溯的知识地图。",
   "author": { "name": "Knowledge Fog" },
   "skills": "./skills/"
